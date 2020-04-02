@@ -19,4 +19,4 @@ The output of the travel model is handled by Microsoft SQL Server 2014 Enterpris
 ### Microsoft Excel (optional)
 The CT-RAMP software allows discrete choice models to be specified via spreadsheets, referred to as “Utility Expression Calculator” or UECs. These files are Excel-based. It is helpful to have Excel installed so that the spreadsheets can be opened, though it is not essential for running the model system.
 
-[Go To Top](#editing-computing-environment)
+[Go To Top](#computing-environment)
