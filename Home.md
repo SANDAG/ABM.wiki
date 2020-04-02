@@ -6,7 +6,9 @@ This wiki is intended to serve as a user guide to describe the overall structure
 
 ### Overview
 The SANDAG resident travel model is based on the CT-RAMP (Coordinated Travel Regional Activity-Based Modeling Platform) family of activity-based models. The model has been developed to ensure that the regional transportation planning process can rely on forecasting tools that will be adequate for new socioeconomic environments and emerging planning challenges. It is also equally suitable for conventional highway projects, transit projects, and various policy studies such as highway pricing and HOV analysis. 
-The CT-RAMP resident travel model is implemented in the PB Common Modeling Framework (CMF), an open-source library created specifically for implementing advanced models. In addition to the CT-RAMP resident travel model, a number of other model components have been developed and integrated into an overall modeling system. These other model components include:
+The CT-RAMP resident travel model is implemented in the PB Common Modeling Framework (CMF), an open-source library created specifically for implementing advanced models. 
+
+In addition to the CT-RAMP resident travel model, a number of other model components have been developed and integrated into an overall modeling system. These other model components include:
 * A heavy truck model covering heavy (8,500 pounds or more) trucks into, out of, and through San Diego
 * An interim commercial vehicle model covering other goods and services movements within San Diego
 * An internal-external travel model covering travel into and out of San Diego made by San Diego residents
