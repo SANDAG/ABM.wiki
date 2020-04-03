@@ -2,8 +2,6 @@
 
 ![](wiki_images/intro_2.png)
 
-Test
-
 This wiki is intended to serve as a user guide to describe the overall structure of the modeling system, how to set up and run the model system, and the model system inputs and outputs. Additionally, this wiki discusses the reporting system developed for the model.
 
 ### Overview
