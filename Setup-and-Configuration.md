@@ -1,4 +1,4 @@
-# **Setup and Configuration**
+# Setup and Configuration
 
 This section provides details on setting up the travel model to run on a cluster of computers, including descriptions of the necessary configuration files. 
 
@@ -141,3 +141,47 @@ After preparing the computing environment by setting paths, the `runSandagXX.cmd
 | Statement | Purpose |
 |---|---|
 | `start %JAVA_64_PATH%\bin\java -server -Xms16m -Xmx16m -cp "%CLASSPATH%" -Dlog4j.configuration=log4j-sandag{X}.properties -Djppf.config=jppf-sandag{X}.properties org.jppf.node.NodeLauncher` | Starts the `psExec` program that starts the node on machine {X}, where {X} is 01, 02, 03, or 04 in SANDAG’s application. |
+
+Most of the JPPF-related configuration parameters have been optimized for the SANDAG travel model application and, as such, need not be modified. There are, however, a handful of parameters described in the table below that may need to be modified to meet the specifications of the computing environment upon which the model is being executed. Each of the files listed below can be found in the **conf** directory.
+
+<!--
+    html was used to create this table given cell merging was required and markdown does not support such functionality 
+-->
+<table>
+	<tr>
+		<th>File Name</th>
+		<th>File Function</th>
+		<th>Statement</th>
+		<th>Purpose</th>
+	</tr>
+	<tr>
+		<td><code>jppf-clientDistributed.properties</code></td>
+		<td>JPPF Client Driver Control file</td>
+		<td><code>driver1.jppf.server.host = 172.16.34.40</code></td>
+		<td>IP address of the main computer (<b>MUSTANG</b>, <b>CHARGER</b>, <b>AZTEC</b>, or <b>GAUCHO</b>)</td>
+	</tr>
+	<tr>
+		<td><code>jppf-driver.properties</code></td>
+		<td>JPPF Driver Control file</td>
+		<td><code>jppf.server.host = 172.16.34.40</code></td>
+		<td>IP address of the main computer (<b>MUSTANG</b>, <b>CHARGER</b>, <b>AZTEC</b>, or <b>GAUCHO</b>)</td>
+	</tr>
+	<tr>
+		<td rowspan="3"><code>jppf-node{x}.properties</code></td>
+	  	<td rowspan="3">Remote JPPF Node Control file</td>
+	  	<td><code>jppf.server.host = 172.16.34.40</code></td>
+	  	<td>IP address of the main computer (<b>MUSTANG</b>, <b>CHARGER</b>, <b>AZTEC</b>, or <b>GAUCHO</b>)</td>
+	</tr>
+	<tr>
+		<td><code>processing.threads = 18</code></td>
+		<td>Number of computing cores on node {X}</td>
+	</tr>
+	<tr>
+		<td><code>other.jvm.options = -Xms45000m -Xmx50000m -Dlog4j.configuration=log4j-sandag{X}.xml -Dnode.name=sandag02</code></td>
+		<td>Maximum amount of memory, in MB, to allocate to node {X}</td>
+	</tr>
+</table>
+
+The final configuration file that needs to be edited prior to executing a model run is the `sandag_abm.properties` file located in **conf**. This file serves as the general control module for the entire model application. Descriptions of the properties can be found in [Properties File](properties-files).
+
+[Go To Top](#setup-and-configuration)
