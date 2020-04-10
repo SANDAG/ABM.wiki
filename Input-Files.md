@@ -28,8 +28,8 @@ The table below contains brief descriptions of the input files required to execu
 | `accessibilities.csv` | Origin-based accessibilities | CSV | Intermediate file |   |
 | `bikeTazLogsum.csv` | Bike TAZ logsum | CSV | Intermediate: Calculated Accessibilities Data | Transportation Modelers |
 | `bikeMgraLogsum.csv` | Bike MGRA logsum | CSV | Intermediate: Calculated Accessibilities Data | Transportation Modelers |
-| `walkMgraEquivMinutes.csv` (*not saved in inputs, instead, run at the beginning of a model run*) | Walk, in minutes, between MGRAs | CSV | Intermediate: Calculated Accessibilities Data | Transportation Modelers |
-| `walkMgraTapEquivMinutes.csv` (*not saved in inputs, instead, run at the beginning of a model run*) | Walk, in minutes, between MGRAs and TAPs | CSV | Intermediate: Calculated Accessibilities Data | Transportation Modelers |
+| `walkMgraEquivMinutes.csv` <br> (*not saved in inputs, instead, run at the beginning of a model run*) | Walk, in minutes, between MGRAs | CSV | Intermediate: Calculated Accessibilities Data | Transportation Modelers |
+| `walkMgraTapEquivMinutes.csv` <br> (*not saved in inputs, instead, run at the beginning of a model run*) | Walk, in minutes, between MGRAs and TAPs | CSV | Intermediate: Calculated Accessibilities Data | Transportation Modelers |
 | `airport_purpose.csv` | Airport model tour purpose frequency table | CSV | Special Market: Airport Survey | Transportation Modelers |
 | `airport_party.csv` | Airport model party type frequency table | CSV | Special Market: Airport Survey | Transportation Modelers |
 | `airport_nights.csv` | Airport model trip duration frequency table | CSV | Special Market: Airport Survey | Transportation Modelers |
@@ -46,8 +46,8 @@ The table below contains brief descriptions of the input files required to execu
 | `crossBorder_stopPurpose.csv` | Cross Border Model stop purpose distribution | CSV | Special Market: Cross Border Survey | Transportation Modelers |
 | `crossBorder_outboundStopDuration.csv` | Cross Border Model time-of-day offsets for outbound stops | CSV | Special Market: Cross Border Survey | Transportation Modelers |
 | `crossBorder_inboundStopDuration.csv` | Cross Border Model time-of-day offsets for inbound stops | CSV | Special Market: Cross Border Survey | Transportation Modelers |
-| `externalExternalTrips.csv` (*raw inputs have these by year*) | External origin-destination station trip matrix | CSV | Special Market: Derived from SCAG Survey | Transportation Modelers |
-| `externalInternalControlTotals.csv` (*raw inputs have these by year*) | External Internal station control totals read by GISDK | CSV | Special Market: Derived from SCAG Survey | Transportation Modelers |
+| `externalExternalTrips.csv` <br> (*raw inputs have these by year*) | External origin-destination station trip matrix | CSV | Special Market: Derived from SCAG Survey | Transportation Modelers |
+| `externalInternalControlTotals.csv` <br> (*raw inputs have these by year*) | External Internal station control totals read by GISDK | CSV | Special Market: Derived from SCAG Survey | Transportation Modelers |
 | `internalExternal_tourTOD.csv` | Internal-External Model tour time-of-day frequency distribution | CSV | Special Market: Derived from SCAG Survey | Transportation Modelers |
 | `specialEvent_eventData.csv` | Special events model event data | CSV | Special Market: Special Event Survey | Transportation Modelers |
 | `specialEvent_partySize.csv` | Special events model party size frequency distribution | CSV | Special Market: Special Event Survey | Transportation Modelers |
