@@ -1,5 +1,3 @@
-[Home](home)
-
 ## User Guide
 
 * [Overview](overview)
