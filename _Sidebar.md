@@ -1,6 +1,6 @@
 ## User Guide
 
-* [Overview](overview)
+* [Model Overview](model-overview)
 * [Computing Environment](computing-environment)
 * [System Design](system-design)
 * [Setup and Configuration](setup-and-configuration)
