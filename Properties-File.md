@@ -1,5 +1,25 @@
 The CT-RAMP software that executes the demand model portion of the SANDAG travel model is controlled by a standard Java control or properties file (see [System Design](system-design) for an overview of the model components). The table below identifies, describes, and provides an example for each of the variables expected to be in the properties file by the CT-RAMP software. After initially configuring the travel model (see [Setup and Configuration](setup-and-configuration) for details), only a handful of these properties will be modified for a typical scenario analysis. The primary use for many of the properties is to facilitate software execution when calibrating the travel model and/or to locate and fix software bugs. Comments preceded with a pound (#) sign are ignored by the Java software. 
 
+### Properties File Contents
+* <a href="#cluster_properties">Cluster Properties</a>
+* <a href="#run_properties">Run Properties: Model Component Switches</a>
+* <a href="#logging_properties">Logging Properties</a>
+* <a href="#path_properties">Path Properties</a>
+* <a href="#scenario_properties">Scenario Properties</a>
+* <a href="#core_model">Core Model Run Properties: Control Steps Run in Core Model</a>
+* <a href="#input_properties">Input Properties</a>
+* <a href="#output_properties">Output Properties</a>
+* <a href="#core_model_uec">Core Model UECs</a>
+* <a href="#ie_model">IE Model Settings</a>
+* <a href="#visitor_model">Visitor Model Settings</a>
+* <a href="#airport_model">Airport Model Settings</a>
+* <a href="#truck_model">Truck Model Settings</a>
+* <a href="#report_section">Report Section</a>
+* <a href="#trip_table">Trip Table Settings</a>
+* <a href="#active_transportation">Active Transportation Model Settings</a>
+* <a href="#summit_settings">Summit Settings</a>
+* <a href="#special_event">Special Event Settings</a>
+
 <table>
     <tr>
         <th>Purpose</th>
@@ -14,7 +34,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     	<td>ABM version</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Cluster Properties</b></td>
+        <td colspan="4"><p id="cluster_properties"><b>Cluster Properties</b></p></td>
     </tr>
     <tr>
         <td>RunModel.MatrixServerAddress</td>
@@ -41,7 +61,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Household server port number</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Run Properties: Model Component Switches<b></td>
+        <td colspan="4"><p id="run_properties"><b>Run Properties: Model Component Switches<b></p></td>
     </tr>
     <tr>
         <td>sample_rate</td>
@@ -230,7 +250,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Minimum space (MB) on C drive</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Logging Properties<b></td>
+        <td colspan="4"><p id="logging_properties"><b>Logging Properties<b></p></td>
     </tr>
     <tr>
         <td>Trace</td>
@@ -329,7 +349,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Log results into a text file</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Path Properties</b></td>
+        <td colspan="4"><p id="path_properties"><b>Path Properties</b></p></td>
     </tr>
     <tr>
         <td>Project.Directory</td>
@@ -380,7 +400,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Number of threads for visitor model</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Scenario Properties</b></td>
+        <td colspan="4"><p id="scenario_properties"><b>Scenario Properties</b></p></td>
     </tr>
     <tr>
         <td>mgra.socec.file </td>
@@ -521,7 +541,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Specify the year that the truck model is being run for</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Core Model Run Properties: Control Steps Run in Core Model</b></td>
+        <td colspan="4"><p id="core_model"><b>Core Model Run Properties: Control Steps Run in Core Model</b></p></td>
     </tr>
     <tr>
         <td>Model.Random.Seed </td>
@@ -812,7 +832,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>True or False whether to run this model component – not functional yet</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Input Properties</b></td>
+        <td colspan="4"><p id="input_properties"><b>Input Properties</b></p></td>
     </tr>
     <tr>
         <td>PopulationSynthesizer.InputToCTRAMP.HouseholdFile </td>
@@ -887,7 +907,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Location of tap lines file</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Output Properties</b></td>
+        <td colspan="4"><p id="output_properties"><b>Output Properties</b></p></td>
     </tr>
     <tr>
         <td>Results.WriteDataToFiles</td>
@@ -1052,7 +1072,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Old uwsl result file name and location to read in</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Core Model UECs</b></td>
+        <td colspan="4"><p id="core_model_uec"><b>Core Model UECs</b></p></td>
     </tr>
     <tr>
         <td>acc.uec.file </td>
@@ -2435,7 +2455,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td></td>
     </tr>
     <tr>
-        <td colspan="4"><b>IE Model Settings (Run as part of CT-RAMP)</b></td>
+        <td colspan="4"><p id="ie_model"><b>IE Model Settings (Run as part of CT-RAMP)</b></p></td>
     </tr>
     <tr>
         <td>RunModel.InternalExternal </td>
@@ -2804,7 +2824,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>File location/name of Cross Border other modes trips</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Visitor Model Settings</b></td>
+        <td colspan="4"><p id="visitor_model"><b>Visitor Model Settings</b></p></td>
     </tr>
     <tr>
         <td>visitor.business.tour.file </td>
@@ -3065,7 +3085,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Visitor UEC size terms page (for visitor estimation only)</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Airport Model Settings</b></td>
+        <td colspan="4"><p id="airport_model"><b>Airport Model Settings</b></p></td>
     </tr>
     <tr>
         <td>airport.purpose.file </td>
@@ -3224,7 +3244,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>File location/name of Airport other modes Trips output file</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Truck Model Settings</b></td>
+        <td colspan="4"><p id="truck_model"><b>Truck Model Settings</b></p></td>
     </tr>
     <tr>
         <td>truck.DFyear </td>
@@ -3239,7 +3259,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Setting that is based upon the old truck model code. It should always be set to false. Allows one to override the land-use data with a different file called “lu.csv”</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Report Section</b></td>
+        <td colspan="4"><p id="report_section"><b>Report Section</b></p></td>
     </tr>
     <tr>
         <td>Report.exportData</td>
@@ -3260,7 +3280,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td></td>
     </tr>
     <tr>
-        <td colspan="4"><b>Trip Table Settings</b></td>
+        <td colspan="4"><p id="trip_table"><b>Trip Table Settings</b></p></td>
     </tr>
     <tr>
         <td>occ3plus.purpose.Work </td>
@@ -3323,7 +3343,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Specify 3+ occupancy multiplier for trip table creation for Discretionary Purpose</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Active Transportation Model Settings</b></td>
+        <td colspan="4"><p id="active_transportation"><b>Active Transportation Model Settings</b></p></td>
     </tr>
     <tr>
         <td>active.node.file</td>
@@ -3705,7 +3725,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Determines to which file the results of the bicycle network assignment should be written.</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Summit Settings</b></td>
+        <td colspan="4"><p id="summit_settings"><b>Summit Settings</b></p></td>
     </tr>
     <tr>
         <td>summit.output.directory </td>
@@ -3882,7 +3902,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Specify upper limit code for PM time period</td>
     </tr>
     <tr>
-        <td colspan="4"><b>Special Event Settings</b></td>
+        <td colspan="4"><p id="special_event"><b>Special Event Settings</b></p></td>
     </tr>
     <tr>
         <td>specialEvent.event.file </td>
