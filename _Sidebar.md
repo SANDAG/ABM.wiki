@@ -2,7 +2,7 @@
 
 * [Overview](overview)
 * [Computing Environment](computing-environment)
-* [System Hardware](system-hardware)
+* [System Design](system-design)
 * [Setup and Configuration](setup-and-configuration)
 * [Input Files](input-files)
 * [Properties Files](properties-files)
