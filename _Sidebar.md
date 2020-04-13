@@ -5,7 +5,7 @@
 * [System Design](system-design)
 * [Setup and Configuration](setup-and-configuration)
 * [Input Files](input-files)
-* [Properties Files](properties-files)
+* [Properties File](properties-file)
 * [Run the Model](run-the-model)
 * [Output Files](output-files)
 * [Reporting Framework](reporting-framework)
