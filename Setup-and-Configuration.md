@@ -1,5 +1,3 @@
-# Setup and Configuration
-
 This section provides details on setting up the travel model to run on a cluster of computers, including descriptions of the necessary configuration files. 
 
 ## Scenario Directory
@@ -184,4 +182,4 @@ Most of the JPPF-related configuration parameters have been optimized for the SA
 
 The final configuration file that needs to be edited prior to executing a model run is the `sandag_abm.properties` file located in **conf**. This file serves as the general control module for the entire model application. Descriptions of the properties can be found in [Properties File](properties-files).
 
-[Go To Top](#setup-and-configuration)
+<a href="#top">Go To Top</a>

@@ -1,5 +1,3 @@
-# Computing Environment
-
 This section describes the hardware and software SANDAG uses to execute the model. It is important to note that both the software and model structure are highly configurable and flexible; depending on the analysis needs, the required computing power could vary dramatically. SANDAG currently has the model configured to run on a single machine. The hardware and software are described below.
 
 ## Hardware
@@ -21,4 +19,4 @@ The output of the travel model is handled by Microsoft SQL Server 2014 Enterpris
 ### Microsoft Excel (optional)
 The CT-RAMP software allows discrete choice models to be specified via spreadsheets, referred to as “Utility Expression Calculator” or UECs. These files are Excel-based. It is helpful to have Excel installed so that the spreadsheets can be opened, though it is not essential for running the model system.
 
-[Go To Top](#computing-environment)
+<a href="#top">Go To Top</a>

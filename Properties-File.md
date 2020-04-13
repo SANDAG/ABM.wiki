@@ -1,5 +1,3 @@
-# Properties File
-
 The CT-RAMP software that executes the demand model portion of the SANDAG travel model is controlled by a standard Java control or properties file (see [System Design](system-design) for an overview of the model components). The table below identifies, describes, and provides an example for each of the variables expected to be in the properties file by the CT-RAMP software. After initially configuring the travel model (see [Setup and Configuration](setup-and-configuration) for details), only a handful of these properties will be modified for a typical scenario analysis. The primary use for many of the properties is to facilitate software execution when calibrating the travel model and/or to locate and fix software bugs. Comments preceded with a pound (#) sign are ignored by the Java software. 
 
 <table>
@@ -3978,4 +3976,4 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
 </table>
 
-[Go To Top](properties-file)
+<a href="#top">Go To Top</a>

@@ -1,5 +1,3 @@
-# Input Files
-
 The table below contains brief descriptions of the input files required to execute the SANDAG travel model. See the [Input Files Data Dictionary](input-files-data-dictionary) appendix for more details on all variables in each input file.
 
 | File Name | Purpose | File Type | Category | Prepared By |
@@ -72,4 +70,4 @@ The table below contains brief descriptions of the input files required to execu
 |  `luzToTazSeries13.xls` | Mapping between LUZ to TAZ | Excel File | GIS | GIS |
 | `trip_XX.omx` | Warm start trip table; XX is the TOD (EA, AM, MD, PM, and EV) | OMX | Warm Start Trip Tables | Transportation Modelers |
 
-[Go To Top](input-files)
+<a href="#top">Go To Top</a>
