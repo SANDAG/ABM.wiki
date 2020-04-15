@@ -42,7 +42,7 @@ The SANDAG travel demand model is executed via the **Master run** tool, which ca
 
 If the run is unsuccessful (there will be an error prompt from Emme), check Emme logbook and log files (under “logfiles”) for clues to where it stopped. 
 
-As the model runs, a full runtime trace of the model steps, inputs and reports is recorded in the **Modeller Logbook**. As each step completes, it will record an entry in the Logbook along with reports and other results. The Logbook can be opened from the ![](logbook-icon.png) icon in the upper right of the Modeller window. This icon can also be found in the toolbar in the **Emme Desktop**. If a Modeller tool is running, a window will pop-up over the **Emme Desktop** which includes a *Show Logbook* button (this window can be closed to use Desktop worksheets and tables while any tool is running). Click on the *Refresh* button to update the logbook view with the latest status. 
+As the model runs, a full runtime trace of the model steps, inputs and reports is recorded in the **Modeller Logbook**. As each step completes, it will record an entry in the Logbook along with reports and other results. The Logbook can be opened from the ![](wiki_images/logbook-icon.png) icon in the upper right of the Modeller window. This icon can also be found in the toolbar in the **Emme Desktop**. If a Modeller tool is running, a window will pop-up over the **Emme Desktop** which includes a *Show Logbook* button (this window can be closed to use Desktop worksheets and tables while any tool is running). Click on the *Refresh* button to update the logbook view with the latest status. 
 
 ![](wiki_images/logbook_output.png)
 
