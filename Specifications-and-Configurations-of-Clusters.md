@@ -1,0 +1,233 @@
+<table>
+    <tr>
+        <th>Cluster</th>
+        <th>Use</th>
+        <th>Make</th>
+        <th>Model</th>
+        <th>Processor</th>
+        <th>Cores</th>
+        <th>RAM</th>
+        <th>Hard Drive</th>
+        <th>OS</th>
+    </tr>
+    <tr>
+        <td>Monty</td>
+        <td>ABM2</td>
+        <td>Dell</td>
+        <td>Server PER430</td>
+        <td>2 Intel® Xeon® Processor E5-2690 v3 @2.60GHz</td>
+        <td>48</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Jayhawk</td>
+        <td>ABM2</td>
+        <td>Dell</td>
+        <td>Server PER430</td>
+        <td>2 Intel® Xeon® Processor E5-2690 v3 @2.60GHz</td>
+        <td>48</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Mustang</td>
+        <td>ABM2</td>
+        <td>Dell</td>
+        <td>Server PER430</td>
+        <td>2 Intel® Xeon® Processor E5-2690 v3 @2.60GHz</td>
+        <td>48</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Highlander</td>
+        <td>ABM2</td>
+        <td>Dell</td>
+        <td>Server PER630</td>
+        <td>2 Intel® Xeon® Processor E5-2650 v3 @ 2.30GHz</td>
+        <td>40</td>
+        <td>256</td>
+        <td>4 930GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Sooner</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>Server PER430</td>
+        <td>2 Intel® Xeon® Processor E5-2690 v4 @2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Tiger</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>Server PER430</td>
+        <td>2 Intel® Xeon® Processor E5-2690 v4 @2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Bearcat</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>Server PER430</td>
+        <td>2 Intel® Xeon® Processor E5-2690 v4 @2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Nittany</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>Server PER430</td>
+        <td>2 Intel® Xeon® Processor E5-2690 v4 @2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Aggie</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>Server PER430</td>
+        <td>2 Intel® Xeon® Processor E5-2690 v4 @2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Scarlett</td>
+        <td>ABM2</td>
+        <td>Dell</td>
+        <td>Server PER630</td>
+        <td>2 Intel® Xeon® Processor E5-2650 v3 @ 2.30GHz</td>
+        <td>40</td>
+        <td>256</td>
+        <td>4 930GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Lambirth</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>R430</td>
+        <td>2 Intel® Xeon® CPU E5-2690 v4 @ 2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>McFarlane</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>R430</td>
+        <td>2 Intel® Xeon® CPU E5-2690 v4 @ 2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Stinger</td>
+        <td>ABM / DTA</td>
+        <td>Dell</td>
+        <td>R430</td>
+        <td>2 Intel® Xeon® CPU E5-2690 v4 @ 2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Aztec</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>R430</td>
+        <td>2 Intel® Xeon® CPU E5-2690 v4 @ 2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>WampusCats</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>R430</td>
+        <td>2 Intel® Xeon® CPU E5-2690 v4 @ 2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Wildcat</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>R430</td>
+        <td>2 Intel® Xeon® CPU E5-2690 v4 @ 2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Triton</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>R430</td>
+        <td>2 Intel® Xeon® CPU E5-2690 v4 @ 2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Cornhusker</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>R430</td>
+        <td>2 Intel® Xeon® CPU E5-2690 v4 @ 2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Torero</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>R430</td>
+        <td>2 Intel® Xeon® CPU E5-2690 v4 @ 2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+    <tr>
+        <td>Hawkeye</td>
+        <td>ABM</td>
+        <td>Dell</td>
+        <td>R430</td>
+        <td>2 Intel® Xeon® CPU E5-2690 v4 @ 2.60GHz</td>
+        <td>56</td>
+        <td>256</td>
+        <td>927GB</td>
+        <td>Windows Server 2012 R2 Std</td>
+    </tr>
+</table>

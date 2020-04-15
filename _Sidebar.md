@@ -12,6 +12,7 @@
 
 ## Appendices
 
+* [Specifications and Configurations of Clusters](specifications-and-configurations-of-clusters)
 * [Input Files Data Dictionary](input-files-data-dictionary)
 * [Output Files Data Dictionary](output-files-data-dictionary)
 * [Report Files Data Dictionary](report-files-data-dictionary)

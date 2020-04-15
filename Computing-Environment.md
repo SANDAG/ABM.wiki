@@ -5,6 +5,8 @@ This section describes the hardware and software SANDAG uses to execute the mode
 * Processors: Two Intel Xeon processors with 8-16 cores (i.e., two processors with hyper-threading capability); 
 * Memory (RAM): 256 GB recommended (160 GB is minimum required memory)
 
+Refer to [Specifications and Configurations of Clusters](specifications-and-configurations-of-clusters) for detailed information on all clusters.
+
 ## Software
 
 ### Emme
