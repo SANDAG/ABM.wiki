@@ -231,3 +231,5 @@
         <td>Windows Server 2012 R2 Std</td>
     </tr>
 </table>
+
+<a href="#top">Go To Top</a>
