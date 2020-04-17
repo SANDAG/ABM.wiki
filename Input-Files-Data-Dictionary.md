@@ -2690,11 +2690,17 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 
 <table>
 	<tr>
-		<th>Zone</th>
-		<th>TAZ number</th>
+		<th>Column Name</th>
+		<th>Description</th>
 	</tr>
-	<tr>Terminal time</tr>
-	<tr>Terminal time (3, 4, 5, 7, 10 minutes)</tr>
+	<tr>
+		<td>Zone</td>
+		<td>TAZ number</td>
+	</tr>
+	<tr>
+		<td>Terminal time</td>
+		<td>Terminal time (3, 4, 5, 7, 10 minutes)<td>
+	</tr>
 </table>
 
 <a id="accessibilities"></a>
@@ -3137,14 +3143,18 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 
 <table>
 	<tr>
-		<th>Period</th>
-		<th>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Period</td>
+		<td>
 			Departure Period:<br>
 			1 = Before 5:00AM<br>
 			2 = 5:00AM-5:30AM<br>
 			3 through 39 is every half hour time slots<br>
 			40 = After 12:00AM
-		</th>
+		</td>
 	</tr>
 	<tr>
 		<td>purp1_perc</td>
@@ -3169,14 +3179,18 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 
 <table>
 	<tr>
-		<th>Period</th>
-		<th>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Period</td>
+		<td>
 			Arrival Period:<br>
 			1 = Before 5:00AM<br>
 			2 = 5:00AM-5:30AM<br>
 			3 through 39 is every half hour time slots<br>
 			40 = After 12:00AM
-		</th>
+		</td>
 	</tr>
 	<tr>
 		<td>purp1_perc</td>
@@ -3772,15 +3786,19 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 
 <table>
 	<tr>
-		<th>Income</th>
-		<th>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Income</td>
+		<td>
 			Household Income category:<br>
 			1 = <$30k<br>
 			2 = $30-60k<br>
 			3 = $60-100k<br>
 			4 = $100-150k<br>
 			5 = $150k+
-		</th>
+		</td>
 	</tr>
 	<tr>
 		<td>Sporting</td>
@@ -3983,15 +4001,19 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 ### Visitor Stop Frequency Distribution - `VISITOR_STOPFREQUENCY.CSV`
 
 <table>
-	<td>
-		<th>Purpose</th>
-		<th>
+	<tr>
+		<td>Column Name</td>
+		<td>Description</td>
+	</tr>
+	<tr>
+		<td>Purpose</td>
+		<td>
 			Visitor tour purpose:<br>
 			0 = Work<br>
 			1 = Recreation<br>
 			2 = Dining Out
-		</th>
-	</td>
+		</td>
+	</tr>
 	<tr>
 		<td>DurationLo</td>
 		<td>Lower bound of tour duration</td>
@@ -4056,5 +4078,3 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 		<td>Distribution of Cargo stops</td>
 	</tr>
 </table>
-
-<
