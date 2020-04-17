@@ -9,6 +9,55 @@ The table below contains brief descriptions of the input files (under the **inpu
 * <a href="#population_synth_persons">Population Synthesizer Person Data</a>
 * <a href="#esri_hwy_node">ESRI Highway Network Node Input</a>
 * <a href="#esri_hwy_link">ESRI Highway Network Link Input</a>
+* <a href="#hwy_turns">Highway Network Turns File</a>
+* <a href="#hwy_link_turns">Highway Network Link Type Turns Table</a>
+* <a href="#hwy_link_turns_cost">Highway Network Link Type Turns Cost Table</a>
+* <a href="#esri_arc_att">ESRI Transit Network Arc Attributes Input</a>
+* <a href="#esri_transit_node">ESRI Transit Network Node Attributes Input</a>
+* <a href="#transit_binary_link">Transit Binary Link File</a>
+* <a href="#transit_binary_route">Transit Binary Route Table</a>
+* <a href="#transit_binary_stop">Transit Binary Stop Table</a>
+* <a href="#transit_transfer_proh">Transit Mode Transfer Prohibitions</a>
+* <a href="#transit_transfer_btwn">Transit Timed Transfers Between Routes</a>
+* <a href="#transit_fares">Transit Fares</a>
+* <a href="#bike_net_link">Bike Network Link Field List</a>
+* <a href="#bike_net_node">Bike Network Node Field List</a>
+* <a href="#transit_access_taps_am">Transit Drive Access TAPs for AM Period</a>
+* <a href="#transit_tap_ptype">Transit TAP PTYPE</a>
+* <a href="#zone_terminal_time">Zone Terminal Time</a>
+* <a href="#accessibilities">Accessibilities</a>
+* <a href="#bike_taz_logsum">Bike TAZ Logsum</a>
+* <a href="#bike_mgra_logsum">Bike MGRA Logsum</a>
+* <a href="#walk_mgra_equiv">Walk MGRA Equivalent Minutes</a>
+* <a href="#walk_mgra_tap_equiv">Walk MGRA TAP Equivalent Minutes</a>
+* <a href="#airport_trip_purpose">Airport Trip Purpose Distribution</a>
+* <a href="#airport_party_purpose">Airport Party Size by Purpose Distribution</a>
+* <a href="#airport_nights">Airport Number of Nights by Purpose Distribution</a>
+* <a href="#airport_income">Airport Income by Purpose Distribution</a>
+* <a href="#airport_departure">Airport Departure Time by Purpose Distribution</a>
+* <a href="#airport_arrival">Airport Arrival Time by Purpose Distribution</a>
+* <a href="#commercial_veh_friction">Commercial Vehicle Friction Factors Lookup Table</a>
+* <a href="#cross_border_purpose_no_sentri">Cross Border Model Tour Purpose Distribution for SENTRI Users</a>
+* <a href="#cross_border_entry_return">Cross Border Model Tour Entry and Return Distribution</a>
+* <a href="#cross_border_supercolonia">Cross Border Model Supercolonia</a>
+* <a href="#cross_border_wait_time">Cross Border Model Point of Entry Wait Time</a>
+* <a href="#cross_border_stops">Cross Border Model Stop Frequency</a>
+* <a href="#cross_border_stop_purpose">Cross Border Model Stop Purpose Distribution</a>
+* <a href="#cross_border_out_stop">Cross Border Model Outbound Stop Duration Distribution</a>
+* <a href="#cross_border_in_stop">Cross Border Model Inbound Stop Duration Distribution</a>
+* <a href="#external_trip">External Trip Table</a>
+* <a href="#external_internal">External Internal Control Totals</a>
+* <a href="#special_event">Special Event Information Data</a>
+* <a href="#special_event_party">Special Event Party Size Distribution</a>
+* <a href="#special_event_income">Special Events Model Income Distribution</a>
+* <a href="#visitor_business">Visitor Business Frequency Distribution</a>
+* <a href="#visitor_personal">Visitor Personal Frequency Distribution</a>
+* <a href="#visitor_party">Visitor Party Size Distribution</a>
+* <a href="#visitor_auto">Visitor Auto Availability</a>
+* <a href="#visitor_income">Visitor Income Distribution</a>
+* <a href="#visitor_tod">Visitor Tour Time of Day Distribution</a>
+* <a href="#visitor_stop">Visitor Stop Frequency Distribution</a>
+* <a href="#visitor_stop_purpose">Visitor Stop Purpose Distribution</a>
 
 <a id="mgra_based_input"></a>
 ### Master Geographic Reference Areas Inputs - `MGRA13_BASED_INPUT<<SCENARIO_YEAR>>.CSV`
@@ -1472,3 +1521,2540 @@ The table below contains brief descriptions of the input files (under the **inpu
 		</i></td>
 	</tr>
 </table>
+
+<a id="hwy_turns"></a>
+### Highway Network Turns File - `TURNS.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>from_id</td>
+		<td>The link id where to prohibit the turn from</td>
+	</tr>
+	<tr>
+		<td>to_id</td>
+		<td>The link id where to prohibit the turn to</td>
+	</tr>
+	<tr>
+		<td>penalty</td>
+		<td>The additional time (in minutes) added to the turn. the value "null" means no turn allowed.</td>
+	</tr>
+</table>
+
+<a id="hwy_link_turns"></a>
+### Highway Network Link Type Turns Table - `LINKTYPETURNS.DBF`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>FROM</td>
+		<td>from link class of 1 or 9</td>
+	</tr>
+	<tr>
+		<td>TO</td>
+		<td>to link class of 9 or 1</td>
+	</tr>
+	<tr>
+		<td>LEFT</td>
+		<td>additional time added to left turn movement (in mins)</td>
+	</tr>
+	<tr>
+		<td>RIGHT</td>
+		<td>additional time added to right turn movement (in mins)</td>
+	</tr>
+	<tr>
+		<td>STRAIGHT</td>
+		<td>additional time added to straight turn movement (in mins)</td>
+	</tr>
+	<tr>
+		<td>UTURN</td>
+		<td>additional time added to u-turn movement (in mins)</td>
+	</tr>
+</table>
+
+<a id="hwy_link_turns_cost"></a>
+### Highway Network Link Type Turns Cost Table - `LINKTYPETURNSCST.DBF`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>FROM</td>
+		<td>from link class of 1 or 9</td>
+	</tr>
+	<tr>
+		<td>TO</td>
+		<td>to link class of 9 or 1</td>
+	</tr>
+	<tr>
+		<td>LEFT</td>
+		<td>additional cost added to left turn movement (in cents)</td>
+	</tr>
+	<tr>
+		<td>RIGHT</td>
+		<td>additional cost added to right turn movement (in cents)</td>
+	</tr>
+	<tr>
+		<td>STRAIGHT</td>
+		<td>additional cost added to straight turn movement (in cents)</td>
+	</tr>
+	<tr>
+		<td>UTURN</td>
+		<td>additional cost added to uturn movement (in cents)</td>
+	</tr>
+</table>
+
+<a id="esri_arc_att"></a>
+### ESRI Transit Network Arc Attributes Input `TRCOV.E00`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>FNODE#</td>
+		<td>Arc/Info assigned node number at "from" end of arc.</td>
+	</tr>
+	<tr>
+		<td>TNODE#</td>
+		<td>Arc/Info assigned node number at "to" end of arc.</td>
+	</tr>
+	<tr>
+		<td>LPOLY#</td>
+		<td>Arc/Info assigned left polygon number.</td>
+	</tr>
+	<tr>
+		<td>RPOLY#</td>
+		<td>Arc/Info assigned right polygon number.</td>
+	</tr>
+	<tr>
+		<td>LENGTH</td>
+		<td>Arc/Info computed length of arc (feet).</td>
+	</tr>
+	<tr>
+		<td>TRCOV#</td>
+		<td>Arc/Info assigned unique, sequential ID number.</td>
+	</tr>
+	<tr>
+		<td>TRCOV-ID</td>
+		<td>User assigned unique, fixed ID number.</td>
+	</tr>
+	<tr>
+		<td>VOL1</td>
+		<td>Forecasted Daily Ridership (Whole Numbers)</td>
+	</tr>
+	<tr>
+		<td>VOL2</td>
+		<td>Program assigned volume.</td>
+	</tr>
+	<tr>
+		<td>FX</td>
+		<td>Arc/Info assigned x-coordinate at FNODE#.</td>
+	</tr>
+	<tr>
+		<td>FY</td>
+		<td>Arc/Info assigned y-coordinate at FNODE#.</td>
+	</tr>
+	<tr>
+		<td>TX</td>
+		<td>Arc/Info assigned x-coordinate at TNODE#.</td>
+	</tr>
+	<tr>
+		<td>TY</td>
+		<td>Arc/Info assigned y-coordinate at TNODE#.</td>
+	</tr>
+	<tr>
+		<td>TMP1</td>
+		<td>Temporary variable.</td>
+	</tr>
+	<tr>
+		<td>TMP2</td>
+		<td>Temporary variable.</td>
+	</tr>
+	<tr>
+		<td>RTNO</td>
+		<td>Program assigned route number.</td>
+	</tr>
+	<tr>
+		<td>LKNO</td>
+		<td>Program assigned sequential link number.</td>
+	</tr>
+	<tr>
+		<td>NM</td>
+		<td>Road name.</td>
+	</tr>
+	<tr>
+		<td>FXNM</td>
+		<td>Program assigned cross street name at "from" end of arc.</td>
+	</tr>
+	<tr>
+		<td>TXNM</td>
+		<td>Program assigned cross street name at "to" end of arc.</td>
+	</tr>
+	<tr>
+		<td>AN</td>
+		<td>Tranplan highway node number at "from" end.</td>
+	</tr>
+	<tr>
+		<td>BN</td>
+		<td>Tranplan highway node number at "to" end.</td>
+	</tr>
+	<tr>
+		<td>DIR</td>
+		<td>
+			Link direction, where:<br>
+			1 = Southbound<br>
+			2 = Eastbound<br>
+			3 = Northbound<br>
+			4 = Westbound
+		</td>
+	</tr>
+	<tr>
+		<td>OSPD</td>
+		<td>Observed speed.</td>
+	</tr>
+	<tr>
+		<td>IYR</td>
+		<td>Initial year that the arc is first opened to traffic</td>
+	</tr>
+	<tr>
+		<td>IJUR</td>
+		<td>
+			Initial jurisdiction controlling arc, where:<br>
+			1 = State facility
+			2 = Non-state Congestion Management Program (CMP) route<br>
+			3 = Regional Arterial System<br>
+			4 = Other Major roads<br>
+			5 = Local road
+		</td>
+	</tr>
+	<tr>
+		<td>IFC</td>
+		<td>
+			Initial circulation element functional classification, where:<br>
+			1 = Freeway<br>
+			2 = Prime Arterial<br>
+			3 = Major Arterial<br>
+			4 = Collector<br>
+			5 = Local Collector<br>
+			6 = Rural Collector<br>
+			7 = Local Street<br>
+			8 = Freeway to Freeway Ramp<br>
+			9 = Ramp<br>
+			10 = Zone Connector<br>
+			11 = Rail Line<br>
+			12 = Bus Street<br>
+			13 = ADT Link
+		</td>
+	</tr>
+	<tr>
+		<td>IHOV</td>
+		<td>
+			HOV indicator where:<br>
+			1 = Non-HOV facility<br>
+			2 = HOV facility
+		</td>
+	</tr>
+	<tr>
+		<td>ISPD</td>
+		<td>Initial posted speed (miles per hour)</td>
+	</tr>
+	<tr>
+		<td>IWAY</td>
+		<td>
+			Initial one- or two-way operation, where:<br>
+			1 = One-way
+			2 = Two-way
+		</td>
+	</tr>
+	<tr>
+		<td>IMED</td>
+		<td>
+			Initial median condition, where:<br>
+			1 = No Median<br>
+			2 = Raised Median<br>
+			3 = Center Left Turn Lane
+		</td>
+	</tr>
+	<tr>
+		<td>FWYLEN</td>
+		<td>Length of the segment the route travels on freeway (in miles)</td>
+	</tr>
+	<tr>
+		<td>ABLNO</td>
+		<td>Initial mid-block lanes in "from-to" direction for the off-peak hours.</td>
+	</tr>
+	<tr>
+		<td>ABLNA</td>
+		<td>Initial mid-block lanes in "from-to" direction for the AM peak.</td>
+	</tr>
+	<tr>
+		<td>ABLNP</td>
+		<td>Initial mid-block lanes in "from-to" direction for the PM peak.</td>
+	</tr>
+	<tr>
+		<td>ABAU</td>
+		<td>Initial auxiliary lanes in "from-to" direction.</td>
+	</tr>
+	<tr>
+		<td>ABCNT</td>
+		<td>
+			Initial intersection control type at "to" end, where:<br>
+			0 = No Control<br>
+			1 = Traffic Signal<br>
+			2 = All-way Stop Sign<br>
+			3 = Two-way Stop Sign<br>
+			4 = Ramp Meter<br>
+			5 = Ramp Meter with HOV Bypass<br>
+			6 = LRT Crossing<br>
+			7 = Toll Booth<br>
+			8 = Prevent Control
+		</td>
+	</tr>
+	<tr>
+		<td>ABTL</td>
+		<td>Initial intersection approach through lanes at "to" end.</td>
+	</tr>
+	<tr>
+		<td>ABRL</td>
+		<td>Initial intersection approach right turn lanes at "to" end.</td>
+	</tr>
+	<tr>
+		<td>ABLL</td>
+		<td>Initial intersection approach left turn lanes at "to" end.</td>
+	</tr>
+	<tr>
+		<td>ABTMO</td>
+		<td>Overall arc offpeak travel time in "from-to" direction.</td>
+	</tr>
+	<tr>
+		<td>ABTMA</td>
+		<td>Overall arc AM peak travel time in "from-to" direction.</td>
+	</tr>
+	<tr>
+		<td>ABTMP</td>
+		<td>Overall arc PM peak travel time in "from-to" direction.</td>
+	</tr>
+	<tr>
+		<td>ABSTP</td>
+		<td>
+			Transit stop restriction indicator where:<br>
+			0 = No restriction<br>
+			2 = Restricted transit stop in "from-to" direction
+		</td>
+	</tr>
+	<tr>
+		<td>BALNO...BASTP</td>
+		<td>Data in "to-from" direction</td>
+	</tr>
+	<tr>
+		<td>SRT1...SRT20</td>
+		<td>Transit Routes on arc, sorted on route number</td>
+	</tr>
+	<tr>
+		<td>MINMODE</td>
+		<td>
+			Transit type where:<br>
+			4 = Coaster Rail Line<br>
+			5 = Light Rail Transit (LRT) Line<br>
+			6 = Yellow Car Bus Rapid Transit (BRT)<br>
+			7 = Red Car Bus Rapid Transit (BRT)<br>
+			8 = Limited Express Bus<br>
+			9 = Express Bus<br>
+			10 = Local Bus
+		</td>
+	</tr>
+	<tr>
+		<td>LRTZONE</td>
+		<td>LRT fare zone, used for zone-based fare alternatives</td>
+	</tr>
+	<tr>
+		<td>CRZONE</td>
+		<td>Commute Rail fare zone, used for zone-based alternatives</td>
+	</tr>
+</table>
+
+<a id="esri_transit_node"></a>
+### ESRI Transit Network Node Attributes Input - `TRCOV.E00`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>ARC#</td>
+		<td>Arc/Info assigned TRCOV# of an arc at the node.</td>
+	</tr>
+	<tr>
+		<td>TRCOV#</td>
+		<td>Arc/Info assigned unique, sequential node identification number.</td>
+	</tr>
+	<tr>
+		<td>TRCOV-ID</td>
+		<td>User assigned unique node identification number.</td>
+	</tr>
+	<tr>
+		<td>XNM1</td>
+		<td>Program assigned cross street name.</td>
+	</tr>
+	<tr>
+		<td>XNM2</td>
+		<td>Program assigned cross street name.</td>
+	</tr>
+	<tr>
+		<td>TEMP</td>
+		<td>Temporary variable.</td>
+	</tr>
+	<tr>
+		<td>X-COORD</td>
+		<td>X coordinate in California State Plane coordinate system (in feet).</td>
+	</tr>
+	<tr>
+		<td>Y-COORD</td>
+		<td>Y coordinate in California State Plane coordinate system (in feet).</td>
+	</tr>
+	<tr>
+		<td>Z-COORD</td>
+		<td>Z coordinate – elevation (in feet).</td>
+	</tr>
+	<tr>
+		<td>IUCNT</td>
+		<td>Program assigned initial/upgrade control code for plotting.</td>
+	</tr>
+	<tr>
+		<td>SPHERE</td>
+		<td>
+			Sphere number, where:<br>
+			100 = Carlsbad<br>
+			200 = Chula Vista<br>
+			300 = Coronado<br>
+			400 = Del Mar<br>
+			500 = El Cajon<br>
+			600 = Encinitas<br>
+			700 = Escondido<br>
+			800 = Imperial Beach<br>
+			900 = La Mesa<br>
+			1000 = Lemon Grove<br>
+			1100 = National City<br>
+			1200 = Oceanside<br>
+			1300 = Poway<br>
+			1400-1499 = City of San Diego Planning Areas<br>
+			1500 = San Marcos<br>
+			1600 = Santee<br>
+			1700 = Solona Beach<br>
+			1800 = Vista<br>
+			1900-1999 = County of San Diego Planning Areas
+		</td>
+	</tr>
+	<tr>
+		<td>HNODE</td>
+		<td>Unique node number for Tranplan highway models</td>
+	</tr>
+	<tr>
+		<td>IYR</td>
+		<td>Initial year that the node first exists</td>
+	</tr>
+	<tr>
+		<td>IJUR</td>
+		<td>
+			Initial jurisdiction controlling intersection, where:<br>
+			1 = State facility<br>
+			2 = Non-state Congestion Management Program (CMP) route<br>
+			3 = Regional Arterial System<br>
+			4 = Other Major roads<br>
+			5 = Local road
+		</td>
+	</tr>
+	<tr>
+		<td>ICNT</td>
+		<td>
+			Initial intersection control at node, where:<br>
+			0 = No Control<br>
+			1 = Traffic Signal<br>
+			2 = All-way Stop Sign<br>
+			3 = Two-way Stop Sign<br>
+			4 = Ramp Meter<br>
+			5 = Ramp Meter with HOV Bypass<br>
+			6 = LRT Crossing<br>
+			7 = Toll Booth<br>
+			8 = Prevent Control
+		</td>
+	</tr>
+	<tr>
+		<td>TAP</td>
+		<td>
+			Transit Access Point, where:<br>
+			0 = Not a transit access point<br>
+			1-2500 = Transit access point
+		</td>
+	</tr>
+	<tr>
+		<td>TNODE</td>
+		<td>Unique node number for Tranplan transit models.</td>
+	</tr>
+	<tr>
+		<td>FZONE4</td>
+		<td>Fare zone for commuter rail.</td>
+	</tr>
+	<tr>
+		<td>FZONE6</td>
+		<td>Fare zone for limited bus.</td>
+	</tr>
+	<tr>
+		<td>FZONE7</td>
+		<td>Fare zone for express bus.</td>
+	</tr>
+	<tr>
+		<td>ISTOP</td>
+		<td>
+			Initial stop type, where:<br>
+			0,1 = No Stop<br>
+			4 = Commuter Rail<br>
+			5 = Light Rail<br>
+			6 = Yellow Car BRT<br>
+			7 = Red Car BRT<br>
+			8 = Limited Express<br>
+			9 = Express<br>
+			10 = Local
+		</td>
+	</tr>
+	<tr>
+		<td>IPARK</td>
+		<td>NO LONGER VALID</td>
+	</tr>
+	<tr>
+		<td>ITT</td>
+		<td>
+			Initial timed-transfer conditions, where:<br>
+			0 = Route not timed<br>
+			1 = Routes timed<br>
+			7 = San Ysidro Border
+		</td>
+	</tr>
+	<tr>
+		<td>USTOP</td>
+		<td>Upgrade stop type.</td>
+	</tr>
+	<tr>
+		<td>UPARK </td>
+		<td>NO LONGER VALID.</td>
+	</tr>
+	<tr>
+		<td>WVOL</td>
+		<td>Walk Access On/Offs; not used in input;</td>
+	</tr>
+	<tr>
+		<td>AVOL</td>
+		<td>Auto Access On/Offs; not used in input;</td>
+	</tr>
+	<tr>
+		<td>XVOL</td>
+		<td>Transfer Access On/Offs; not used in input;</td>
+	</tr>
+	<tr>
+		<td>TVOL</td>
+		<td>Total Access On/Offs; not used in input;</td>
+	</tr>
+</table>
+
+<a id="transit_binary_link"></a>
+### Transit Binary Link File - `TRLINK.BIN`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Route_id:</td>
+		<td>Sequential route number</td>
+	</tr>
+	<tr>
+		<td>Link_id</td>
+		<td>Link id associated with route</td>
+	</tr>
+	<tr>
+		<td>Direction</td>
+		<td>+ or -</td>
+	</tr>
+</table>
+
+<a id="transit_binary_route"></a>
+### Transit Binary Route Table - `TRRT.BIN`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Route_id</td>
+		<td>Sequential route number</td>
+	</tr>
+	<tr>
+		<td>Route_name</td>
+		<td>Route name and configuration</td>
+	</tr>
+	<tr>
+		<td>Mode</td>
+		<td>
+			Line Haul Mode of route:<br>
+			4 = coaster<br>
+			5 = sprinter/trolley<br>
+			8 = prem express<br>
+			9 = regular express<br>
+			10 = local bus
+		</td>
+	</tr>
+	<tr>
+		<td>AM_Headway</td>
+		<td>AM Period Headway</td>
+	</tr>
+	<tr>
+		<td>PM_Headway</td>
+		<td>PM Period Headway</td>
+	</tr>
+	<tr>
+		<td>OP_headway</td>
+		<td>Off-peak period headway</td>
+	</tr>
+	<tr>
+		<td>Config</td>
+		<td>Same as route_name</td>
+	</tr>
+	<tr>
+		<td>Fare</td>
+		<td>Route fare</td>
+	</tr>
+</table>
+
+<a id="transit_binary_stop"></a>
+### Transit Binary Stop Table - `TRSTOP.BIN`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Stop_id</td>
+		<td>Unique stop ID</td>
+	</tr>
+	<tr>
+		<td>Route_id</td>
+		<td>Sequential route number</td>
+	</tr>
+	<tr>
+		<td>Link_id</td>
+		<td>Link id associated with route</td>
+	</tr>
+	<tr>
+		<td>Pass_count</td>
+		<td>Number of times the route passes this stop. Most of value is one, some value is 2</td>
+	</tr>
+	<tr>
+		<td>Milepost</td>
+		<td>Stop mile post</td>
+	</tr>
+	<tr>
+		<td>Longitude</td>
+		<td>Stop Longitude</td>
+	</tr>
+	<tr>
+		<td>Latitude</td>
+		<td>Stop Latitude</td>
+	</tr>
+	<tr>
+		<td>NearNode</td>
+		<td>Node number that stop is nearest to</td>
+	</tr>
+	<tr>
+		<td>FareZone</td>
+		<td>Zones defined in Fare System</td>
+	</tr>
+	<tr>
+		<td>StopName</td>
+		<td>Name of Stop</td>
+	</tr>
+	<tr>
+		<td>MODE_NAME</td>
+		<td>
+			Line haul mode name:<br>
+			Transfer<br>
+			Center City Walk<br>
+			Walk Access<br>
+			Commuter Rail<br>
+			Light Rail<br>
+			Regional BRT (Yellow)<br>
+			Regional BRT (Red)<br>
+			Limited Express<br>
+			Express<br>
+			Local
+		</td>
+	</tr>
+	<tr>
+		<td>MODE_ID</td>
+		<td>
+			Mode ID<br>
+			1 = Transfer<br>
+			2 = Center City Walk<br>
+			3 = Walk Access<br>
+			4 = Commuter Rail<br>
+			5 = Light Rail<br>
+			6 = Regional BRT (Yellow)<br>
+			7 = Regional BRT (Red)<br>
+			8 = Limited Express<br>
+			9 = Express<br>
+			10 = Local
+		</td>
+	</tr>
+	<tr>
+		<td>PREMODE</td>
+		<td>
+			Premium Transit mode?<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>EXPBSMODE</td>
+		<td>
+			Express bus mode?<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>LOCMODE</td>
+		<td>
+			Local bus mode?<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>OP_TRNTIME</td>
+		<td>
+			Off peak transcad matrix used by mode:<br>
+			*oploctime<br>
+			*oppretime
+		</td>
+	</tr>
+	<tr>
+		<td>AM_TRNTIME</td>
+		<td>
+			AM peak transcad matrix used by mode:<br>
+			*amloctime<br>
+			*ampretime
+		</td>
+	</tr>
+	<tr>
+		<td>PM_TRNTIME</td>
+		<td>
+			PM peak transcad matrix used by mode:<br>
+			*pmloctime<br>
+			*pmpretime
+		</td>
+	</tr>
+	<tr>
+		<td>MODE_ACCES</td>
+		<td>Mode of access (1)</td>
+	</tr>
+	<tr>
+		<td>MODE_EGRES</td>
+		<td>Mode of egress (1)</td>
+	</tr>
+	<tr>
+		<td>WT_IVTPK</td>
+		<td>Weight for peak in-vehicle time: 1, 1.5, or 1.8</td>
+	</tr>
+	<tr>
+		<td>WT_FWTPK</td>
+		<td>Weight for peak first wait time: 1, 1.5</td>
+	</tr>
+	<tr>
+		<td>WT_XWTPK</td>
+		<td>Weight for peak transfer wait time: 1, 3</td>
+	</tr>
+	<tr>
+		<td>WT_FAREPK</td>
+		<td>Weight for peak fare: 0.46, 0.60, 0.63, 0.67, 1</td>
+	</tr>
+	<tr>
+		<td>WT_IVTOP</td>
+		<td>Weight for off-peak in-vehicle time: 1, 1.5, or 1.6</td>
+	</tr>
+	<tr>
+		<td>WT_FWTOP</td>
+		<td>Weight for off-peak first wait time: 1, 1.5</td>
+	</tr>
+	<tr>
+		<td>WT_XWTOP</td>
+		<td>Weight for off-peak transfer wait time: 1, 3</td>
+	</tr>
+	<tr>
+		<td>WT_FAREOP</td>
+		<td>Weight for off-peak fare: 0.23, 0.51, 0.52, 0.54, 0.58, 1</td>
+	</tr>
+	<tr>
+		<td>FARE</td>
+		<td>Transit fare: $0, $1.25, $1.50, $2.50, $3.00, $3.50</td>
+	</tr>
+	<tr>
+		<td>DWELLTIME</td>
+		<td>Dwell time: 0, 0.3, 0.5</td>
+	</tr>
+	<tr>
+		<td>FARETYPE</td>
+		<td>
+			Fare Type:<br>
+			1 = Bus<br>
+			2 = Rail
+		</td>
+	</tr>
+	<tr>
+		<td>FAREFIELD</td>
+		<td>
+			Fare Field:<br>
+			coaster fare<br>
+			lightrail fare
+		</td>
+	</tr>
+	<tr>
+		<td>CRMODE</td>
+		<td>Boolean if Commuter rail available</td>
+	</tr>
+	<tr>
+		<td>LRMODE</td>
+		<td>Boolean if light rail available</td>
+	</tr>
+	<tr>
+		<td>XFERPENTM</td>
+		<td>Transfer Penalty time: 5 minutes</td>
+	</tr>
+	<tr>
+		<td>WTXFERTM</td>
+		<td>Transfer Wait time: 1 minute</td>
+	</tr>
+	<tr>
+		<td>TRNTIME_EA</td>
+		<td>Early AM transit time impedance</td>
+	</tr>
+	<tr>
+		<td>TRNTIME_AM</td>
+		<td>AM transit time impedance</td>
+	</tr>
+	<tr>
+		<td>TRNTIME_MD</td>
+		<td>Midday transit time impedance</td>
+	</tr>
+	<tr>
+		<td>TRNTIME_PM</td>
+		<td>PM transit time impedance</td>
+	</tr>
+	<tr>
+		<td>TRNTIME_EV</td>
+		<td>Evening transit time impedance</td>
+	</tr>
+</table>
+
+<a id="transit_transfer_proh"></a>
+### Transit Mode Transfer Prohibitions - `MODEXFER.DBF`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>FROM</td>
+		<td>
+			From mode code:<br>
+			1 = Transfer<br>
+			2 = Center City Walk<br>
+			3 = Walk Access<br>
+			4 = Commuter Rail<br>
+			5 = Light Rail<br>
+			6 = Regional BRT (Yellow)<br>
+			7 = Regional BRT (Red)<br>
+			8 = Limited Express<br>
+			9 = Express<br>
+			10 = Local
+		</td>
+	</tr>
+	<tr>
+		<td>TO</td>
+		<td>
+			To mode code:<br>
+			1 = Transfer<br>
+			2 = Center City Walk<br>
+			3 = Walk Access<br>
+			4 = Commuter Rail<br>
+			5 = Light Rail<br>
+			6 = Regional BRT (Yellow)<br>
+			7 = Regional BRT (Red)<br>
+			8 = Limited Express<br>
+			9 = Express<br>
+			10 = Local
+		</td>
+	</tr>
+	<tr>
+		<td>STOP</td>
+		<td>?</td>
+	</tr>
+	<tr>
+		<td>PROHIBITIO</td>
+		<td>
+			Prohibit transfer:<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>XFER_PENAL</td>
+		<td>Transfer Penalty</td>
+	</tr>
+	<tr>
+		<td>FARE</td>
+		<td>Fare</td>
+	</tr>
+	<tr>
+		<td>WAIT_TIME</td>
+		<td>Wait time</td>
+	</tr>
+</table>
+
+<a id="transit_transfer_btwn"></a>
+### Transit Timed Transfers Between Routes - `TIMEXFER.BIN`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>FROM_LINE</td>
+		<td>From Route Number</td>
+	</tr>
+	<tr>
+		<td>TO_LINE</td>
+		<td>To Route Number</td>
+	</tr>
+	<tr>
+		<td>BOARD_STOP</td>
+		<td>The stop where the transfer happen from line to line.</td>
+	</tr>
+	<tr>
+		<td>WAIT_TIME</td>
+		<td>Wait time</td>
+	</tr>
+</table>
+
+<a id="transit_fares"></a>
+### Transit Fares - `FARESMTX`
+
+Transit fares between TAP pairs
+
+<table>
+	<tr>
+		<th>Table Name</th>
+	</tr>
+	<tr>
+		<td>Coaster fare</td>
+	</tr>
+	<tr>
+		<td>Lightrail fare</td>
+	</tr>
+</table>
+
+<a id="bike_net_link"></a>
+### Bike Network Link Field List - `SANDAG_BIKE_NET.DBF`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Roadsegid</td>
+		<td>Road Segment ID</td>
+	</tr>
+	<tr>
+		<td>Rd20full</td>
+		<td>Road Name</td>
+	</tr>
+	<tr>
+		<td>A</td>
+		<td>Foreign key of first node</td>
+	</tr>
+	<tr>
+		<td>B</td>
+		<td>Foreign key of second node</td>
+	</tr>
+	<tr>
+		<td>Distance</td>
+		<td>Arc length of link (ft)</td>
+	</tr>
+	<tr>
+		<td>AB_Gain</td>
+		<td>Cumulative non-negative increase in elevation from A to B nodes (ft)</td>
+	</tr>
+	<tr>
+		<td>BA_Gain</td>
+		<td>Cumulative non-negative increase in elevation from B to A nodes (ft)</td>
+	</tr>
+	<tr>
+		<td>ABBikeClas</td>
+		<td>Type of Bike Facility in AB direction</td>
+	</tr>
+	<tr>
+		<td>BABikeClas</td>
+		<td>Type of Bike Facility in BA direction</td>
+	</tr>
+	<tr>
+		<td>AB_Lanes</td>
+		<td>Presence of vehicle Lanes in AB direction</td>
+	</tr>
+	<tr>
+		<td>BA_Lanes</td>
+		<td>Presence of vehicle Lanes in BA direction</td>
+	</tr>
+	<tr>
+		<td>Func_Class</td>
+		<td>Type of Road Facility</td>
+	</tr>
+	<tr>
+		<td>Bike2Sep</td>
+		<td>Physically-separated on-street bike lane</td>
+	</tr>
+	<tr>
+		<td>Bike3Blvd</td>
+		<td>Bicycle boulevards</td>
+	</tr>
+	<tr>
+		<td>SPEED</td>
+		<td>bike speeds in miles/hour</td>
+	</tr>
+	<tr>
+		<td>Scenicldx</td>
+		<td>Scenic index represents the closeness to the ocean and parks</td>
+	</tr>
+	<tr>
+		<td>Path</td>
+		<td>Null</td>
+	</tr>
+	<tr>
+		<td>Shape_Leng</td>
+		<td>length of the link (ft) </td>
+	</tr>
+</table>
+
+<a id="bike_net_node"></a>
+### Bike Network Node Field List - `SANDAG_BIKE_NODE.DBF`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>NodeLev_ID</td>
+		<td>Node Unique Identifier</td>
+	</tr>
+	<tr>
+		<td>MGRA</td>
+		<td>MGRA ID for Centroids</td>
+	</tr>
+	<tr>
+		<td>TAZ</td>
+		<td>TAZ ID for Centroids</td>
+	</tr>
+	<tr>
+		<td>TAP</td>
+		<td>TAP ID</td>
+	</tr>
+	<tr>
+		<td>XCOORD</td>
+		<td>X Coordinate of Node in NAD 1983 State Plane California Region VI FIPS: 0406 (ft)</td>
+	</tr>
+	<tr>
+		<td>YCOORD</td>
+		<td>Y Coordinate of Node in NAD 1983 State Plane California Region VI FIPS: 0406(ft)</td>
+	</tr>
+	<tr>
+		<td>ZCOORD</td>
+		<td>Elevation (ft)</td>
+	</tr>
+	<tr>
+		<td>Signal</td>
+		<td>Traffic Signal Presence:1: Presence; 0: Absence</td>
+	</tr>
+</table>
+
+<a id="transit_access_taps_am"></a>
+### Transit Drive Access TAPs for AM Period - `ACCESSAM.CSV`
+
+The file is organized into two sections for each TAZ. The first section is a TAZ and the number of TAPs with PNR lots that are auto accessible from the TAZ. The second section is the TAP, travel time (min) \*100 and distance (mile) \*100.
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>TAZ</td>
+		<td>TAZ</td>
+	</tr>
+	<tr>
+		<td>TAP</td>
+		<td>Transit access point</td>
+	</tr>
+	<tr>
+		<td>Time</td>
+		<td>Minutes in hundreds</td>
+	</tr>
+	<tr>
+		<td>Distance</td>
+		<td>Miles in hundreds</td>
+	</tr>
+	<tr>
+		<td>Mode</td>
+		<td>
+			4 = Commuter Rail<br>
+			5 = LRT<br>
+			6 = Freeway Rapid<br>
+			7 = Arterial Rapid<br>
+			8 = Premium Express<br>
+			9 = Express<br>
+			10 = Local
+		</td>
+	</tr>
+</table>
+
+<a id="transit_tap_ptype"></a>
+### Transit TAP PTYPE - `TAP.PTYPE`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>TAP</td>
+		<td>Transit access point</td>
+	</tr>
+	<tr>
+		<td>Lot_id</td>
+		<td>Parking lot id</td>
+	</tr>
+	<tr>
+		<td>ptype</td>
+		<td>
+			Parking type:<br>
+			1 = formal parking<br>
+			2 = other parking<br>
+			3 = other light rail trolley parking<br>
+			4 or 5 = non-formal parking area based on the on-board survey
+		</td>
+	</tr>
+	<tr>
+		<td>TAZ</td>
+		<td>TAZ where the P&R lot is located</td>
+	</tr>
+	<tr>
+		<td>capacity</td>
+		<td>Number of stalls in the parking lot </td>
+	</tr>
+	<tr>
+		<td>distance</td>
+		<td>Distance from lot to TAP (feet)</td>
+	</tr>
+	<tr>
+		<td>mode</td>
+		<td>Mode ID</td>
+	</tr>
+</table>
+
+<a id="zone_terminal_time"></a>
+### Zone Terminal Time - `ZONE.TERM`
+
+<table>
+	<tr>
+		<th>Zone</th>
+		<th>TAZ number</th>
+	</tr>
+	<tr>Terminal time</tr>
+	<tr>Terminal time (3, 4, 5, 7, 10 minutes)</tr>
+</table>
+
+<a id="accessibilities"></a>
+### Accessibilities - `ACCESSIBILITIES.CSV`
+
+<table>
+	<tr>
+		<th>No.</th>
+		<th>Description</th>
+		<th>Model Utilization</th>
+		<th>Attraction Size Variable</th>
+		<th>Travel Cost</th>
+		<th>Dispersion Coefficient</th>
+	</tr>
+	<tr>
+		<td>1</td>
+		<td>Access to non-mandatory attractions by SOV in off-peak</td>
+		<td>Car ownership</td>
+		<td>Total weighted employment for all purposes </td>
+		<td>Generalized SOV time including tolls</td>
+		<td>-0.05</td>
+	</tr>
+	<tr>
+		<td>2</td>
+		<td>Access to non-mandatory attractions by transit in off peak</td>
+		<td>Car ownership</td>
+		<td>Total weighted employment for all purposes </td>
+		<td>Generalized best path walk-to-transit time including fares </td>
+		<td>-0.05</td>
+	</tr>
+	<tr>
+		<td>3</td>
+		<td>Access to non-mandatory attractions by walk</td>
+		<td>Car ownership</td>
+		<td>Total weighted employment for all purposes </td>
+		<td>SOV off-peak distance (set to 999 if >3)</td>
+		<td>-1</td>
+	</tr>
+	<tr>
+		<td>4-6</td>
+		<td>Access to non-mandatory attractions by all modes except HOV</td>
+		<td>CDAP</td>
+		<td>Total weighted employment for all purposes </td>
+		<td>Off-peak mode choice logsums (SOV skims for ipersons) segmented by 3 car-availability groups </td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>7-9</td>
+		<td>Access to non-mandatory attractions by all modes except SOV</td>
+		<td>CDAP</td>
+		<td>Total weighted employment for all purposes </td>
+		<td>Off-peak mode choice logsums (HOV skims for interaction) segmented by 3 car-availability groups </td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>10-12</td>
+		<td>Access to shopping attractions by all modes except SOV </td>
+		<td>Joint tour frequency</td>
+		<td>Weighted employment for shopping</td>
+		<td>Off-peak mode choice logsum (HOV skims) segmented by 3 HH adult car-availability groups</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>13-15</td>
+		<td>Access to maintenance attractions by all modes except SOV</td>
+		<td>Joint tour frequency</td>
+		<td>Weighted employment for maintenance</td>
+		<td>Off-peak mode choice logsum (HOV skims) segmented by 3 adult car-availability groups</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>16-18</td>
+		<td>Access to eating-out attractions by all modes except SOV</td>
+		<td>Joint tour frequency</td>
+		<td>Weighted employment for eating out</td>
+		<td>Off-peak mode choice logsum (HOV skims) segmented by 3 adult HH car-availability groups</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>19-21</td>
+		<td>Access to visiting attractions by all modes except SOV</td>
+		<td>Joint tour frequency</td>
+		<td>Total households</td>
+		<td>Off-peak mode choice logsum (HOV skims) segmented by 3 adult car-availability groups</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>22-24</td>
+		<td>Access to discretionary attractions by all modes except SOV</td>
+		<td>Joint tour frequency</td>
+		<td>Weighted employment for discretionary</td>
+		<td>Off-peak mode choice logsum (HOV skims) segmented by 3 adult car-availability groups</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>25-27</td>
+		<td>Access to escorting attractions by all modes except SOV</td>
+		<td>Allocated tour frequency</td>
+		<td>Total households</td>
+		<td>AM mode choice logsum (HOV skims) segmented by 3 adult car-availability groups</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>28-30</td>
+		<td>Access to shopping attractions by all modes except HOV </td>
+		<td>Allocated tour frequency</td>
+		<td>Weighted employment for shopping</td>
+		<td>Off-peak mode choice logsum (SOV skims) segmented by 3 adult car-availability groups</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>31-33</td>
+		<td>Access to maintenance attractions by all modes except HOV</td>
+		<td>Allocated tour frequency</td>
+		<td>Weighted employment for maintenance</td>
+		<td>Off-peak mode choice logsum (SOV skims) segmented by 3 adult car-availability groups</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>34-36</td>
+		<td>Access to eating-out attractions by all modes except HOV</td>
+		<td>Individual tour frequency</td>
+		<td>Weighted employment for eating out</td>
+		<td>Off-peak mode choice logsum (SOV skims) segmented by 3 car-availability groups</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>36-39</td>
+		<td>Access to visiting attractions by all modes except HOV</td>
+		<td>Individual tour frequency</td>
+		<td>Total households</td>
+		<td>Off-peak mode choice logsum (SOV skims) segmented by 3 car-availability groups</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>40-41</td>
+		<td>Access to discretionary attractions by all modes except HOV</td>
+		<td>Individual tour frequency</td>
+		<td>Weighted employment for discretionary</td>
+		<td>Off-peak mode choice logsum (SOV skims) segmented by 3 car-availability groups</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>43-44</td>
+		<td>Access to at-work attractions by all modes except HOV</td>
+		<td>Individual sub-tour frequency</td>
+		<td>Weighted employment for at work</td>
+		<td>Off-peak mode choice logsum (SOV skims) segmented by adult 2 car-availability groups (0 cars and cars equal or graeter than workers)</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>45</td>
+		<td>Access to all attractions by all modes of transport in the peak</td>
+		<td>Work location, CDAP</td>
+		<td>Total weighted employment for all purposes </td>
+		<td>Peak mode choice logsums</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>46</td>
+		<td>Access to at-work attractions by walk</td>
+		<td>Individual sub-tour frequency</td>
+		<td>Weighted employment for at work</td>
+		<td>SOV off-peak distance (set to 999 if >3)</td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>47</td>
+		<td>Access to all households by all modes of transport in the peak</td>
+		<td>Not currently used</td>
+		<td>Total weighted households for all purposes </td>
+		<td>Generalized best path walk-to-transit time including fares </td>
+		<td>1</td>
+	</tr>
+	<tr>
+		<td>48</td>
+		<td>MGRA id</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+</table>
+
+<a id="bike_taz_logsum"></a>
+### Bike TAZ Logsum - `BIKETAZLOGSUM.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>i</td>
+		<td>Origin TAZ</td>
+	</tr>
+	<tr>
+		<td>j</td>
+		<td>Destination TAZ</td>
+	</tr>
+	<tr>
+		<td>Logsum</td>
+		<td>Logsum - a measure of the closeness of the origin and the destination of the trip</td>
+	</tr>
+	<tr>
+		<td>time</td>
+		<td>Time (In minutes) </td>
+	</tr>
+</table>
+
+<a id="bike_mgra_logsum"></a>
+### Bike MGRA Logsum - `BIKEMGRALOGSUM.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>i</td>
+		<td>Origin of MGRA</td>
+	</tr>
+	<tr>
+		<td>j</td>
+		<td>Destination of MGRA</td>
+	</tr>
+	<tr>
+		<td>Logsum</td>
+		<td>Logsum - a measure of the closeness of the origin and the destination of the trip</td>
+	</tr>
+	<tr>
+		<td>time</td>
+		<td>Time (in minutes) </td>
+	</tr>
+</table>
+
+<a id="walk_mgra_equiv"></a>
+### Walk MGRA Equivalent Minutes - `WALKMGRAEQUIVMINUTES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>i</td>
+		<td>Origin (MGRA)</td>
+	</tr>
+	<tr>
+		<td>j</td>
+		<td>Destination (MGRA)</td>
+	</tr>
+	<tr>
+		<td>percieved</td>
+		<td>Percieved time to walk</td>
+	</tr>
+	<tr>
+		<td>actual</td>
+		<td>Actual time to walk (minutes)</td>
+	</tr>
+	<tr>
+		<td>gain</td>
+		<td>Gain in elevation</td>
+	</tr>
+</table>
+
+<a id="walk_mgra_tap_equiv"></a>
+### Walk MGRA TAP Equivalent Minutes - `WALKMGRATAPEQUIVMINUTES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>mgra</td>
+		<td>Origin (MGRA)</td>
+	</tr>
+	<tr>
+		<td>TAP</td>
+		<td>Transit access point</td>
+	</tr>
+	<tr>
+		<td>boardingPerceived</td>
+		<td>Boarding TAP perceived time</td>
+	</tr>
+	<tr>
+		<td>boardingActual</td>
+		<td>Boarding TAP actual time</td>
+	</tr>
+	<tr>
+		<td>alightingPerceived</td>
+		<td>Alighting TAP perceived time</td>
+	</tr>
+	<tr>
+		<td>alightingActual</td>
+		<td>Alighting TAP actual time</td>
+	</tr>
+	<tr>
+		<td>boardingGain</td>
+		<td>Boarding gain in elevation</td>
+	</tr>
+	<tr>
+		<td>alightingGain</td>
+		<td>Alighting gain in elevation</td>
+	</tr>
+</table>
+
+<a id="airport_trip_purpose"></a>
+### Airport Trip Purpose Distribution - `AIRPORT_PURPOSE.SAN.CSV AND AIRPORT_PURPOSE.CBX.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Purpose</td>
+		<td>
+			Trip Purpose:<br>
+			0 = Resident Business<br>
+			1 = Resident Personal<br>
+			2 = Visitor Business<br>
+			3 = Visitor Personal<br>
+			4 = External
+		</td>
+	</tr>
+	<tr>
+		<td>Percent</td>
+		<td>Distribution of Trips in trip purpose</td>
+	</tr>
+</table>
+
+<a id="airport_party_purpose"></a>
+### Airport Party Size by Purpose Distribution - `AIRPORT_PARTY.SAN.CSV AND AIRPORT_PARTY.CBX.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Party</td>
+		<td>Party size (0 through 5+)</td>
+	</tr>
+	<tr>
+		<td>purp0_perc</td>
+		<td>Distribution for Resident Business purpose</td>
+	</tr>
+	<tr>
+		<td>purp1_perc</td>
+		<td>Distribution for Resident Personal purpose</td>
+	</tr>
+	<tr>
+		<td>purp2_perc</td>
+		<td>Distribution for Visitor Business purpose</td>
+	</tr>
+	<tr>
+		<td>purp3_perc</td>
+		<td>Distribution for Visitor Personal purpose</td>
+	</tr>
+	<tr>
+		<td>purp4_perc</td>
+		<td>Distribution for External purpose</td>
+	</tr>
+</table>
+
+<a id="airport_nights"></a>
+### Airport Number of Nights by Purpose Distribution - `AIRPORT_NIGHTS.SAN.CSV AND AIRPORT_NIGHTS.CBX.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Nights</td>
+		<td>Number of Nights stayed (0 through 14+)</td>
+	</tr>
+	<tr>
+		<td>purp1_perc</td>
+		<td>Distribution for Resident Personal purpose</td>
+	</tr>
+	<tr>
+		<td>purp2_perc</td>
+		<td>Distribution for Visitor Business purpose</td>
+	</tr>
+	<tr>
+		<td>purp3_perc</td>
+		<td>Distribution for Visitor Personal purpose</td>
+	</tr>
+	<tr>
+		<td>purp4_perc</td>
+		<td>Distribution for External purpose</td>
+	</tr>
+</table>
+
+<a id="airport_income"></a>
+### Airport Income by Purpose Distribution - `AIRPORT_INCOME.SAN.CSV AND AIRPORT_INCOME.CBX.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Income group</td>
+		<td>
+			Household income:<br>
+			0 = Less than $25K<br>
+			1 = $25K – $50K<br>
+			2 = $50K – $75K<br>
+			3 = $75K – $100K<br>
+			4 = $100K – $125K<br>
+			5 = $125K – $150K<br>
+			6 = $150K – $200K<br>
+			7 = $200K plus
+		</td>
+	</tr>
+	<tr>
+		<td>purp1_perc</td>
+		<td>Distribution for Resident Personal purpose</td>
+	</tr>
+	<tr>
+		<td>purp2_perc</td>
+		<td>Distribution for Visitor Business purpose</td>
+	</tr>
+	<tr>
+		<td>purp3_perc</td>
+		<td>Distribution for Visitor Personal purpose</td>
+	</tr>
+	<tr>
+		<td>purp4_perc</td>
+		<td>Distribution for External purpose</td>
+	</tr>
+</table>
+
+<a id="airport_departure"></a>
+### Airport Departure Time by Purpose Distribution - `AIRPORT_DEPARTURE.SAN.CSV` and `AIRPORT_DEPARTURE.CBX.CSV`
+
+<table>
+	<tr>
+		<th>Period</th>
+		<th>
+			Departure Period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</th>
+	</tr>
+	<tr>
+		<td>purp1_perc</td>
+		<td>Distribution for Resident Personal purpose</td>
+	</tr>
+	<tr>
+		<td>purp2_perc</td>
+		<td>Distribution for Visitor Business purpose</td>
+	</tr>
+	<tr>
+		<td>purp3_perc</td>
+		<td>Distribution for Visitor Personal purpose</td>
+	</tr>
+	<tr>
+		<td>purp4_perc</td>
+		<td>Distribution for External purpose</td>
+	</tr>
+</table>
+
+<a id="airport_arrival"></a>
+### Airport Arrival Time by Purpose Distribution - `AIRPORT_ARRIVAL.SAN.CSV` and `AIRPORT_ARRIVAL.CBX.CSV`
+
+<table>
+	<tr>
+		<th>Period</th>
+		<th>
+			Arrival Period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</th>
+	</tr>
+	<tr>
+		<td>purp1_perc</td>
+		<td>Distribution for Resident Personal purpose</td>
+	</tr>
+	<tr>
+		<td>purp2_perc</td>
+		<td>Distribution for Visitor Business purpose</td>
+	</tr>
+	<tr>
+		<td>purp3_perc</td>
+		<td>Distribution for Visitor Personal purpose</td>
+	</tr>
+	<tr>
+		<td>purp4_perc</td>
+		<td>Distribution for External purpose</td>
+	</tr>
+</table>
+
+<a id="commercial_veh_friction"></a>
+### Commercial Vehicle Friction Factors Lookup Table - `COMMVEHFF.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Time</td>
+		<td>Travel time between TAZs in minutes</td>
+	</tr>
+	<tr>
+		<td>FF</td>
+		<td>Friction factors used in gravity model</td>
+	</tr>
+</table>
+
+<a id="cross_border_purpose_no_sentri"></a>
+### Cross Border Model Tour Purpose Distribution for Non-SENTRI Users - `CROSSBORDER_TOURPURPOSE_NONSENTRI.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Purpose</td>
+		<td>
+			Tour Purpose:<br>
+			0 = Work<br>
+			1 = School<br>
+			2 = Cargo<br>
+			3 = Shop<br>
+			4 = Visit<br>
+			5 = Other
+		</td>
+	</tr>
+	<tr>
+		<td>Percent</td>
+		<td>Distribution of Tours by tour purpose for non-sentri users</td>
+	</tr>
+</table>
+
+<a id="cross_border_entry_return"></a>
+### Cross Border Model Tour Entry and Return Distribution - `CROSSBORDER_TOURENTRYANDRETURN.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Purpose</td>
+		<td>
+			Tour Purpose:<br>
+			0 = Work<br>
+			1 = School<br>
+			2 = Cargo<br>
+			3 = Shop<br>
+			4 = Visit<br>
+			5 = Other
+		</td>
+	</tr>
+	<tr>
+		<td>EntryPeriod</td>
+		<td>
+			Entry Period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>Return Period</td>
+		<td>
+			Return Period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>Percent</td>
+		<td>Distribution of tours in entry and return period time slots</td>
+	</tr>
+</table>
+
+<a id="cross_border_supercolonia"></a>
+### Cross Border Model Supercolonia - `CROSSBORDER_SUPERCOLONIA.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Supercolonia_ID</td>
+		<td>Super colonia ID</td>
+	</tr>
+	<tr>
+		<td>Population</td>
+		<td>Population of the super colonia</td>
+	</tr>
+	<tr>
+		<td>Distance_poe0</td>
+		<td>Distance from colonia to point of entry 0 (San Ysidro)</td>
+	</tr>
+	<tr>
+		<td>Distance_poe1</td>
+		<td>Distance from colonia to point of entry 1 (Otay Mesa)</td>
+	</tr>
+	<tr>
+		<td>Distance_poe2</td>
+		<td>Distance from colonia to point of entry 2 (Tecate)</td>
+	</tr>
+</table>
+
+<a id="cross_border_wait_time"></a>
+### Cross Border Model Point of Entry Wait Time - `CROSSBORDER_POINTOFENTRYWAITTIME.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>poe</td>
+		<td>Point of Entry number (0, 1, 2, 3, or 4)</td>
+	</tr>
+	<tr>
+		<td>StartHour</td>
+		<td>Start Hour (1 through 12)</td>
+	</tr>
+	<tr>
+		<td>EndHour</td>
+		<td>End Hour (1 through 12)</td>
+	</tr>
+	<tr>
+		<td>StartPeriod</td>
+		<td>
+			Start Period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>EndPeriod</td>
+		<td>
+			End Period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>StandardWait</td>
+		<td>Standard wait time</td>
+	</tr>
+	<tr>
+		<td>SENTRIWait</td>
+		<td>SENTRI users wait time</td>
+	</tr>
+	<tr>
+		<td>PedestrianWait</td>
+		<td>Pedestrian wait time</td>
+	</tr>
+</table>
+
+<a id="cross_border_stops"></a>
+### Cross Border Model Stop Frequency - `CROSSBORDER_STOPFREQUENCY.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Purpose</td>
+		<td>
+			Tour Purpose:<br>
+			0 = Work<br>
+			1 = School<br>
+			2 = Cargo<br>
+			3 = Shop<br>
+			4 = Visit<br>
+			5 = Other
+		</td>
+	</tr>
+	<tr>
+		<td>DurationLo</td>
+		<td>Lower bound of tour duration (0, 4, or 8)</td>
+	</tr>
+	<tr>
+		<td>DurationHi</td>
+		<td>Upper bound of tour duration (4, 8, or 24)</td>
+	</tr>
+	<tr>
+		<td>Outbound</td>
+		<td>Number of stops on the outbound (0, 1, 2, 3+)</td>
+	</tr>
+	<tr>
+		<td>Inbound</td>
+		<td>Number of stops on the inbound (0, 1, 2, 3+)</td>
+	</tr>
+	<tr>
+		<td>Percent</td>
+		<td>Distribution of tours by purpose, duration, number of outbound/inbound stops</td>
+	</tr>
+</table>
+
+<a id="cross_border_stop_purpose"></a>
+### Cross Border Model Stop Purpose Distribution - `CROSSBORDER_STOPPURPOSE.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>TourPurp</td>
+		<td>
+			Tour Purpose:<br>
+			0 = Work<br>
+			1 = School<br>
+			2 = Cargo<br>
+			3 = Shop<br>
+			4 = Visit<br>
+			5 = Other
+		</td>
+	</tr>
+	<tr>
+		<td>Inbound</td>
+		<td>Boolean for whether stop is inbound (0=No, 1=Yes)</td>
+	</tr>
+	<tr>
+		<td>StopNum</td>
+		<td>Stop number on tour (1, 2, or 3)</td>
+	</tr>
+	<tr>
+		<td>Multiple</td>
+		<td>Boolean for whether there are multiple stops on tour (0=No, 1=Yes)</td>
+	</tr>
+	<tr>
+		<td>StopPurp0</td>
+		<td>Distribution of Work stops</td>
+	</tr>
+	<tr>
+		<td>StopPurp1</td>
+		<td>Distribution of School stops</td>
+	</tr>
+	<tr>
+		<td>StopPurp2</td>
+		<td>Distribution of Cargo stops</td>
+	</tr>
+	<tr>
+		<td>StopPurp3</td>
+		<td>Distribution of Shopping stops</td>
+	</tr>
+	<tr>
+		<td>StopPurp4</td>
+		<td>Distribution of Visiting stops</td>
+	</tr>
+	<tr>
+		<td>StopPurp5</td>
+		<td>Distribution of Other stops</td>
+	</tr>
+</table>
+
+<a id="cross_border_out_stop"></a>
+### Cross Border Model Outbound Stop Duration Distribution - `CROSSBORDER_OUTBOUNDSTOPDURATION.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>RemainingLow</td>
+		<td>
+			Lower bound of remaining half hour periods after last scheduled trip:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>RemainingHigh</td>
+		<td>
+			Upper bound of remaining half hour periods after last scheduled trip:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>Stop</td>
+		<td>Stop number on tour (1, 2, or 3)</td>
+	</tr>
+	<tr>
+		<td>0</td>
+		<td>Probability that stop departure is in same period as last outbound trip</td>
+	</tr>
+	<tr>
+		<td>1</td>
+		<td>Probability that stop departure is in last outbound trip period + 1</td>
+	</tr>
+	<tr>
+		<td>2</td>
+		<td>Probability that stop departure is in last outbound trip period + 2</td>
+	</tr>
+	<tr>
+		<td>3</td>
+		<td>Probability that stop departure is in last outbound trip period + 3</td>
+	</tr>
+	<tr>
+		<td>4</td>
+		<td>Probability that stop departure is in last outbound trip period + 4</td>
+	</tr>
+	<tr>
+		<td>5</td>
+		<td>Probability that stop departure is in last outbound trip period + 5</td>
+	</tr>
+	<tr>
+		<td>6</td>
+		<td>Probability that stop departure is in last outbound trip period + 6</td>
+	</tr>
+	<tr>
+		<td>7</td>
+		<td>Probability that stop departure is in last outbound trip period + 7</td>
+	</tr>
+	<tr>
+		<td>8</td>
+		<td>Probability that stop departure is in last outbound trip period + 8</td>
+	</tr>
+	<tr>
+		<td>9</td>
+		<td>Probability that stop departure is in last outbound trip period + 9</td>
+	</tr>
+	<tr>
+		<td>10</td>
+		<td>Probability that stop departure is in last outbound trip period + 10</td>
+	</tr>
+	<tr>
+		<td>11</td>
+		<td>Probability that stop departure is in last outbound trip period + 11</td>
+	</tr>
+</table>
+
+<a id="cross_border_in_stop"></a>
+### Cross Border Model Inbound Stop Duration Distribution - `CROSSBORDER_INBOUNDSTOPDURATION.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>RemainingLow</td>
+		<td>
+			Lower bound of remaining half hour periods after last scheduled trip:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>RemainingHigh</td>
+		<td>
+			Upper bound of remaining half hour periods after last scheduled trip:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>Stop</td>
+		<td>Stop number on tour (1, 2, or 3)</td>
+	</tr>
+	<tr>
+		<td>0</td>
+		<td>Probability that stop departure period is same as tour arrival period</td>
+	</tr>
+	<tr>
+		<td>-1</td>
+		<td>Probability that stop departure period is tour arrival period - 1</td>
+	</tr>
+	<tr>
+		<td>-2</td>
+		<td>Probability that stop departure period is tour arrival period – 2</td>
+	</tr>
+	<tr>
+		<td>-3</td>
+		<td>Probability that stop departure period is tour arrival period – 3</td>
+	</tr>
+	<tr>
+		<td>-4</td>
+		<td>Probability that stop departure period is tour arrival period – 4</td>
+	</tr>
+	<tr>
+		<td>-5</td>
+		<td>Probability that stop departure period is tour arrival period – 5</td>
+	</tr>
+	<tr>
+		<td>-6</td>
+		<td>Probability that stop departure period is tour arrival period – 6</td>
+	</tr>
+	<tr>
+		<td>-7</td>
+		<td>Probability that stop departure period is tour arrival period - 7</td>
+	</tr>
+</table>
+
+<a id="external_trip"></a>
+### External Trip Table - `EXTERNALEXTERNALTRIPS.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>originTAZ</td>
+		<td>External origin TAZ</td>
+	</tr>
+	<tr>
+		<td>destinationTAZ</td>
+		<td>External destination TAZ</td>
+	</tr>
+	<tr>
+		<td>Trips</td>
+		<td>Number of trips between external TAZs</td>
+	</tr>
+</table>
+
+<a id="external_internal"></a>
+### External Internal Control Totals - `EXTERNALINTERNALCONTROLTOTALS.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Taz</td>
+		<td>External TAZ station</td>
+	</tr>
+	<tr>
+		<td>Work</td>
+		<td>Number of work vehicle trips</td>
+	</tr>
+	<tr>
+		<td>Nonwork</td>
+		<td>Number of non-work vehicle trips</td>
+	</tr>
+</table>
+
+<a id="internal_external_tod"></a>
+### Internal External Tours Time of Day Distribution - `INTERNALEXTERNAL_TOURTOD.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Purpose</td>
+		<td>
+			Tour Purpose:<br>
+			0 = All Purposes
+		</td>
+	</tr>
+	<tr>
+		<td>EntryPeriod</td>
+		<td>
+			Entry Period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>ReturnPeriod</td>
+		<td>
+			Return Period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>Percent</td>
+		<td>Distribution of tours by entry and return periods</td>
+	</tr>
+</table>
+
+<a id="special_event"></a>
+### Special Event Information Data - `SPECIALEVENT_EVENTDATA.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>EventNumber</td>
+		<td>Sequential number of Event</td>
+	</tr>
+	<tr>
+		<td>MGRA</td>
+		<td>MGRA event held in</td>
+	</tr>
+	<tr>
+		<td>Attendance</td>
+		<td>Attendance of event</td>
+	</tr>
+	<tr>
+		<td>EventType</td>
+		<td>Type of event (Sporting, concert, etc.)</td>
+	</tr>
+	<tr>
+		<td>StartPeriod</td>
+		<td>Start time period of event (one day = 48 time periods)</td>
+	</tr>
+	<tr>
+		<td>EndPeriod</td>
+		<td>End time period of event (one day = 48 time periods)</td>
+	</tr>
+	<tr>
+		<td>ParkingCost</td>
+		<td>Parking cost at event (in cents)</td>
+	</tr>
+	<tr>
+		<td>ParkingTime</td>
+		<td>Time to part at event (in hours)</td>
+	</tr>
+</table>
+
+<a id="special_event_party"></a>
+### Special Event Party Size Distribution - `SPECIALEVENT_PARTYSIZE.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Party Size</td>
+		<td>Party size (1 through 8)</td>
+	</tr>
+	<tr>
+		<td>Sporting</td>
+		<td>Distribution of party size for sporting events</td>
+	</tr>
+	<tr>
+		<td>Other</td>
+		<td>Distribution of party size for all other events</td>
+	</tr>
+</table>
+
+<a id="special_event_income"></a>
+### Special Events Model Income Distribution - `SPECIALEVENT_INCOME.CSV`
+
+<table>
+	<tr>
+		<th>Income</th>
+		<th>
+			Household Income category:<br>
+			1 = <$30k<br>
+			2 = $30-60k<br>
+			3 = $60-100k<br>
+			4 = $100-150k<br>
+			5 = $150k+
+		</th>
+	</tr>
+	<tr>
+		<td>Sporting</td>
+		<td>Distribution of income for sporting events</td>
+	</tr>
+	<tr>
+		<td>Other</td>
+		<td>Distribution of income for all other events</td>
+	</tr>
+</table>
+
+<a id="visitor_business"></a>
+### Visitor Business Frequency Distribution - `VISITOR_BUSINESSFREQUENCY.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>WorkTours</td>
+		<td>Number of work tours (0, 1, 2+)</td>
+	</tr>
+	<tr>
+		<td>RecreationTours</td>
+		<td>Number of recreation tours (0, 1, 2+)</td>
+	</tr>
+	<tr>
+		<td>DiningTours</td>
+		<td>Number of dining tours (0, 1+)</td>
+	</tr>
+	<tr>
+		<td>TotalTours</td>
+		<td>Total number of tours</td>
+	</tr>
+	<tr>
+		<td>Percent</td>
+		<td>Distribution of tours by purpose frequency</td>
+	</tr>
+</table>
+
+<a id="visitor_personal"></a>
+### Visitor Personal Frequency Distribution - `VISITOR_PERSONALFREQUENCY.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>WorkTours</td>
+		<td>Number of work tours (0, 1+)</td>
+	</tr>
+	<tr>
+		<td>RecreationTours</td>
+		<td>Number of recreation tours (0, 1, 2+)</td>
+	</tr>
+	<tr>
+		<td>DiningTours</td>
+		<td>Number of dining tours (0, 1, 2+)</td>
+	</tr>
+	<tr>
+		<td>TotalTours</td>
+		<td>Total number of tours</td>
+	</tr>
+	<tr>
+		<td>Percent</td>
+		<td>Distribution of tours by purpose frequency</td>
+	</tr>
+</table>
+
+<a id="visitor_party"></a>
+### Visitor Party Size Distribution - `VISITOR_PARTYSIZE.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Party Size</td>
+		<td>Party Size (1 through 10+)</td>
+	</tr>
+	<tr>
+		<td>Work</td>
+		<td>Distribution of visitor work tours by party size</td>
+	</tr>
+	<tr>
+		<td>Recreate</td>
+		<td>Distribution of visitor recreation tours by party size</td>
+	</tr>
+	<tr>
+		<td>Dining</td>
+		<td>Distribution of visitor dining tours by party size</td>
+	</tr>
+</table>
+
+<a id="visitor_auto"></a>
+### Visitor Auto Availability - `VISITOR_AUTOAVAILABLE.CSV`
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>autoAvailable</td>
+		<td>Is auto available for visitor tour?</td>
+	</tr>
+	<tr>
+		<td>Work</td>
+		<td>Percentage of visitor work tours where auto is available</td>
+	</tr>
+	<tr>
+		<td>recreate</td>
+		<td>Percentage of visitor recreation tours where auto is available</td>
+	</tr>
+	<tr>
+		<td>dining</td>
+		<td>Percentage of visitor dining out tours where auto is available</td>
+	</tr>
+</table>
+
+<a id="visitor_income"></a>
+### Visitor Income Distribution - `VISITOR_INCOME.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Income</td>
+		<td>
+			Visitor income:<br>
+			0 = < $30K<br>
+			1 = $30K-$60K<br>
+			2 = $60K-100K<br>
+			3 = $100K-$150K<br>
+			4 = $150K+
+		</td>
+	</tr>
+	<tr>
+		<td>Work</td>
+		<td>Distribution of visitors work tours by income</td>
+	</tr>
+	<tr>
+		<td>recreate</td>
+		<td>Distribution of visitor recreation tours by income</td>
+	</tr>
+	<tr>
+		<td>dining</td>
+		<td>Distribution of visitor dining tours by income</td>
+	</tr>
+</table>
+
+<a id="visitor_tod"></a>
+### Visitor Tour Time of Day Distribution - `VISITOR_TOURTOD.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Purpose</td>
+		<td>
+			Visitor tour purpose:<br>
+			0 = Work<br>
+			1 = Recreation<br>
+			2 = Dining Out
+		</td>
+	</tr>
+	<tr>
+		<td>EntryPeriod</td>
+		<td>
+			Entry Period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>ReturnPeriod</td>
+		<td>
+			Return Period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>Percent</td>
+		<td>Distribution of visitor tours by time of day</td>
+	</tr>
+</table>
+
+<a id="visitor_stop"></a>
+### Visitor Stop Frequency Distribution - `VISITOR_STOPFREQUENCY.CSV`
+
+<table>
+	<td>
+		<th>Purpose</th>
+		<th>
+			Visitor tour purpose:<br>
+			0 = Work<br>
+			1 = Recreation<br>
+			2 = Dining Out
+		</th>
+	</td>
+	<tr>
+		<td>DurationLo</td>
+		<td>Lower bound of tour duration</td>
+	</tr>
+	<tr>
+		<td>DurationHi</td>
+		<td>Upper bound of tour duration</td>
+	</tr>
+	<tr>
+		<td>Outbound</td>
+		<td>Number of stops on the outbound (0, 1+)</td>
+	</tr>
+	<tr>
+		<td>Inbound</td>
+		<td>Number of stops on the inbound (0, 1, 2, 3+)</td>
+	</tr>
+	<tr>
+		<td>Percent</td>
+		<td>Distribution of tours by purpose, duration, number of outbound/inbound stops</td>
+	</tr>
+</table>
+
+<a id="visitor_stop_purpose"></a>
+### Visitor Stop Purpose Distribution - `VISITOR_STOPPURPOSE.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Purpose</td>
+		<td>
+			Visitor tour purpose:<br>
+			0 = Work<br>
+			1 = Recreation<br>
+			2 = Dining Out
+		</td>
+	</tr>
+	<tr>
+		<td>Inbound</td>
+		<td>Boolean for whether stop is inbound (0=No, 1=Yes)</td>
+	</tr>
+	<tr>
+		<td>StopNum</td>
+		<td>Stop number on tour</td>
+	</tr>
+	<tr>
+		<td>Multiple</td>
+		<td>Boolean for whether there are multiple stops on tour (0=No, 1=Yes)</td>
+	</tr>
+	<tr>
+		<td>StopPurp0</td>
+		<td>Distribution of Work stops</td>
+	</tr>
+	<tr>
+		<td>StopPurp1</td>
+		<td>Distribution of School stops</td>
+	</tr>
+	<tr>
+		<td>StopPurp2</td>
+		<td>Distribution of Cargo stops</td>
+	</tr>
+</table>
+
+<
