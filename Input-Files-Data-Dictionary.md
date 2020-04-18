@@ -58,6 +58,9 @@ The table below contains brief descriptions of the input files (under the **inpu
 * <a href="#visitor_tod">Visitor Tour Time of Day Distribution</a>
 * <a href="#visitor_stop">Visitor Stop Frequency Distribution</a>
 * <a href="#visitor_stop_purpose">Visitor Stop Purpose Distribution</a>
+* <a href="#visitor_out_stop_dur">Visitor Outbound Stop Duration Distribution</a>
+* <a href="#visitor_in_stop_dur">Visitor Inbound Stop Duration Distribution</a>
+* <a href="#truck_trip">Truck Trip Rate Table</a>
 
 <a id="mgra_based_input"></a>
 ### Master Geographic Reference Areas Inputs - `MGRA13_BASED_INPUT<<SCENARIO_YEAR>>.CSV`
@@ -4076,5 +4079,222 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	<tr>
 		<td>StopPurp2</td>
 		<td>Distribution of Cargo stops</td>
+	</tr>
+</table>
+
+<a id="visitor_out_stop_dur"></a>
+### Visitor Outbound Stop Duration Distribution - `VISITOR_OUTBOUNDSTOPDURATION.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>RemainingLow</td>
+		<td>
+			Lower bound of remaining half hour periods after last scheduled trip:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>RemainingHigh</td>
+		<td>
+			Upper bound of remaining half hour periods after last scheduled trip:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>Stop</td>
+		<td>Stop number on tour (1, 2, or 3)</td>
+	</tr>
+	<tr>
+		<td>0</td>
+		<td>Probability that stop departure is in same period as last outbound trip</td>
+	</tr>
+	<tr>
+		<td>1</td>
+		<td>Probability that stop departure is in last outbound trip period + 1</td>
+	</tr>
+	<tr>
+		<td>2</td>
+		<td>Probability that stop departure is in last outbound trip period + 2</td>
+	</tr>
+	<tr>
+		<td>3</td>
+		<td>Probability that stop departure is in last outbound trip period + 3</td>
+	</tr>
+	<tr>
+		<td>4</td>
+		<td>Probability that stop departure is in last outbound trip period + 4</td>
+	</tr>
+	<tr>
+		<td>5</td>
+		<td>Probability that stop departure is in last outbound trip period + 5</td>
+	</tr>
+	<tr>
+		<td>6</td>
+		<td>Probability that stop departure is in last outbound trip period + 6</td>
+	</tr>
+	<tr>
+		<td>7</td>
+		<td>Probability that stop departure is in last outbound trip period + 7</td>
+	</tr>
+	<tr>
+		<td>8</td>
+		<td>Probability that stop departure is in last outbound trip period + 8</td>
+	</tr>
+	<tr>
+		<td>9</td>
+		<td>Probability that stop departure is in last outbound trip period + 9</td>
+	</tr>
+	<tr>
+		<td>10</td>
+		<td>Probability that stop departure is in last outbound trip period + 10</td>
+	</tr>
+	<tr>
+		<td>11</td>
+		<td>Probability that stop departure is in last outbound trip period + 11</td>
+	</tr>
+</table>
+
+<a id="visitor_in_stop_dur"></a>
+### Visitor Inbound Stop Duration Distribution - `VISITOR_INBOUNDSTOPDURATION.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>RemainingLow</td>
+		<td>
+			Lower bound of remaining half hour periods after last scheduled trip:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>RemainingHigh</td>
+		<td>
+			Upper bound of remaining half hour periods after last scheduled trip:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>Stop</td>
+		<td>Stop number on tour (1, 2, or 3)</td>
+	</tr>
+	<tr>
+		<td>0</td>
+		<td>Probability that stop departure period is same as tour arrival period</td>
+	</tr>
+	<tr>
+		<td>-1</td>
+		<td>Probability that stop departure period is tour arrival period - 1</td>
+	</tr>
+	<tr>
+		<td>-2</td>
+		<td>Probability that stop departure period is tour arrival period – 2</td>
+	</tr>
+	<tr>
+		<td>-3</td>
+		<td>Probability that stop departure period is tour arrival period – 3</td>
+	</tr>
+	<tr>
+		<td>-4</td>
+		<td>Probability that stop departure period is tour arrival period – 4</td>
+	</tr>
+	<tr>
+		<td>-5</td>
+		<td>Probability that stop departure period is tour arrival period – 5</td>
+	</tr>
+	<tr>
+		<td>-6</td>
+		<td>Probability that stop departure period is tour arrival period – 6</td>
+	</tr>
+	<tr>
+		<td>-7</td>
+		<td>Probability that stop departure period is tour arrival period - 7</td>
+	</tr>
+	<tr>
+		<td>-8</td>
+		<td>Probability that stop departure period is tour arrival period - 8</td>
+	</tr>
+	<tr>
+		<td>-9</td>
+		<td>Probability that stop departure period is tour arrival period - 9</td>
+	</tr>
+</table>
+
+<a id="truck_trip"></a>
+### Truck Trip Rate Table - `TRUCKTRIPRATES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>RegionType</td>
+		<td>Region (1 through 8)</td>
+	</tr>
+	<tr>
+		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Households
+		</td>
+		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Households</td>
+	</tr>
+	<tr>
+		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Ag/Min/Constr
+		</td>
+		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Agriculture, Mining, and Construction</td>
+	</tr>
+	<tr>
+		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Retail
+		</td>
+		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Retail</td>
+	</tr>
+	<tr>
+		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Government
+		</td>
+		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Government</td>
+	</tr>
+	<tr>
+		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Manufacturing
+		</td>
+		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Manufacturing</td>
+	</tr>
+	<tr>
+		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Transp/Utilities
+		</td>
+		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Transportation Utilities</td>
+	</tr>
+	<tr>
+		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Wholesale
+		</td>
+		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Wholesale</td>
+	</tr>
+	<tr>
+		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Other
+		</td>
+		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Other</td>
+	</tr>
+	<tr>
+		<td colspan="2">
+			<i>
+				Note: <&lt;PA&gt;> TG = Truck Productions, TA = Truck Attractions, <&lt;Truck Type&gt;> L = Light Heavy Duty, M = Medium Heavy Duty, H = Heavy Heavy Duty
+			</i>
+		</td>
 	</tr>
 </table>
