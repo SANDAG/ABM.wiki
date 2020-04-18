@@ -61,6 +61,12 @@ The table below contains brief descriptions of the input files (under the **inpu
 * <a href="#visitor_out_stop_dur">Visitor Outbound Stop Duration Distribution</a>
 * <a href="#visitor_in_stop_dur">Visitor Inbound Stop Duration Distribution</a>
 * <a href="#truck_trip">Truck Trip Rate Table</a>
+* <a href="#truck_external_internal">Truck Model Regional External to Internal Trips by Year</a>
+* <a href="#truck_internal_external">Truck Model Regional Internal to External Trips by Year</a>
+* <a href="#truck_external_external">Truck Model Regional External to External Trips by Year</a>
+* <a href="#special_generator">Special Generator Data</a>
+* <a href="#temporary_transponder">Temporary Static Transponder Model Input</a>
+* <a href="#mapping_luz_taz">Mapping Table Between LUZ and TAZ</a>
 
 <a id="mgra_based_input"></a>
 ### Master Geographic Reference Areas Inputs - `MGRA13_BASED_INPUT<<SCENARIO_YEAR>>.CSV`
@@ -4293,8 +4299,175 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	<tr>
 		<td colspan="2">
 			<i>
-				Note: <&lt;PA&gt;> TG = Truck Productions, TA = Truck Attractions, <&lt;Truck Type&gt;> L = Light Heavy Duty, M = Medium Heavy Duty, H = Heavy Heavy Duty
+				Note: &lt;&lt;PA&gt;&gt;> TG = Truck Productions, TA = Truck Attractions, &lt;&lt;Truck Type&gt;&gt; L = Light Heavy Duty, M = Medium Heavy Duty, H = Heavy Heavy Duty
 			</i>
 		</td>
+	</tr>
+</table>
+
+<a id="truck_external_internal"></a>
+### Truck Model Regional External to Internal Trips by Year - `REGIONALEITRIPS<YEAR>.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>fromZone</td>
+		<td>Zone trucks coming from</td>
+	</tr>
+	<tr>
+		<td>EITrucks</td>
+		<td>Number of External to Internal Truck Trips</td>
+	</tr>
+	<tr>
+		<td colspan="2">
+			<i>
+				Note: &lt;year&gt; designates the year for data file
+			</i>
+		</td>
+	</tr>
+</table>
+
+<a id="truck_internal_external"></a>
+### Truck Model Regional Internal to External Trips by Year - `REGIONALIETRIPS<YEAR>.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>toZone</td>
+		<td>Zone trucks going to</td>
+	</tr>
+	<tr>
+		<td>IETrucks</td>
+		<td>Number of Internal to External Truck Trips</td>
+	</tr>
+	<tr>
+		<td colspan="2">
+			<i>
+				Note: &lt;year&gt; designates the year for data file
+			</i>
+		</td>
+	</tr>
+</table>
+
+<a id="truck_external_external"></a>
+### Truck Model Regional External to External Trips by Year - `REGIONALEETRIPS<YEAR>.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>fromZone</td>
+		<td>Zone trucks coming from</td>
+	</tr>
+	<tr>
+		<td>toZone</td>
+		<td>Zone trucks going to</td>
+	</tr>
+	<tr>
+		<td>EETrucks</td>
+		<td>Number of External to External Truck Trips</td>
+	</tr>
+	<tr>
+		<td colspan="2">
+			<i>
+				Note: &lt;year&gt; designates the year for data file
+			</i>
+		</td>
+	</tr>
+</table>
+
+<a id="special_generator"></a>
+### Special Generator Data - `SPECIALGENERATORS.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+		<td>TAZ</td>
+		<td>Zone</td>
+	</tr>
+	<tr>
+		<td>Type</td>
+		<td>Type of special generator (Military employees, Daily air mail tons, daily cruise ships)</td>
+	</tr>
+	<tr>
+		<td>Y&lt;&lt;year&gt;&gt;</td>
+		<td>
+			Number of trips for &lt;&lt;year&gt;&gt;, year is between 2000 and 2050 <br>
+			Year - columns correspond to the type
+		</td>
+	</tr>
+	<tr>
+		<td>trkProduction</td>
+		<td>Rate </td>
+	</tr>
+	<tr>
+		<td>trkAttraction</td>
+		<td>Rate </td>
+	</tr>
+	<tr>
+		<td>lhdShare</td>
+		<td>Light heavy duty share truck trips</td>
+	</tr>
+	<tr>
+		<td>mhdShare</td>
+		<td>Medium heavy duty share truck trips</td>
+	</tr>
+	<tr>
+		<td>hhdShare</td>
+		<td>Heavy heavy duty share truck trips</td>
+	</tr>
+</table>
+
+<a id="temporary_transponder"></a>
+### Temporary Static Transponder Model Input - `TEMPORARYSTATICINPUT.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>TAZ</td>
+		<td>TAZ ID</td>
+	</tr>
+	<tr>
+		<td>AVGTTS</td>
+		<td>Average travel time savings in minutes</td>
+	</tr>
+	<tr>
+		<td>DIST</td>
+		<td>Distance to facility in miles</td>
+	</tr>
+	<tr>
+		<td>PCTDETOUR</td>
+		<td></td>
+	</tr>
+</table>
+
+<a id="mapping_luz_taz"></a>
+### Mapping Table Between LUZ and TAZ - `LUZTOTAZSERIES13.XLS`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>luz_id</td>
+		<td>Land Use Zone ID</td>
+	</tr>
+	<tr>
+		<td>taz</td>
+		<td>Traffic Analysis Zone (TAZ), which is the representative TAZ of the LUZ where it is located for purpose to create the LUZ skim using the TAZ skims</td>
 	</tr>
 </table>
