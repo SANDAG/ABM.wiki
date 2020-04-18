@@ -4251,42 +4251,42 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 		<td>Region (1 through 8)</td>
 	</tr>
 	<tr>
-		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Households
+		<td>&lt;&lt;PA&gt;&gt;_&lt;&lt;Truck Type&gt;&gt;_Households
 		</td>
 		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Households</td>
 	</tr>
 	<tr>
-		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Ag/Min/Constr
+		<td>&lt;&lt;PA&gt;&gt;_&lt;&lt;Truck Type&gt;&gt;_Ag/Min/Constr
 		</td>
 		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Agriculture, Mining, and Construction</td>
 	</tr>
 	<tr>
-		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Retail
+		<td>&lt;&lt;PA&gt;&gt;_&lt;&lt;Truck Type&gt;&gt;_Retail
 		</td>
 		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Retail</td>
 	</tr>
 	<tr>
-		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Government
+		<td>&lt;&lt;PA&gt;&gt;_&lt;&lt;Truck Type&gt;&gt;_Government
 		</td>
 		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Government</td>
 	</tr>
 	<tr>
-		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Manufacturing
+		<td>&lt;&lt;PA&gt;&gt;_&lt;&lt;Truck Type&gt;&gt;_Manufacturing
 		</td>
 		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Manufacturing</td>
 	</tr>
 	<tr>
-		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Transp/Utilities
+		<td>&lt;&lt;PA&gt;&gt;_&lt;&lt;Truck Type&gt;&gt;_Transp/Utilities
 		</td>
 		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Transportation Utilities</td>
 	</tr>
 	<tr>
-		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Wholesale
+		<td>&lt;&lt;PA&gt;&gt;_&lt;&lt;Truck Type&gt;&gt;_Wholesale
 		</td>
 		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Wholesale</td>
 	</tr>
 	<tr>
-		<td><&lt;PA&gt;>_<&lt;Truck Type&gt;>_Other
+		<td>&lt;&lt;PA&gt;&gt;_&lt;&lt;Truck Type&gt;&gt;_Other
 		</td>
 		<td>Truck Productions/Attractions (P/A) for Truck type (L, M, or H) for Other</td>
 	</tr>
