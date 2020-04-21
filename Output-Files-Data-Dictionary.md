@@ -2046,10 +2046,10 @@ VOT = LOW, MED, HIGH*
 *where TIME PERIOD = EA, AM, MD, PM, EV*
 
 <table>
-	<td>
+	<tr>
 		<th>Table Name</th>
 		<th>Description</th>
-	</td>
+	</tr>
 	<tr>
 		<td>SCHLBUS_&lt;&lt;time period&gt;&gt;</td>
 		<td>School Bus for &lt;&lt;time period&gt;&gt;</td>
