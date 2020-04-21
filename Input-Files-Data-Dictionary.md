@@ -4471,3 +4471,5 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 		<td>Traffic Analysis Zone (TAZ), which is the representative TAZ of the LUZ where it is located for purpose to create the LUZ skim using the TAZ skims</td>
 	</tr>
 </table>
+
+<a href="#top">Go To Top</a>
