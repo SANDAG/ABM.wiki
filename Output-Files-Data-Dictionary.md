@@ -33,6 +33,22 @@ The table below contains brief descriptions of the output files (under the **out
 * <a href="#visitor_auto_trips">Visitor Auto Trips Matrix</a>
 * <a href="#visitor_transit_trips">Visitor Transit Trips Matrix</a>
 * <a href="#visitor_non_motor_trips">Visitor Non-Motorized Trips Matrix</a>
+* <a href="#internal_external_trips">Internal External Trip Data</a>
+* <a href="#tnc_vehicle_trips">TNC Vehicle Trip Data</a>
+* <a href="#household_av_trip">Household Autonomous Vehicle Trip Data</a>
+* <a href="#tnc_vehicle_trip_matrix">TNC Vehicle Trips Matrix</a>
+* <a href="#empty_av_trips_matrix">Empty Autonomous Vehicle Trips Matrix</a>
+* <a href="#internal_external_auto_trips">Internal External Auto Trips Matrix</a>
+* <a href="#internal_external_transit_trips">Internal External Transit Trips Matrix</a>
+* <a href="#internal_external_non_motor">Internal External Non-Motorized Trips Matrix</a>
+* <a href="#internal_external_other">Internal External Other Trips Matrix</a>
+* <a href="#commercial_vehicle_trips">Commercial Vehicle Trip Generation Table</a>
+* <a href="#commercial_veh_trips_actors">Commercial Vehicle Trip Generation Tables by Actor Type</a>
+* <a href="#total_vehicle_trips_hwy_tod">Total Vehicle Trips Assigned to the Highway Network by Time of Day</a>
+* <a href="#number_vehicles_cbd">Number of Vehicles in CBD by MGRA</a>
+* <a href="#number_park_ride_vehicles">Number of Park and Ride Vehicles by TAP</a>
+* <a href="#parking_cost_mgra">Parking Cost by MGRA</a>
+* <a href="#ghg">GHG Emission Results from EMFA2014</a>
 
 <a id="auto_skim"></a>
 ### Auto Skim by Time Period - `TRAFFIC_SKIMS_<TIME_PERIOD>.OMX`
@@ -2456,3 +2472,1286 @@ VOT = LOW, MED, HIGH*
 		<td>School Bus for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 </table>
+
+<a id="internal_external_trips"></a>
+### Internal External Trip Data - `INTERNALEXTERNALTRIPS.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>hhID</td>
+		<td>Household ID</td>
+	</tr>
+	<tr>
+		<td>personID</td>
+		<td>PersonID</td>
+	</tr>
+	<tr>
+		<td>tourID</td>
+		<td>Internal external tour ID</td>
+	</tr>
+	<tr>
+		<td>originMGRA</td>
+		<td>Origin MGRA of trip</td>
+	</tr>
+	<tr>
+		<td>destinationMGRA</td>
+		<td>Destination MGRA of trip</td>
+	</tr>
+	<tr>
+		<td>originTAZ </td>
+		<td>Origin TAZ of trip</td>
+	</tr>
+	<tr>
+		<td>destinationTAZ </td>
+		<td>Destination TAZ of trip</td>
+	</tr>
+	<tr>
+		<td>inbound</td>
+		<td>
+			Boolean for whether trip is inbound:<br>
+			FALSE<br>
+			TRUE
+		</td>
+	</tr>
+	<tr>
+		<td>originIsTourDestination</td>
+		<td>
+			Boolean for whether trip origin is tour destination:<br>
+			FALSE<br>
+			TRUE
+		</td>
+	</tr>
+	<tr>
+		<td>destinationIsTourDestination</td>
+		<td>
+			Boolean for whether trip destination is tour destination:<br>
+			FALSE<br>
+			TRUE
+		</td>
+	</tr>
+	<tr>
+		<td>period</td>
+		<td>
+			Period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>tripMode</td>
+		<td>
+			Trip Mode:<br>
+			1 = Drive Alone<br>
+			2 = Shared Ride 2<br>
+			3 = Shared Ride 3<br>
+			4 = Walk <br>
+			5 = Bike <br>
+			6 = Walk to Transit <br>
+			7 = Park and Ride to Transit<br>
+			8 = Kiss and Ride to Transit<br>
+			9 = TNC to Transit<br>
+			10 = Taxi <br>
+			11 = TNC Single<br>
+			12 = TNC Shared<br>
+			13 = School Bus
+		</td>
+	</tr>
+	<tr>
+		<td>av_avail</td>
+		<td>
+			Autonomous vehicle availability for the trip<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>boardingTap</td>
+		<td>Boarding Transit Access Point</td>
+	</tr>
+	<tr>
+		<td>alightingTap</td>
+		<td>Alighting Transit Access Point</td>
+	</tr>
+	<tr>
+		<td>set</td>
+		<td>
+			-1 = not transit trip<br>
+			0 = local bus<br>
+			1 = premium transit<br>
+			2 = all penalty
+		</td>
+	</tr>
+	<tr>
+		<td>valueOfTime</td>
+		<td>Value of time ($ per hour)</td>
+	</tr>
+</table>
+
+<a id="tnc_vehicle_trips"></a>
+### TNC Vehicle Trip Data - `TNCVEHICLETRIPS.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>trip_ID</td>
+		<td>Trip ID</td>
+	</tr>
+	<tr>
+		<td>vehicle_ID</td>
+		<td>Vehicle ID</td>
+	</tr>
+	<tr>
+		<td>originTaz</td>
+		<td>Origin TAZ</td>
+	</tr>
+	<tr>
+		<td>destinationTaz</td>
+		<td>Destination TAZ</td>
+	</tr>
+	<tr>
+		<td>originMgra</td>
+		<td>Origin MGRA</td>
+	</tr>
+	<tr>
+		<td>destinationMgra</td>
+		<td>Destination MGRA</td>
+	</tr>
+	<tr>
+		<td>totalPassengers</td>
+		<td>Number of passengers in the vehicle</td>
+	</tr>
+	<tr>
+		<td>startPeriod</td>
+		<td>Trip starting period</td>
+	</tr>
+	<tr>
+		<td>endPeriod</td>
+		<td>Trip ending period </td>
+	</tr>
+	<tr>
+		<td>pickupIdsAtOrigin</td>
+		<td>
+			Trip id of the pick-up at origin.<br>
+			CR-RAMP:<br>
+			&emsp;&emsp;Individual trips:<br>
+			&emsp;&emsp;"I_" + personId + "_" + purpAbb + "_" + tourid + "_" + inbound + "_" + stopid<br>
+				<i>
+					&emsp;&emsp;&emsp;where purpAbb is the first 3 letters of the tour_purp field
+				</i><br>
+			&emsp;&emsp;Joint trips:<br>
+			&emsp;&emsp;"J_" + hhid + "_" + purpAbb + "_" + tourid + "_" + inbound + "_" + stopid + ”_” + i<br>
+				<i>
+					&emsp;&emsp;&emsp;where i is a number ranging from 1 to the total number of participants.
+				</i><br>
+			Visitor trips:<br>
+			&emsp;&emsp;partySize == 1: "V_" + tourid + "_" + stopid<br>
+			&emsp;&emsp;partySize > 1: "V_" + tourid + "_" + stopid + ”_” + i<br>
+			<i>
+				&emsp;&emsp;&emsp;where i is a number ranging from 1 to the total number of participants.
+			</i><br>
+			Cross-border trips:<br>
+			&emsp;&emsp;partySize == 1: "M_" + tourid + "_" + stopid<br>
+			&emsp;&emsp;partySize > 1: "M_" + tourid + "_" + stopid + ”_” + i<br>
+			<i>
+				&emsp;&emsp;&emsp;where i is a number ranging from 1 to the total number of participants.
+			</i><br>
+			CBX airport trips:<br>
+			&emsp;&emsp;partySize == 1: "CBX_" + tourid + "_" + stopid<br>
+			&emsp;&emsp;partySize>1: "CBX_" + tourid + "_" + stopid + ”_” + i<br> 
+			<i>
+				&emsp;&emsp;&emsp;where i is a number ranging from 1 to the total number of participants.
+			</i><br>
+			SAN airport trips:<br>
+			&emsp;&emsp;partySize == 1: "SAN_" + tourid + "_" + stopid<br>
+			&emsp;&emsp;partySize > 1: "SAN_" + tourid + "_" + stopid + ”_” + i<br> <i>
+				&emsp;&emsp;&emsp;where i is a number ranging from 1 to the total number of participants.
+			</i><br>
+			Internal-External trips:<br>
+			&emsp;&emsp;"IE_" + tourid + "_" + inbound
+		</td>
+	</tr>
+	<tr>
+		<td>dropoffIdsAtOrigin</td>
+		<td>Trip id of the drop-off at origin. See pickupIdsAtOrigin for trip id of the trip.</td>
+	</tr>
+	<tr>
+		<td>pickupIdsAtDestination</td>
+		<td>Trip id of the pick-up at destination. See pickupIdsAtOrigin for trip id of the trip.</td>
+	</tr>
+	<tr>
+		<td>dropoffIdsAtDestination</td>
+		<td>Trip id of the drop-off at destination. See pickupIdsAtOrigin for trip id of the trip.</td>
+	</tr>
+	<tr>
+		<td> originPurpose</td>
+		<td>Trip origin purpose</td>
+	</tr>
+	<tr>
+		<td> destinationPurpose</td>
+		<td>Trip destination purpose</td>
+	</tr>
+</table>
+
+<i = id="household_av_trip"></i>
+### Household Autonomous Vehicle Trip Data - `HOUSEHOLDAVTRIPS.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>hh_id</td>
+		<td>Household id</td>
+	</tr>
+	<tr>
+		<td>veh_id</td>
+		<td>Vehicle id</td>
+	</tr>
+	<tr>
+		<td>vehicleTrip_id</td>
+		<td>Vehicle trip id</td>
+	</tr>
+	<tr>
+		<td>orig_mgra</td>
+		<td>Trip origin MGRA</td>
+	</tr>
+	<tr>
+		<td>dest_gra</td>
+		<td>Trip destination MGRA</td>
+	</tr>
+	<tr>
+		<td>period</td>
+		<td>
+			Period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>occupants</td>
+		<td>Number of occupants in the vehicle</td>
+	</tr>
+	<tr>
+		<td>originIsHome</td>
+		<td>
+			Is origin home?<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>destinationIsHome</td>
+		<td>
+			Is destination home?<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>originIsRemoteParking</td>
+		<td>
+			Is origin remote parking?<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>destinationIsRemoteParking</td>
+		<td>
+			Is destination remote parking?<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>parkingChoiceAtDestination</td>
+		<td>
+			Parking choice at destination:<br>
+			0<br>
+			1<br>
+			2<br>
+			3
+		</td>
+	</tr>
+	<tr>
+		<td>person_id</td>
+		<td>Person id</td>
+	</tr>
+	<tr>
+		<td>person_num</td>
+		<td>Person number</td>
+	</tr>
+	<tr>
+		<td>tour_id</td>
+		<td>Tour id</td>
+	</tr>
+	<tr>
+		<td>stop_id</td>
+		<td>Stop id</td>
+	</tr>
+	<tr>
+		<td>inbound</td>
+		<td>
+			Is trip inbound?<br>
+			1 = Yes<br>
+			0 = No
+		</td>
+	</tr>
+	<tr>
+		<td>tour_purpose</td>
+		<td>
+			Tour purpose:<br>
+			Discretionary<br>
+			Eating Out<br>
+			Escort<br>
+			Home<br>
+			Maintenance<br>
+			School<br>
+			Shop<br>
+			University<br>
+			Visiting<br>
+			Work<br>
+			Work-Based
+		</td>
+	</tr>
+	<tr>
+		<td>orig_purpose</td>
+		<td>
+			Origin trip purpose:<br>
+			Discretionary<br>
+			Eating Out<br>
+			Escort<br>
+			Home<br>
+			Maintenance<br>
+			School<br>
+			Shop<br>
+			University<br>
+			Visiting<br>
+			Work<br>
+			Work-Based<br>
+			Work related
+		</td>
+	</tr>
+	<tr>
+		<td>dest_purpose</td>
+		<td>
+			Destination trip purpose:<br>
+			Discretionary<br>
+			Eating Out<br>
+			Escort<br>
+			Home<br>
+			Maintenance<br>
+			School<br>
+			Shop<br>
+			University<br>
+			Visiting<br>
+			Work<br>
+			Work-Based<br>
+			Work related
+		</td>
+	</tr>
+	<tr>
+		<td>trip_orig_mgra</td>
+		<td>Trip origin MGRA</td>
+	</tr>
+	<tr>
+		<td>trip_dest_mgra</td>
+		<td>Trip destination MGRA</td>
+	</tr>
+	<tr>
+		<td>stop_period</td>
+		<td>
+			Stop period:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>periodsUntilNextTrip</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>trip_mode</td>
+		<td>
+			Trip mode:<br>
+			0 = Empty vehicle trip<br>
+			1 = Drive Alone<br>
+			2 = Shared Ride 2<br>
+			3 = Shared Ride 3
+		</td>
+	</tr>
+</table>
+
+<a id="tnc_vehicle_trip_matrix"></a>
+### TNC Vehicle Trips Matrix - `TNCVEHICLETRIPS_<<TIME PERIOD>>.OMX`
+*where TIME PERIOD = EA, AM, MD, PM, EV*
+
+<table>
+	<tr>
+		<th>Table Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>TNC_&lt;&lt;time period&gt;&gt;_0</td>
+		<td>TNC trips for &lt;&lt;time period&gt;&gt; with 0 passenger</td>
+	</tr>
+	<tr>
+		<td>TNC_&lt;&lt;time period&gt;&gt;_1</td>
+		<td>TNC trips for &lt;&lt;time period&gt;&gt; with 1 passenger</td>
+	</tr>
+	<tr>
+		<td>TNC_&lt;&lt;time period&gt;&gt;_2</td>
+		<td>TNC trips for &lt;&lt;time period&gt;&gt; with 2 passengers</td>
+	</tr>
+	<tr>
+		<td>TNC_&lt;&lt;time period&gt;&gt;_3</td>
+		<td>TNC trips for &lt;&lt;time period&gt;&gt; with 3 or more passengers</td>
+	</tr>
+</table>
+
+<a id="empty_av_trips_matrix"></a>
+### Empty Autonomous Vehicle Trips Matrix - `EMPTYAVTRIPS.OMX`
+
+<table>
+	<tr>
+		<th>Table Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>EmptyAV_EA</td>
+		<td>Empty AV trips for EA period</td>
+	</tr>
+	<tr>
+		<td>EmptyAV_AM</td>
+		<td>Empty AV trips for AM period</td>
+	</tr>
+	<tr>
+		<td>EmptyAV_MD</td>
+		<td>Empty AV trips for MD period</td>
+	</tr>
+	<tr>
+		<td>EmptyAV_PM</td>
+		<td>Empty AV trips for PM period</td>
+	</tr>
+	<tr>
+		<td>EmptyAV_EV</td>
+		<td>Empty AV trips for EV period</td>
+	</tr>
+</table>
+
+<a id="internal_external_auto_trips"></a>
+### Internal External Auto Trips Matrix - `AUTOINTERNALEXTERNALTRIPS_<<TIME PERIOD>>_<<VOT>>.OMX`
+*where TIME PERIOD = EA, AM, MD, PM, EV<br>
+VOT = LOW, MED, HIGH*
+
+<table>
+	<tr>
+		<th>Table Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>SOV_GP_&lt;&lt;time period&gt;&gt;</td>
+		<td>Drive Alone Free for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+	<tr>
+		<td>SOV_PAY_&lt;&lt;time period&gt;&gt;</td>
+		<td>Drive Alone Toll for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+	<tr>
+		<td>SR2_NOPAY_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 2 Free for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+	<tr>
+		<td>SR2_PAY_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 2 Toll for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+	<tr>
+		<td>SR3_NOPAY_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 3 Free for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+	<tr>
+		<td>SR3_PAY_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 3 Toll for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+</table>
+
+<a id="internal_external_transit_trips"></a>
+### Internal External Transit Trips Matrix - `TRANINTERNALEXTERNALTRIPS_<<TIME PERIOD>>.OMX`
+*where TIME PERIOD = EA, AM, MD, PM, EV*
+
+<table>
+	<tr>
+		<th>Table Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>WLK_SET_set1_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>PNR_SET_set1_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>KNR_SET_set1_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>WLK_SET_set2_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>PNR_SET_set2_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>KNR_SET_set2_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>WLK_SET_set3_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>PNR_SET_set3_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>KNR_SET_set3_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+</table>
+
+<a id="internal_external_non_motor"></a>
+### Internal External Non-Motorized Trips Matrix - `NMOTINTERNALEXTERNALTRIPS_<<TIME PERIOD>>.OMX`
+*where TIME PERIOD = EA, AM, MD, PM, EV*
+
+<table>
+	<tr>
+		<th>Table Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>WALK_&lt;&lt;time period&gt;&gt;</td>
+		<td>Walk for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+	<tr>
+		<td>BIKE_&lt;&lt;time period&gt;&gt;</td>
+		<td>Bike for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+</table>
+
+<a id="internal_external_other"></a>
+### Internal External Other Trips Matrix - `OTHRINTERNALEXTERNALTRIPS_<<TIME PERIOD>>.OMX`
+*where TIME PERIOD = EA, AM, MD, PM, EV*
+
+<table>
+	<tr>
+		<th>Table Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>SCHLBUS_&lt;&lt;time period&gt;&gt;</td>
+		<td>School Bus for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+</table>
+
+<a id="commercial_vehicle_trips"></a>
+### Commercial Vehicle Trip Generation Table - `TRIPMATRICES.CSV`
+*where TIME PERIOD = EA, AM, MD, PM, EV*
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>I</td>
+		<td>Origin TAZ</td>
+	</tr>
+	<tr>
+		<td>J</td>
+		<td>Destination TAZ</td>
+	</tr>
+	<tr>
+		<td>CVM_&lt;&lt;time_period&gt;&gt;:LT</td>
+		<td>Light trucks toll eligible</td>
+	</tr>
+	<tr>
+		<td>CVM_&lt;&lt;time_period&gt;&gt;:IT</td>
+		<td>Intermediate trucks toll eligible</td>
+	</tr>
+	<tr>
+		<td>CVM_&lt;&lt;time_period&gt;&gt;:MT</td>
+		<td>Medium trucks toll eligible</td>
+	</tr>
+	<tr>
+		<td>CVM_&lt;&lt;time_period&gt;&gt;:HT</td>
+		<td>Heavy trucks toll eligible</td>
+	</tr>
+	<tr>
+		<td>CVM_&lt;&lt;time_period&gt;&gt;:LNT</td>
+		<td>Light trucks not toll eligible</td>
+	</tr>
+	<tr>
+		<td>CVM_&lt;&lt;time_period&gt;&gt;:INT</td>
+		<td>Intermediate trucks not toll eligible</td>
+	</tr>
+	<tr>
+		<td>CVM_&lt;&lt;time_period&gt;&gt;:MNT</td>
+		<td>Medium trucks not toll eligible</td>
+	</tr>
+	<tr>
+		<td>CVM_&lt;&lt;time_period&gt;&gt;:HNT</td>
+		<td>Heavy trucks not toll eligible</td>
+	</tr>
+</table>
+
+<a id="commercial_veh_trips_actors"></a>
+### Commercial Vehicle Trip Generation Tables by Actor Type - `TRIP_<<ACTOR_TYPE>>_<<TIME_PERIOD>>.CSV`
+*where ACTOR_TYPE = FA, GO, IN, RE, SV, TH, WH<br>
+TIME_PERIOD = OE, AM, MD, PM, OL*
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Model</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>SerialNo</td>
+		<td>Tour id</td>
+	</tr>
+	<tr>
+		<td>Person</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Trip</td>
+		<td>Trip id</td>
+	</tr>
+	<tr>
+		<td>Tour</td>
+		<td>Tour number</td>
+	</tr>
+	<tr>
+		<td>HomeZone</td>
+		<td>Tour origin TAZ (13-4996)</td>
+	</tr>
+	<tr>
+		<td>ActorType</td>
+		<td>
+			Industrial sector:<br>
+			FA = Fleet Allocator<br>
+			GO = Government Office<br>
+			IN = Industry<br>
+			RE = Retail<br>
+			SV = Service<br>
+			TH = Transport<br>
+			WH = Wholesale
+		</td>
+	</tr>
+	<tr>
+		<td>OPurp</td>
+		<td>
+			Origin trip purpose:<br>
+			Est = Return to Establishment<br>
+			Gds = Goods<br>
+			Srv = Service<br>
+			Oth = Other
+		</td>
+	</tr>
+	<tr>
+		<td>DPurp</td>
+		<td>
+			Destination trip purpose:<br>
+			Est = Return to Establishment<br>
+			Gds = Goods<br>
+			Srv = Service<br>
+			Oth = Other
+		</td>
+	</tr>
+	<tr>
+		<td>I</td>
+		<td>Trip origin TAZ (13-4996)</td>
+	</tr>
+	<tr>
+		<td>J</td>
+		<td>Trip destination TAZ (13-4996)</td>
+	</tr>
+	<tr>
+		<td>Time</td>
+		<td>
+			Trip time by truck type and toll eligibility<br>
+			CVM_&lt;&lt;time_period&gt;&gt;:&lt;&lt;Mode&gt;&gt;&lt;&lt;TripMode>>
+		</td>
+	</tr>
+	<tr>
+		<td>Mode</td>
+		<td>
+			Trip mode:<br>
+			L = Light Vehicle<br>
+			I = Intermediate Truck<br>
+			M = Medium Truck<br>
+			H = Heavy Truck
+		</td>
+	</tr>
+	<tr>
+		<td>StartTime</td>
+		<td>Continiuous start time of trip</td>
+	</tr>
+	<tr>
+		<td>EndTime</td>
+		<td>Continuous end time of trip including stop_duration</td>
+	</tr>
+	<tr>
+		<td>StopDuration</td>
+		<td>Continuous stop duration time</td>
+	</tr>
+	<tr>
+		<td>TourType</td>
+		<td>
+			Tour type/purpose:<br>
+			G = Goods<br>
+			S = Service<br>
+			O = Other
+		</td>
+	</tr>
+	<tr>
+		<td>OriginalTimePeriod</td>
+		<td>
+			Tour start period:<br>
+			OE = Early AM<br>
+			AM = AM Peak<br>
+			MD = Mid-day<br>
+			PM = PM Peak<br>
+			OL = Evening/ Late Night
+		</td>
+	</tr>
+	<tr>
+		<td>TripMode</td>
+		<td>
+			Toll or non-toll<br>
+			NT = Non-Toll
+		</td>
+	</tr>
+	<tr>
+		<td>TollAvailable</td>
+		<td>
+			Boolean of toll availability<br>
+			TRUE
+		</td>
+	</tr>
+</table>
+
+<a id="total_vehicle_trips_hwy_tod"></a>
+### Total Vehicle Trips Assigned to the Highway Network by Time of Day - `TRIP_<<TIME PERIOD>>.OMX`
+*where TIME PERIOD = EA, AM, MD, PM, EV*
+
+<table>
+	<tr>
+		<th>Table Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_SOVGPL</td>
+		<td>Drive Alone Free for low value-of-time </td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_SOVGPM</td>
+		<td>Drive Alone Free for medium value-of-time</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_SOVGPH</td>
+		<td>Drive Alone Free for high value-of-time</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_SOVTOLLL</td>
+		<td>Drive Alone Toll for Low value-of-time </td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_SOVTOLLM</td>
+		<td>Drive Alone Toll for Medium value-of-time</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_SOVTOLLH</td>
+		<td>Drive Alone Toll for High value-of-time</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_HOV2HOVL</td>
+		<td>Shared Ride 2 HOV for low value-of-time </td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_HOV2HOVM</td>
+		<td>Shared Ride 2 HOV for medium value-of-time</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_HOV2HOVH</td>
+		<td>Shared Ride 2 HOV for high value-of-time</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_HOV2TOLLL</td>
+		<td>Shared Ride 2 Toll for low value-of-time </td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_HOV2TOLLM</td>
+		<td>Shared Ride 2 Toll for medium value-of-time</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_HOV2TOLLH</td>
+		<td>Shared Ride 2 Toll for high value-of-time</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_HOV3HOVL</td>
+		<td>Shared Ride 3 HOV for low value-of-time </td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_HOV3HOVM</td>
+		<td>Shared Ride 3 HOV for medium value-of-time</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_HOV3HOVH</td>
+		<td>Shared Ride 3 HOV for high value-of-time</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_HOV3TOLLL</td>
+		<td>Shared Ride 3 Toll for low value-of-time </td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_HOV3TOLLM</td>
+		<td>Shared Ride 3 Toll for medium value-of-time</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_HOV3TOLLH</td>
+		<td>Shared Ride 3 Toll for high value-of-time</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_TRKLGP</td>
+		<td>Light Non-Toll Trucks</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_TRKLTOLL</td>
+		<td>Light Toll Trucks</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_TRKMGP</td>
+		<td>Medium Non-Toll Trucks</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_TRKMTOLL</td>
+		<td>Medium Toll Trucks</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_TRKHGP</td>
+		<td>Heavy Non-Toll Trucks</td>
+	</tr>
+	<tr>
+		<td>&lt;&lt;time period&gt;&gt;_TRKHTOLL</td>
+		<td>Heavy Toll Trucks</td>
+	</tr>
+</table>
+
+<a id="number_vehicles_cbd"></a>
+### Number of Vehicles in CBD by MGRA - `CBDBYMGRA_VEHICLES.CSV`
+
+<table>
+	<td>
+		<th>Column Name</th>
+		<th>Description</th>
+	</td>
+	<tr>
+		<td>MGRA</td>
+		<td>MGRA geography zone</td>
+	</tr>
+	<tr>
+		<td>EA</td>
+		<td>Early Morning</td>
+	</tr>
+	<tr>
+		<td>AM</td>
+		<td>Morning Peak</td>
+	</tr>
+	<tr>
+		<td>MD</td>
+		<td>Mid-Day</td>
+	</tr>
+	<tr>
+		<td>PM</td>
+		<td>Afternoon Peak</td>
+	</tr>
+	<tr>
+		<td>EV</td>
+		<td>Evening</td>
+	</tr>
+	<tr>
+		<td>Total</td>
+		<td>Total number of vehicles</td>
+	</tr>
+</table>
+
+<a id="number_park_ride_vehicles"></a>
+### Number of Park and Ride Vehicles by TAP - `PNRBYTAP_VEHICLES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>TAP</td>
+		<td>Transit Access Point</td>
+	</tr>
+	<tr>
+		<td>EA</td>
+		<td>Early Morning</td>
+	</tr>
+	<tr>
+		<td>AM</td>
+		<td>Morning Peak</td>
+	</tr>
+	<tr>
+		<td>MD</td>
+		<td>Mid-Day</td>
+	</tr>
+	<tr>
+		<td>PM</td>
+		<td>Afternoon Peak</td>
+	</tr>
+	<tr>
+		<td>EV</td>
+		<td>Evening</td>
+	</tr>
+	<tr>
+		<td>Total</td>
+		<td>Total number of Park and Ride vehicles</td>
+	</tr>
+</table>
+
+<a id="parking_cost_mgra"></a>
+### Parking Cost by MGRA - `MGRAPARKINGCOST.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Mgra</td>
+		<td>MGRA geography zone</td>
+	</tr>
+	<tr>
+		<td>mgraParkArea</td>
+		<td>
+			Category determining functionality of parking models:<br>
+			1 = Trips with destinations in this MGRA may choose to park in a different MGRA, parking charges apply<br>
+			2 = Trips with destinations in parkarea 1 may choose to park in this MGRA, parking charges might apply<br>
+			3 = Only trips with destinations in this MGRA may park here, parking charges apply<br>
+			4 = Only trips with destinations in this MGRA may park here, parking charges do not apply
+		</td>
+	</tr>
+	<tr>
+		<td>lsWgtAvgCostM</td>
+		<td>Logsum-Weighted monthly average cost</td>
+	</tr>
+	<tr>
+		<td>lsWgtAvgCostD</td>
+		<td>Logsum-Weighted daily average cost</td>
+	</tr>
+	<tr>
+		<td>lsWgtAvgCostH</td>
+		<td>Logsum-Weighted hourly average cost</td>
+	</tr>
+</table>
+
+<a id="ghg"></a>
+### GHG Emission Results from EMFA2014 - `EMFAC2014 – SG OUTPUT [YEAR]-.XLSX`
+
+<table>
+	<tr>
+		<th>Columns</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Group</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Area</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Scenario</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Sub-Area</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Calendar Year</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Season</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Title</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Veh. & Tech</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>EMFAC2007 Category</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Vehicle Population</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>VMT</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Trips</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>R-TOG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>I-TOG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>S-TOG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total TOG EX Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>DIURN-TOG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>HTSK-TOG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>RUNL-TOG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>RESTL-TOG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total TOG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>R-ROG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>I-ROG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>S-ROG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total ROG EX Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>DIURN-ROG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>HTSK-ROG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>RUNL-ROG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>RESTL-ROG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total ROG Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>R-CO Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>I-CO Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>S-CO Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total CO Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>R-NOx Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>I-NOx Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>S-NOx Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total NOx Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>R-CO2 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>I-CO2 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>S-CO2 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total CO2 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>R-CO2 Emissions (Pavley I + LCFS)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>I-CO2 Emissions (Pavley I + LCFS)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>S-CO2 Emissions (Pavley I + LCFS)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total CO2 Emissions (Pavley I + LCFS)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>R-PM10 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>I-PM10 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>S-PM10 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total PM10 EX Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>T-PM10 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>B-PM10 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total PM10 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>R-PM2_5 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>I-PM2_5 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>S-PM2_5 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total PM2_5 EX Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>T-PM2_5 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>B-PM2_5 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total PM2_5 Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>R-SOx Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>I-SOx Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>S-SOx Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Total SOx Emissions</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Fuel GAS (1000 gal)</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Fuel DSL (1000 gal)</td>
+		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
