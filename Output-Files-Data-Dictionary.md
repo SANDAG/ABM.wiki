@@ -28,6 +28,11 @@ The table below contains brief descriptions of the output files (under the **out
 * <a href="#cross_border_auto_trips">Cross Border Auto Trips Matrix</a>
 * <a href="#cross_border_non_motor_trip">Cross Border Non-Motorized Trips Matrix</a>
 * <a href="#cross_border_other_trips">Cross Border Other Trips Matrix</a>
+* <a href="#visitor_tour">Visitor Tour Data</a>
+* <a href="#visitor_trip">Visitor Trip Data</a>
+* <a href="#visitor_auto_trips">Visitor Auto Trips Matrix</a>
+* <a href="#visitor_transit_trips">Visitor Transit Trips Matrix</a>
+* <a href="#visitor_non_motor_trips">Visitor Non-Motorized Trips Matrix</a>
 
 <a id="auto_skim"></a>
 ### Auto Skim by Time Period - `TRAFFIC_SKIMS_<TIME_PERIOD>.OMX`
@@ -2043,6 +2048,402 @@ VOT = LOW, MED, HIGH*
 
 <a id="cross_border_other_trips"></a>
 ### Cross Border Other Trips Matrix - `OTHRCROSSBORDERTRIPS_<<TIME PERIOD>>.OMX`
+*where TIME PERIOD = EA, AM, MD, PM, EV*
+
+<table>
+	<tr>
+		<th>Table Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>SCHLBUS_&lt;&lt;time period&gt;&gt;</td>
+		<td>School Bus for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+</table>
+
+<a id="visitor_tour"></a>
+### Visitor Tour Data - `VISITORTOURS.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>id</td>
+		<td>Unique ID of Visitor tour</td>
+	</tr>
+	<tr>
+		<td>segment</td>
+		<td>
+			Visitor Segment:<br>
+			0 = Business<br>
+			1 = Personal
+		</td>
+	</tr>
+	<tr>
+		<td>purpose</td>
+		<td>
+			Visitor Tour Purpose:<br>
+			0 = Work<br>
+			1 = Recreation<br>
+			2 = Dining
+		</td>
+	</tr>
+	<tr>
+		<td>autoAvailable</td>
+		<td>
+			Boolean for Auto available:<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>partySize</td>
+		<td>Party size (1 through 10+)</td>
+	</tr>
+	<tr>
+		<td>income</td>
+		<td>
+			Visitor income:<br>
+			0 = < $30K<br>
+			1 = $30K-$60K<br>
+			2 = $60K-100K<br>
+			3 = $100K-$150K<br>
+			4 = $150K+
+		</td>
+	</tr>
+	<tr>
+		<td>departTime</td>
+		<td>
+			Depart time:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>arriveTime</td>
+		<td>
+			Arrive time:<br>
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>originMGRA</td>
+		<td>Origin MGRA of tour</td>
+	</tr>
+	<tr>
+		<td>destinationMGRA</td>
+		<td>Destination MGRA of tour</td>
+	</tr>
+	<tr>
+		<td>tourMode</td>
+		<td>
+			Tour Mode:<br>
+			1 = Drive Alone<br>
+			2 = Shared Ride 2<br>
+			3 = Shared Ride 3<br>
+			4 = Walk <br>
+			5 = Bike <br>
+			6 = Walk to Transit <br>
+			7 = Park and Ride to Transit<br>
+			8 = Kiss and Ride to Transit<br>
+			9 = TNC to Transit<br>
+			10 = Taxi <br>
+			11 = TNC Single<br>
+			12 = TNC Shared
+		</td>
+	</tr>
+	<tr>
+		<td>avAvailable</td>
+		<td>Autonomous vehicle availability for the tour</td>
+	</tr>
+	<tr>
+		<td>outboundstops</td>
+		<td>Number of outbound stops</td>
+	</tr>
+	<tr>
+		<td>inboundstops</td>
+		<td>Number of inbound stops</td>
+	</tr>
+	<tr>
+		<td>valueOfTime</td>
+		<td>Value of time ($ per hour)</td>
+	</tr>
+</table>
+
+<a id="visitor_trip"></a>
+### Visitor Trip Data - `VISITORTRIPS.CSV`
+
+<table>
+	<tr>
+		<th>tourid</th>
+		<th>Unique ID of Visitor tour</th>
+	</tr>
+	<tr>
+		<td>Tripid</td>
+		<td>Unique ID of Visitor trip</td>
+	</tr>
+	<tr>
+		<td>originPurp</td>
+		<td>
+			Origin Trip Purpose:<br>
+			-1 = Unknown<br>
+			0 = Work<br>
+			1 = Recreation<br>
+			2 = Dining
+		</td>
+	</tr>
+	<tr>
+		<td>destPurp</td>
+		<td>
+			Destination Trip Purpose:<br>
+			-1 = Unknown<br>
+			0 = Work<br>
+			1 = Recreation<br>
+			2 = Dining
+		</td>
+	</tr>
+	<tr>
+		<td>originMGRA</td>
+		<td>Origin MGRA of trip</td>
+	</tr>
+	<tr>
+		<td>destinationMGRA</td>
+		<td>Destination MGRA of trip</td>
+	</tr>
+	<tr>
+		<td>originTAZ</td>
+		<td>Origin TAZ of trip</td>
+	</tr>
+	<tr>
+		<td>destinationTAZ</td>
+		<td>Destination TAZ of trip</td>
+	</tr>
+	<tr>
+		<td>inbound</td>
+		<td>
+			Boolean for whether trip is inbound:<br>
+			FALSE<br>
+			TRUE
+		</td>
+	</tr>
+	<tr>
+		<td>originIsTourDestination</td>
+		<td>
+			Boolean for whether trip origin is tour destination:<br>
+			FALSE<br>
+			TRUE
+		</td>
+	</tr>
+	<tr>
+		<td>destinationIsTourDestination</td>
+		<td>
+			Boolean for whether trip destination is tour destination:<br>
+			FALSE<br>
+			TRUE
+		</td>
+	</tr>
+	<tr>
+		<td>period</td>
+		<td>
+			Period:<br> 
+			1 = Before 5:00AM<br>
+			2 = 5:00AM-5:30AM<br>
+			3 through 39 is every half hour time slots<br>
+			40 = After 12:00AM
+		</td>
+	</tr>
+	<tr>
+		<td>tripMode</td>
+		<td>
+			Trip Mode:<br>
+			1 = Drive Alone<br>
+			2 = Shared Ride 2<br>
+			3 = Shared Ride 3<br>
+			4 = Walk <br>
+			5 = Bike <br>
+			6 = Walk to Transit <br>
+			7 = Park and Ride to Transit<br>
+			8 = Kiss and Ride to Transit<br>
+			9 = TNC to Transit<br>
+			10 = Taxi <br>
+			11 = TNC Single<br>
+			12 = TNC Shared<br>
+			13 = School Bus
+		</td>
+	</tr>
+	<tr>
+		<td>avAvailable</td>
+		<td>
+			Autonomous vehicle availability for the trip<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>boardingTap</td>
+		<td>Boarding Transit Access Point</td>
+	</tr>
+	<tr>
+		<td>alightingTap</td>
+		<td>Alighting Transit Access Point</td>
+	</tr>
+	<tr>
+		<td>set</td>
+		<td>
+			-1 = not transit trip<br>
+			0 = local bus<br>
+			1 = premium transit<br>
+			2 = all penalty
+		</td>
+	</tr>
+	<tr>
+		<td>valueOfTime</td>
+		<td>Value of time ($ per hour)</td>
+	</tr>
+	<tr>
+		<td>partySize</td>
+		<td>Party size</td>
+	</tr>
+	<tr>
+		<td>micro_walkMode</td>
+		<td>
+			Micro-mobility choice on walk mode:<br>
+			0 = Not walk or micro-mobility mode<br>
+			1 = Walk mode<br>
+			2 = Micro-mobility mode 
+		</td>
+	</tr>
+	<tr>
+		<td>micro_trnAcc</td>
+		<td>
+			Micro-mobility choice on transit access mode:<br>
+			0 = Not walk or micro-mobility mode<br>
+			1 = Walk mode<br>
+			2 = Micro-mobility mode
+		</td>
+	</tr>
+	<tr>
+		<td>micro_trnEgr</td>
+		<td>
+			Micro-mobility choice on transit egress mode:<br>
+			0 = Not walk or micro-mobility mode<br>
+			1 = Walk mode<br>
+			2 = Micro-mobility mode
+		</td>
+	</tr>
+</table>
+
+<a id="visitor_auto_trips"></a>
+### Visitor Auto Trips Matrix - `AUTOVISITORTRIPS_<<TIME PERIOD>>_<<VOT>>.OMX`
+*where TIME PERIOD = EA, AM, MD, PM, EV<br>
+VOT = LOW, MED, HIGH*
+
+<table>
+	<tr>
+		<th>Table Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>SOV_GP_&lt;&lt;time period&gt;&gt;</td>
+		<td>Drive Alone Free for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+	<tr>
+		<td>SOV_PAY_&lt;&lt;time period&gt;&gt;</td>
+		<td>Drive Alone Toll for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+	<tr>
+		<td>SR2_NOPAY_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 2 Free for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+	<tr>
+		<td>SR2_PAY_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 2 Toll for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+	<tr>
+		<td>SR3_NOPAY_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 3 Free for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+	<tr>
+		<td>SR3_PAY_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 3 Toll for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+</table>
+
+<a id="visitor_transit_trips"></a>
+### Visitor Transit Trips Matrix - `TRANVISITORTRIPS_<<TIME PERIOD>>.OMX`
+*where TIME PERIOD = EA, AM, MD, PM, EV*
+
+<table>
+	<tr>
+		<th>Table Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>WLK_SET_set1_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>PNR_SET_set1_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>KNR_SET_set1_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>WLK_SET_set2_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>PNR_SET_set2_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>KNR_SET_set2_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>WLK_SET_set3_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>PNR_SET_set3_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>KNR_SET_set3_&lt;&lt;time period&gt;&gt;</td>
+		<td></td>
+	</tr>
+</table>
+
+<a id="visitor_non_motor_trips"></a>
+### Visitor Non-Motorized Trips Matrix - `NMOTVISITORTRIPS_<<TIME PERIOD>>.OMX`
+*where TIME PERIOD = EA, AM, MD, PM, EV*
+
+<table>
+	<tr>
+		<th>Table Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>WALK_&lt;&lt;time period&gt;&gt;</td>
+		<td>Walk for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+	<tr>
+		<td>BIKE_&lt;&lt;time period&gt;&gt;</td>
+		<td>Bike for &lt;&lt;time period&gt;&gt;</td>
+	</tr>
+</table>
+
+<a id="visitor_other_trips"></a>
+### Visitor Other Trips Matrix - `OTHRVISITORTRIPS_<<TIME PERIOD>>.OMX`
 *where TIME PERIOD = EA, AM, MD, PM, EV*
 
 <table>
