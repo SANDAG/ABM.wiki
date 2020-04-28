@@ -12,6 +12,12 @@ The table below contains brief descriptions of the report files (under the **rep
 		<th>Description</th>
 	</tr>
 	<tr>
+		<td>...</td>
+		<td>
+			Refer to the <a href="output-files-data-dictionary#individual_trip">Individual Trip Data Output</a> Table
+		</td>
+	</tr>
+	<tr>
 		<td>AUTO_IVT</td>
 		<td>Auto in-vehicle time (minutes)</td>
 	</tr>
