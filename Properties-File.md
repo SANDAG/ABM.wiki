@@ -34,7 +34,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     	<td>ABM version</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="cluster_properties"><b>Cluster Properties</b></a></td>
+        <td colspan="4"><a id="cluster_properties"><b>Cluster Properties</b> (properties for java processes) </a></td>
     </tr>
     <tr>
         <td>RunModel.MatrixServerAddress</td>
@@ -61,7 +61,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Household server port number</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="run_properties"><b>Run Properties: Model Component Switches</b></p></td>
+        <td colspan="4"><a id="run_properties"><b>Run Properties: Model Component Switches</b> (switches to turn on/off model steps)</p></td>
     </tr>
     <tr>
         <td>sample_rate</td>
