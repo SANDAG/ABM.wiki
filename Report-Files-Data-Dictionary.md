@@ -1,7 +1,25 @@
 The table below contains brief descriptions of the report files (under the **report** directory) produced by the SANDAG travel model. Note that report files are generally files in the outputs folder with some additional fields that are needed for the SANDAG’s database. This appendix describes only the fields that are added to the existing output file. When fields are skipped, a reference is provided to the parent table that describes them.
 
 ### Report Files Directory
-
+* <a href="#116">CT-RAMP Individual Trips</a>
+* <a href="#117">CT-RAMP Joint Trip Table</a>
+* <a href="#118">Visitor Tours File</a>
+* <a href="#119">Visitor Trips File</a>
+* <a href="#120">Cross-Border Model Trips</a>
+* <a href="#121">Airport Trips</a>
+* <a href="#122">Internal-External Model Trips</a>
+* <a href="#123">External-Internal Trips</a>
+* <a href="#124">External-External Model Trips</a>
+* <a href="#125">Truck Trips</a>
+* <a href="#126">Commercial Vehicle Model Trips</a>
+* <a href="#127">TAZ to TAP File</a>
+* <a href="#128">Highway Network</a>
+* <a href="#129">Highway Flow File by Time Period</a>
+* <a href="#130">On and Off Transit File</a>
+* <a href="#131">Transit Flow Table</a>
+* <a href="#132">Aggregated Flow Table</a>
+* <a href="#133">Transit Stops File</a>
+* <a href="#134">Transit Route File</a>
 
 <a id="116"></a>
 ### CT-RAMP Individual Trips - `INDIVTRIPS.CSV`
@@ -138,3 +156,1726 @@ The table below contains brief descriptions of the report files (under the **rep
 		<td>Walk distance to/from parking (miles)</td>
 	</tr>
 </table>
+
+<a id="117"></a>
+### CT-RAMP Joint Trip File - `JOINTTRIPS.CSV`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>...</td>
+		<td>Refer to the <a href="output-files-data-dictionary#joint_trip">Joint Trip Data Output</a> Table</td>
+	</tr>
+	<tr>
+		<td>AUTO_IVT</td>
+		<td>Auto in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>AUTO_AOC</td>
+		<td>Auto operating cost (dollars)</td>
+	</tr>
+	<tr>
+		<td>AUTO_STD</td>
+		<td>Standard deviation of travel time (minutes)</td>
+	</tr>
+	<tr>
+		<td>AUTO_TOLL</td>
+		<td>Auto toll (cents). Aavailable if the trip is toll-eligible and a toll facility is in the path.</td>
+	</tr>
+	<tr>
+		<td>TRAN_IVT</td>
+		<td>Transit in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_WAIT</td>
+		<td>Total transit wait time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_WALK</td>
+		<td>Total transit walk time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_FARE</td>
+		<td>Total transit fare (dollars)</td>
+	</tr>
+	<tr>
+		<td>TRAN_ACCDIST</td>
+		<td>Transit access distance (miles)</td>
+	</tr>
+	<tr>
+		<td>TRAN_EGRDIST</td>
+		<td>Transit egrees distance (miles)</td>
+	</tr>
+	<tr>
+		<td>TRAN_AUXTIME</td>
+		<td>Transit auxiliary time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_ACCTIME</td>
+		<td>Transit access time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_EGRTIME</td>
+		<td>Transit egress time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_TRANSFERS</td>
+		<td>Transit transfers</td>
+	</tr>
+	<tr>
+		<td>WALK_TIME</td>
+		<td>Walk mode time from origin to destination (minutes)</td>
+	</tr>
+	<tr>
+		<td>BIKE_TIME</td>
+		<td>Trip bicycle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRIP_DIST</td>
+		<td>Auto distance (miles) – not sure see the spreadsheet</td>
+	</tr>
+	<tr>
+		<td>TRIP_PURPOSE_NAME</td>
+		<td>Trip purpose name</td>
+	</tr>
+	<tr>
+		<td>TRIP_MODE_NAME</td>
+		<td>Trip mode name</td>
+	</tr>
+	<tr>
+		<td>RECID</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>TRIP_BOARD_TAZ</td>
+		<td>Trip boarding zone id</td>
+	</tr>
+	<tr>
+		<td>TRIP_ALIGHT_TAZ</td>
+		<td>Trip alighting zone id</td>
+	</tr>
+	<tr>
+		<td>LOC_IVT</td>
+		<td>Local bus in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>EXP_IVT</td>
+		<td>Express bus in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>BRT_IVT</td>
+		<td>BRT in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>LRT_IVT</td>
+		<td>Light rail in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>CR_IVT</td>
+		<td>Commuter rail in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_DIST</td>
+		<td>Transit distance (miles)</td>
+	</tr>
+	<tr>
+		<td>PARK_WALK_TIME</td>
+		<td>Walk time to/from parking (minutes)</td>
+	</tr>
+	<tr>
+		<td>PARK_WALK_DIST</td>
+		<td>Walk distance to/from parking (miles)</td>
+	</tr>
+</table>
+
+<a id="118"></a>
+### Visitor Tours File - `VISITORTOURS.CSV`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>...</td>
+		<td>Refer to the <a href="output-files-data-dictionary#visitor_tour">Visitor Tour Data</a> Table</td>
+	</tr>
+</table>
+
+<a id="119"></a>
+### Visitor Trips File - `VISITORTRIPS.CSV`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>...</td>
+		<td>Refer to the <a href="output-files-data-dictionary#visitor_trip">Visitor Trip Data</a> Table</td>
+	</tr>
+	<tr>
+		<td>AUTO_IVT</td>
+		<td>Auto in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>AUTO_AOC</td>
+		<td>Auto operating cost (dollars)</td>
+	</tr>
+	<tr>
+		<td>AUTO_STD</td>
+		<td>Standard deviation of travel time (minutes)</td>
+	</tr>
+	<tr>
+		<td>AUTO_TOLL</td>
+		<td>Auto toll (cents). Aavailable if the trip is toll-eligible and a toll facility is in the path.</td>
+	</tr>
+	<tr>
+		<td>TRAN_IVT</td>
+		<td>Transit in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_WAIT</td>
+		<td>Total transit wait time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_WALK</td>
+		<td>Total transit walk time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_FARE</td>
+		<td>Total transit fare (dollars)</td>
+	</tr>
+	<tr>
+		<td>TRAN_ACCDIST</td>
+		<td>Transit access distance (miles)</td>
+	</tr>
+	<tr>
+		<td>TRAN_EGRDIST</td>
+		<td>Transit egrees distance (miles)</td>
+	</tr>
+	<tr>
+		<td>TRAN_AUXTIME</td>
+		<td>Transit auxiliary time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_ACCTIME</td>
+		<td>Transit access time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_EGRTIME</td>
+		<td>Transit egress time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_TRANSFERS</td>
+		<td>Transit transfers</td>
+	</tr>
+	<tr>
+		<td>WALK_TIME</td>
+		<td>Walk mode time from origin to destination (minutes)</td>
+	</tr>
+	<tr>
+		<td>BIKE_TIME</td>
+		<td>Trip bicycle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRIP_DIST</td>
+		<td>Auto distance (miles) – not sure see the spreadsheet</td>
+	</tr>
+	<tr>
+		<td>TRIP_PURPOSE_NAME</td>
+		<td>Trip purpose name</td>
+	</tr>
+	<tr>
+		<td>TRIP_MODE_NAME</td>
+		<td>Trip mode name</td>
+	</tr>
+	<tr>
+		<td>RECID</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>TRIP_BOARD_TAZ</td>
+		<td>Trip boarding zone id</td>
+	</tr>
+	<tr>
+		<td>TRIP_ALIGHT_TAZ</td>
+		<td>Trip alighting zone id</td>
+	</tr>
+	<tr>
+		<td>LOC_IVT</td>
+		<td>Local bus in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>EXP_IVT</td>
+		<td>Express bus in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>BRT_IVT</td>
+		<td>BRT in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>LRT_IVT</td>
+		<td>Light rail in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>CR_IVT</td>
+		<td>Commuter rail in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_DIST</td>
+		<td>Transit distance (miles)</td>
+	</tr>
+	<tr>
+		<td>PARK_WALK_TIME</td>
+		<td>Walk time to/from parking (minutes)</td>
+	</tr>
+	<tr>
+		<td>PARK_WALK_DIST</td>
+		<td>Walk distance to/from parking (miles)</td>
+	</tr>
+</table>
+
+<a id="120"></a>
+### Cross-Border Model Trips - `CBTRIPS.CSV`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>...</td>
+		<td>Refer to the <a href="output-files-data-dictionary#cross_border_trip">Cross-Border Trip Data</a> Table</td>
+	</tr>
+	<tr>
+		<td>AUTO_IVT</td>
+		<td>Auto in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>AUTO_AOC</td>
+		<td>Auto operating cost (dollars)</td>
+	</tr>
+	<tr>
+		<td>AUTO_STD</td>
+		<td>Standard deviation of travel time (minutes)</td>
+	</tr>
+	<tr>
+		<td>AUTO_TOLL</td>
+		<td>Auto toll (cents). Aavailable if the trip is toll-eligible and a toll facility is in the path.</td>
+	</tr>
+	<tr>
+		<td>TRAN_IVT</td>
+		<td>Transit in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_WAIT</td>
+		<td>Total transit wait time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_WALK</td>
+		<td>Total transit walk time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_FARE</td>
+		<td>Total transit fare (dollars)</td>
+	</tr>
+	<tr>
+		<td>TRAN_ACCDIST</td>
+		<td>Transit access distance (miles)</td>
+	</tr>
+	<tr>
+		<td>TRAN_EGRDIST</td>
+		<td>Transit egrees distance (miles)</td>
+	</tr>
+	<tr>
+		<td>TRAN_AUXTIME</td>
+		<td>Transit auxiliary time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_ACCTIME</td>
+		<td>Transit access time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_EGRTIME</td>
+		<td>Transit egress time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_TRANSFERS</td>
+		<td>Transit transfers</td>
+	</tr>
+	<tr>
+		<td>WALK_TIME</td>
+		<td>Walk mode time from origin to destination (minutes)</td>
+	</tr>
+	<tr>
+		<td>BIKE_TIME</td>
+		<td>Trip bicycle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRIP_DIST</td>
+		<td>Auto distance (miles) – not sure see the spreadsheet</td>
+	</tr>
+	<tr>
+		<td>TRIP_PURPOSE_NAME</td>
+		<td>Trip purpose name</td>
+	</tr>
+	<tr>
+		<td>TRIP_MODE_NAME</td>
+		<td>Trip mode name</td>
+	</tr>
+	<tr>
+		<td>RECID</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>TRIP_BOARD_TAZ</td>
+		<td>Trip boarding zone id</td>
+	</tr>
+	<tr>
+		<td>TRIP_ALIGHT_TAZ</td>
+		<td>Trip alighting zone id</td>
+	</tr>
+	<tr>
+		<td>LOC_IVT</td>
+		<td>Local bus in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>EXP_IVT</td>
+		<td>Express bus in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>BRT_IVT</td>
+		<td>BRT in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>LRT_IVT</td>
+		<td>Light rail in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>CR_IVT</td>
+		<td>Commuter rail in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_DIST</td>
+		<td>Transit distance (miles)</td>
+	</tr>
+	<tr>
+		<td>PARK_WALK_TIME</td>
+		<td>Walk time to/from parking (minutes)</td>
+	</tr>
+	<tr>
+		<td>PARK_WALK_DIST</td>
+		<td>Walk distance to/from parking (miles)</td>
+	</tr>
+</table>
+
+<a id="121"></a>
+### Airport Trips - `AIRPORTTRIPSSAN.CSV` and `AIRPORTTRIPCBX.CSV`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>...</td>
+		<td>Refer to the <a href="output-files-data-dictionary#airport_data">Airport Data Output</a> Table</td>
+	</tr>
+	<tr>
+		<td>AUTO_IVT</td>
+		<td>Auto in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>AUTO_AOC</td>
+		<td>Auto operating cost (dollars)</td>
+	</tr>
+	<tr>
+		<td>AUTO_STD</td>
+		<td>Standard deviation of travel time (minutes)</td>
+	</tr>
+	<tr>
+		<td>AUTO_TOLL</td>
+		<td>Auto toll (cents). Aavailable if the trip is toll-eligible and a toll facility is in the path.</td>
+	</tr>
+	<tr>
+		<td>TRAN_IVT</td>
+		<td>Transit in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_WAIT</td>
+		<td>Total transit wait time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_WALK</td>
+		<td>Total transit walk time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_FARE</td>
+		<td>Total transit fare (dollars)</td>
+	</tr>
+	<tr>
+		<td>TRAN_ACCDIST</td>
+		<td>Transit access distance (miles)</td>
+	</tr>
+	<tr>
+		<td>TRAN_EGRDIST</td>
+		<td>Transit egrees distance (miles)</td>
+	</tr>
+	<tr>
+		<td>TRAN_AUXTIME</td>
+		<td>Transit auxiliary time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_ACCTIME</td>
+		<td>Transit access time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_EGRTIME</td>
+		<td>Transit egress time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_TRANSFERS</td>
+		<td>Transit transfers</td>
+	</tr>
+	<tr>
+		<td>WALK_TIME</td>
+		<td>Walk mode time from origin to destination (minutes)</td>
+	</tr>
+	<tr>
+		<td>BIKE_TIME</td>
+		<td>Trip bicycle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRIP_DIST</td>
+		<td>Auto distance (miles) – not sure see the spreadsheet</td>
+	</tr>
+	<tr>
+		<td>TRIP_PURPOSE_NAME</td>
+		<td>Trip purpose name</td>
+	</tr>
+	<tr>
+		<td>TRIP_MODE_NAME</td>
+		<td>Trip mode name</td>
+	</tr>
+	<tr>
+		<td>RECID</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>TRIP_BOARD_TAZ</td>
+		<td>Trip boarding zone id</td>
+	</tr>
+	<tr>
+		<td>TRIP_ALIGHT_TAZ</td>
+		<td>Trip alighting zone id</td>
+	</tr>
+	<tr>
+		<td>LOC_IVT</td>
+		<td>Local bus in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>EXP_IVT</td>
+		<td>Express bus in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>BRT_IVT</td>
+		<td>BRT in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>LRT_IVT</td>
+		<td>Light rail in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>CR_IVT</td>
+		<td>Commuter rail in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_DIST</td>
+		<td>Transit distance (miles)</td>
+	</tr>
+	<tr>
+		<td>PARK_WALK_TIME</td>
+		<td>Walk time to/from parking (minutes)</td>
+	</tr>
+	<tr>
+		<td>PARK_WALK_DIST</td>
+		<td>Walk distance to/from parking (miles)</td>
+	</tr>
+</table>
+
+<a id="122"></a>
+### Internal-External Model Trips - `IETRIPS.CSV`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<td>Description</td>
+	</tr>
+	<tr>
+		<td>...</td>
+		<td>Refer to the <a href="output-files-data-dictionary#internal_external_trips">Internal External Trip Data</a> Table</td>
+	</tr>
+	<tr>
+		<td>AUTO_IVT</td>
+		<td>Auto in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>AUTO_AOC</td>
+		<td>Auto operating cost (dollars)</td>
+	</tr>
+	<tr>
+		<td>AUTO_STD</td>
+		<td>Standard deviation of travel time (minutes)</td>
+	</tr>
+	<tr>
+		<td>AUTO_TOLL</td>
+		<td>Auto toll (cents). Aavailable if the trip is toll-eligible and a toll facility is in the path.</td>
+	</tr>
+	<tr>
+		<td>TRAN_IVT</td>
+		<td>Transit in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_WAIT</td>
+		<td>Total transit wait time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_WALK</td>
+		<td>Total transit walk time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_FARE</td>
+		<td>Total transit fare (dollars)</td>
+	</tr>
+	<tr>
+		<td>TRAN_ACCDIST</td>
+		<td>Transit access distance (miles)</td>
+	</tr>
+	<tr>
+		<td>TRAN_EGRDIST</td>
+		<td>Transit egrees distance (miles)</td>
+	</tr>
+	<tr>
+		<td>TRAN_AUXTIME</td>
+		<td>Transit auxiliary time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_ACCTIME</td>
+		<td>Transit access time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_EGRTIME</td>
+		<td>Transit egress time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_TRANSFERS</td>
+		<td>Transit transfers</td>
+	</tr>
+	<tr>
+		<td>WALK_TIME</td>
+		<td>Walk mode time from origin to destination (minutes)</td>
+	</tr>
+	<tr>
+		<td>BIKE_TIME</td>
+		<td>Trip bicycle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRIP_DIST</td>
+		<td>Auto distance (miles) – not sure see the spreadsheet</td>
+	</tr>
+	<tr>
+		<td>TRIP_PURPOSE_NAME</td>
+		<td>Trip purpose name</td>
+	</tr>
+	<tr>
+		<td>TRIP_MODE_NAME</td>
+		<td>Trip mode name</td>
+	</tr>
+	<tr>
+		<td>RECID</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>TRIP_BOARD_TAZ</td>
+		<td>Trip boarding zone id</td>
+	</tr>
+	<tr>
+		<td>TRIP_ALIGHT_TAZ</td>
+		<td>Trip alighting zone id</td>
+	</tr>
+	<tr>
+		<td>LOC_IVT</td>
+		<td>Local bus in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>EXP_IVT</td>
+		<td>Express bus in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>BRT_IVT</td>
+		<td>BRT in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>LRT_IVT</td>
+		<td>Light rail in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>CR_IVT</td>
+		<td>Commuter rail in-vehicle time (minutes)</td>
+	</tr>
+	<tr>
+		<td>TRAN_DIST</td>
+		<td>Transit distance (miles)</td>
+	</tr>
+	<tr>
+		<td>ID</td>
+		<td>Trip id</td>
+	</tr>
+</table>
+
+<a id="123"></a>
+### External-Internal Trips - `EITRIP.CSV`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>OTAZ</td>
+		<td>Origin TAZ</td>
+	</tr>
+	<tr>
+		<td>DTAZ</td>
+		<td>Destination TAZ</td>
+	</tr>
+	<tr>
+		<td>TOD</td>
+		<td>
+			Time of day:<br>
+			EA = Early AM<br>
+			AM = AM Peak<br>
+			MD = Mid-day<br>
+			PM = PM Peak<br>
+			EV = Evening/Late Night
+		</td>
+	</tr>
+	<tr>
+		<td>MODE</td>
+		<td>
+			Trip mode:<br>
+			DAT = Drive Alone Toll-Eligible<br>
+			DAN = Drive Alone Not Toll-Eligible<br>
+			S2T = Shared Ride 2 Toll-Eligible<br>
+			S2N = Shared Ride 2 Not Toll-Eligible<br>
+			S3T = Shared 3+ Toll-Eligible<br>
+			S3N = Shared 3+ Not Toll-Eligible
+		</td>
+	</tr>
+	<tr>
+		<td>PURPOSE</td>
+		<td>
+			Trip purpose:<br>
+			WORK<br>
+			NONWORK
+		</td>
+	</tr>
+	<tr>
+		<td>TRIPS</td>
+		<td>Number of trips</td>
+	</tr>
+	<tr>
+		<td>TIME</td>
+		<td>Travel time (minutes)</td>
+	</tr>
+	<tr>
+		<td>DIST</td>
+		<td>Travel distance (miles)</td>
+	</tr>
+	<tr>
+		<td>AOC</td>
+		<td>Auto operating cost</td>
+	</tr>
+	<tr>
+		<td>TOLLCOST</td>
+		<td>Toll cost (cents?)</td>
+	</tr>
+</table>
+
+<a id="124"></a>
+### External-External Model Trips - `EETRIP.CSV`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>OTAZ</td>
+		<td>Origin TAZ</td>
+	</tr>
+	<tr>
+		<td>DTAZ</td>
+		<td>Destination TAZ</td>
+	</tr>
+	<tr>
+		<td>TOD</td>
+		<td>
+			Time of day:<br>
+			EA = Early AM<br>
+			AM = AM Peak<br>
+			MD = Mid-day<br>
+			PM = PM Peak<br>
+			EV = Evening/Late Night
+		</td>
+	</tr>
+	<tr>
+		<td>MODE</td>
+		<td>
+			Mode:<br>
+			DA = Drive Alone<br>
+			S2 = Shared Ride 2<br>
+			S3 = Shared 3+
+		</td>
+	</tr>
+	<tr>
+		<td>TRIPS</td>
+		<td>Number of trips</td>
+	</tr>
+	<tr>
+		<td>TIME</td>
+		<td>Travel time (minutes)</td>
+	</tr>
+	<tr>
+		<td>DIST</td>
+		<td>Travel distance (miles)</td>
+	</tr>
+	<tr>
+		<td>AOC</td>
+		<td>Auto operating cost</td>
+	</tr>
+	<tr>
+		<td>TOLLCOST</td>
+		<td>Toll cost (cents?)</td>
+	</tr>
+</table>
+
+<a id="125"></a>
+### Truck Trips - `TRUCKTRIP.CSV`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>OTAZ</td>
+		<td>Origin TAZ</td>
+	</tr>
+	<tr>
+		<td>DTAZ</td>
+		<td>Destination TAZ</td>
+	</tr>
+	<tr>
+		<td>TOD</td>
+		<td>
+			Tiime of day:<br>
+			EA = Early AM<br>
+			AM = AM Peak<br>
+			MD = Mid-day<br>
+			PM = PM Peak<br>
+			EV = Evening/Late Night
+		</td>
+	</tr>
+	<tr>
+		<td>MODE</td>
+		<td>
+			Mode:<br>
+			lhdt = Light-heavy truck<br>
+			mhdt = Medium-heavy truck<br>
+			hhdt = Heavy-heavy truck
+		</td>
+	</tr>
+	<tr>
+		<td>TRIPS</td>
+		<td>Number of trips</td>
+	</tr>
+	<tr>
+		<td>TIME</td>
+		<td>Travel time (minutes)</td>
+	</tr>
+	<tr>
+		<td>DIST</td>
+		<td>Travel distance (miles)</td>
+	</tr>
+	<tr>
+		<td>AOC</td>
+		<td>Auto operating cost</td>
+	</tr>
+	<tr>
+		<td>TOLLCOST</td>
+		<td>Toll cost (cents?)</td>
+	</tr>
+</table>
+
+<a id="126"></a>
+### Commercial Vehicle Model Trips - `CVM_TRIPS.CSV`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>SerialNo</td>
+		<td>Tour id</td>
+	</tr>
+	<tr>
+		<td>Trip</td>
+		<td>Trip id</td>
+	</tr>
+	<tr>
+		<td>EndTime</td>
+		<td>Continuous end time of trip including stop_duration</td>
+	</tr>
+	<tr>
+		<td>StopDuration</td>
+		<td>Continuous stop duration time</td>
+	</tr>
+	<tr>
+		<td>Model</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>StartTime</td>
+		<td>continuous start time of trip</td>
+	</tr>
+	<tr>
+		<td>HomeZone</td>
+		<td>Tour origin TAZ (13-4996)</td>
+	</tr>
+	<tr>
+		<td>I</td>
+		<td>Trip origin TAZ (13-4996)</td>
+	</tr>
+	<tr>
+		<td>J</td>
+		<td>Trip destination TAZ (13-4996)</td>
+	</tr>
+	<tr>
+		<td>Person</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Tour</td>
+		<td>Tour number</td>
+	</tr>
+	<tr>
+		<td>ActorType</td>
+		<td>
+			Industrial sector:<br>
+			FA = Fleet Allocator<br>
+			GO = Government Office<br>
+			IN = Industry<br>
+			RE = Retail<br>
+			SV = Service<br>
+			TH = Transport<br>
+			WH = Wholesale
+		</td>
+	</tr>
+	<tr>
+		<td>TollAvailable</td>
+		<td>
+			Boolean of toll availability - Always True:<br>
+			TRUE
+		</td>
+	</tr>
+	<tr>
+		<td>OriginalTimePeriod</td>
+		<td>
+			Tour start period:<br>
+			OE = Early AM<br>
+			AM = AM Peak<br>
+			MD = Mid-day<br>
+			PM = PM Peak<br>
+			OL = Evening/ Late Night
+		</td>
+	</tr>
+	<tr>
+		<td>DPurp</td>
+		<td>
+			Destination trip purpose:<br>
+			Est = Return to Establishment<br>
+			Gds = Goods<br>
+			Srv = Service<br>
+			Oth = Other
+		</td>
+	</tr>
+	<tr>
+		<td>Mode</td>
+		<td>
+			Trip mode:<br>
+			L = Light Vehicle<br>
+			I = Intermediate Truck<br>
+			M = Medium Truck<br>
+			H = Heavy Truck
+		</td>
+	</tr>
+	<tr>
+		<td>TourType</td>
+		<td>
+			Tour type/purpose:<br>
+			G = Goods<br>
+			S = Service<br>
+			O = Other
+		</td>
+	</tr>
+	<tr>
+		<td>TripTime</td>
+		<td>
+			Trip time by truck type and toll eligibility<br>
+			CVM_&lt;&lt;time_period&gt;&gt;:&lt;&lt;Mode&gt;&gt;&lt;&lt;TripMode&gt;&gt;
+		</td>
+	</tr>
+	<tr>
+		<td>TripMode</td>
+		<td>
+			Always Non-Toll:<br>
+			NT = Non-Toll
+		</td>
+	</tr>
+	<tr>
+		<td>OPurp</td>
+		<td>
+			Origin trip purpose:<br>
+			Est = Return to Establishment<br>
+			Gds = Goods<br>
+			Srv = Service<br>
+			Oth = Other
+		</td>
+	</tr>
+	<tr>
+		<td>TIME</td>
+		<td>Total travel time (minutes)</td>
+	</tr>
+	<tr>
+		<td>DIST</td>
+		<td>Total distance (miles)</td>
+	</tr>
+	<tr>
+		<td>AOC</td>
+		<td>Auto operating cost</td>
+	</tr>
+	<tr>
+		<td>TOLLCOST</td>
+		<td>Toll cost (cents?)</td>
+	</tr>
+	<tr>
+		<td>TRIPS</td>
+		<td>Number of trips</td>
+	</tr>
+</table>
+
+<a id="127"></a>
+### TAZ to TAP File - `TAZTOTAP.CSV`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>TAZ</td>
+		<td>TAZ Id</td>
+	</tr>
+	<tr>
+		<td>TAP</td>
+		<td>TAP Id</td>
+	</tr>
+	<tr>
+		<td>TIME</td>
+		<td>Travel time (minutes)</td>
+	</tr>
+	<tr>
+		<td>DISTANCE</td>
+		<td>Travel distance (miles)</td>
+	</tr>
+	<tr>
+		<td>MODE</td>
+		<td>
+			Travel mode:<br>
+			4 = <br>
+			5 = <br>
+			6 = <br>
+			8 = <br>
+			9 = <br>
+			10 = 
+		</td>
+	</tr>
+</table>
+
+<a id="128"></a>
+### Highway Network - `HWYTCAD.CSV`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>...</td>
+		<td>
+			Refer to the <a href="output-files-data-dictionary#esri_hwy_link">ESRI Highway Network Link Input</a> Table
+		</td>
+	</tr>
+	<tr>
+		<td>relifac</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ITOLL2_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ITOLL3_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ITOLL4_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ITOLL5_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ITOLL_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BACP_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BACX_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BATM_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BATX_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BALN_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BASCST_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BAH2CST_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BA H3CST_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BA STM_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BA HTM_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BA PRELOAD_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BA _GCRatio</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BA _Cycle</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ALPHA1</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>BETA1</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ALPHA2</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>BETA2</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BA _GCRATIO_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BA _Cycle_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>AB/BA _PF_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ALPHA1_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>BETA1_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ALPHA2_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>BETA2_&lt;&lt;time_period&gt;&gt;</td>
+		<td></td>
+	</tr>
+</table>
+
+<a id="129"></a>
+### Highway Flow File by Time Period - `HWYLOAD_<<TIME PERIOD>>.CSV`
+*where TIME PERIOD = EA, AM, MD, PM, EV*
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>ID1</td>
+		<td>Unique link ID</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_PCE</td>
+		<td>A-B Direction Flow Passenger Car Equivalents</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_PCE</td>
+		<td>B-A Direction Flow Passenger Car Equivalents</td>
+	</tr>
+	<tr>
+		<td>Tot_Flow_PCE</td>
+		<td>Total Flow Passenger Car Equivalents</td>
+	</tr>
+	<tr>
+		<td>AB_Time</td>
+		<td>A-B Direction Loaded Travel Time</td>
+	</tr>
+	<tr>
+		<td>BA_Time</td>
+		<td>B-A Direction Loaded Travel Time</td>
+	</tr>
+	<tr>
+		<td>Max_Time</td>
+		<td>Max Time of both directions</td>
+	</tr>
+	<tr>
+		<td>AB_VOC</td>
+		<td>A-B Direction Volume to Capacity</td>
+	</tr>
+	<tr>
+		<td>BA_VOC</td>
+		<td>B-A Direction Volume to Capacity</td>
+	</tr>
+	<tr>
+		<td>Max_VOC</td>
+		<td>Max VOC of both direction</td>
+	</tr>
+	<tr>
+		<td>AB_V_Dist_T</td>
+		<td>A-B Direction Vehicle miles of Travel</td>
+	</tr>
+	<tr>
+		<td>BA_V_Dist_T</td>
+		<td>B-A Direction Vehicle miles of Travel</td>
+	</tr>
+	<tr>
+		<td>AB_VHT</td>
+		<td>A-B Direction Vehicle hours of Travel</td>
+	</tr>
+	<tr>
+		<td>BA_VHT</td>
+		<td>B-A Direction Vehicle hours of Travel</td>
+	</tr>
+	<tr>
+		<td>AB_Speed</td>
+		<td>A-B Direction Loaded Speed</td>
+	</tr>
+	<tr>
+		<td>BA_Speed</td>
+		<td>B-A Direction Loaded Speed</td>
+	</tr>
+	<tr>
+		<td>AB_VDF</td>
+		<td>A-B Direction Volume delay function</td>
+	</tr>
+	<tr>
+		<td>BA_VDF</td>
+		<td>B-A Direction Volume delay function</td>
+	</tr>
+	<tr>
+		<td>AB_MSA_Flow</td>
+		<td>A-B Direction Average of iterations Flow</td>
+	</tr>
+	<tr>
+		<td>BA_MSA_Flow</td>
+		<td>B-A Direction Average of iterations Flow</td>
+	</tr>
+	<tr>
+		<td>AB_MSA_Time</td>
+		<td>A-B Direction Average of iterations Loaded Travel time</td>
+	</tr>
+	<tr>
+		<td>BA_MSA_Time</td>
+		<td>B-A Direction Average of iterations Loaded Travel time</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SOV_NTPL</td>
+		<td>A-B Direction Flow for Drive Alone Non-Transponder Low VOT</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SOV_NTPL</td>
+		<td>B-A Direction Flow for Drive Alone Non-Transponder Low VOT</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SOV_TPL</td>
+		<td>A-B Direction Flow for Drive Alone Transponder Low VOT</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SOV_TPL</td>
+		<td>B-A Direction Flow for Drive Alone Transponder Low VOT</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SR2L</td>
+		<td>A-B Direction Flow for Shared Ride 2 Low VOT</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SR2L</td>
+		<td>B-A Direction Flow for Shared Ride 2 Low VOT</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SR3L</td>
+		<td>A-B Direction Flow for Shared Ride 3 Low VOT</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SR3L</td>
+		<td>B-A Direction Flow for Shared Ride 3 Low VOT</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SOV_NTPM</td>
+		<td>A-B Direction Flow for Drive Alone Non-Transponder Medium VOT</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SOV_NTPM</td>
+		<td>B-A Direction Flow for Drive Alone Non-Transponder Medium VOT</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SOV_TPM</td>
+		<td>A-B Direction Flow for Drive Alone Transponder Medium VOT</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SOV_TPM</td>
+		<td>B-A Direction Flow for Drive Alone Transponder Medium VOT</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SR2M</td>
+		<td>A-B Direction Flow for Shared Ride 2 Medium VOT</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SR2M</td>
+		<td>B-A Direction Flow for Shared Ride 2 Medium VOT</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SR3M</td>
+		<td>A-B Direction Flow for Shared Ride 3 Medium VOT</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SR3M</td>
+		<td>B-A Direction Flow for Shared Ride 3 Medium VOT</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SOV_NTPH</td>
+		<td>A-B Direction Flow for Drive Alone Non-Transponder High VOT</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SOV_NTPH</td>
+		<td>B-A Direction Flow for Drive Alone Non-Transponder High VOT</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SOV_TPH</td>
+		<td>A-B Direction Flow for Drive Alone Transponder High VOT</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SOV_TPH</td>
+		<td>B-A Direction Flow for Drive Alone Transponder High VOT</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SR2H</td>
+		<td>A-B Direction Flow for Shared Ride 2 High VOT</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SR2H</td>
+		<td>B-A Direction Flow for Shared Ride 2 High VOT</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SR3H</td>
+		<td>A-B Direction Flow for Shared Ride 3 High VOT</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SR3H</td>
+		<td>B-A Direction Flow for Shared Ride 3 High VOT</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_lhd</td>
+		<td>A-B Direction Flow for Light Heavy Duty</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_lhd</td>
+		<td>B-A Direction Flow for Light Heavy Duty</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_mhd</td>
+		<td>A-B Direction Flow for Medium Heavy Duty</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_mhd</td>
+		<td>B-A Direction Flow for Medium Heavy Duty</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_hhd</td>
+		<td>A-B Direction Flow for Heavy Heavy Duty</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_hhd</td>
+		<td>B-A Direction Flow for Heavy Heavy Duty</td>
+	</tr>
+	<tr>
+		<td>AB_Flow</td>
+		<td>A-B Direction Total Flow</td>
+	</tr>
+	<tr>
+		<td>BA_Flow</td>
+		<td>B-A direction Total Flow</td>
+	</tr>
+</table>
+
+<a id="130"></a>
+### On and Off Transit File - `TRANSIT_ONOFF.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>MODE</td>
+		<td>Transit mode (BUS, PREM, ALLPEN)</td>
+	</tr>
+	<tr>
+		<td>ACCESSMODE</td>
+		<td>Access mode (WLK, PNR, KNR)</td>
+	</tr>
+	<tr>
+		<td>TOD</td>
+		<td>Time of day (EA, AM, MD, PM, EV)</td>
+	</tr>
+	<tr>
+		<td>ROUTE</td>
+		<td>Sequential Route Number</td>
+	</tr>
+	<tr>
+		<td>STOP</td>
+		<td>Stop ID</td>
+	</tr>
+	<tr>
+		<td>BOARDINGS</td>
+		<td>Number of boardings</td>
+	</tr>
+	<tr>
+		<td>ALIGHTINGS</td>
+		<td>Number of alightings</td>
+	</tr>
+	<tr>
+		<td>WALKACCESSON</td>
+		<td>Number of walk access boardings</td>
+	</tr>
+	<tr>
+		<td>DIRECTTRANSFERON</td>
+		<td>Number of transfer boardings</td>
+	</tr>
+	<tr>
+		<td>WALKTRANSFERON</td>
+		<td>Number of walk transfer boardings</td>
+	</tr>
+	<tr>
+		<td>DIRECTTRANSFEROFF</td>
+		<td>Number of transfer alightings</td>
+	</tr>
+	<tr>
+		<td>WALKTRANSFEROFF</td>
+		<td>Number of walk transfer alightings</td>
+	</tr>
+	<tr>
+		<td>EGRESSOFF</td>
+		<td>Number of walk egress alightings</td>
+	</tr>
+</table>
+
+<a id="131"></a>
+### Transit Flow Table - `TRANSIT_FLOW.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>MODE</td>
+		<td>Transit mode (BUS, PREM, ALLPEN)</td>
+	</tr>
+	<tr>
+		<td>ACCESSMODE</td>
+		<td>Access mode (WLK, PNR, KNR)</td>
+	</tr>
+	<tr>
+		<td>TOD</td>
+		<td>Time of day (EA, AM, MD, PM, EV)</td>
+	</tr>
+	<tr>
+		<td>ROUTE</td>
+		<td>Sequential Route Number</td>
+	</tr>
+	<tr>
+		<td>FROM_STOP</td>
+		<td>From Stop ID</td>
+	</tr>
+	<tr>
+		<td>TO_STOP</td>
+		<td>To Stop ID</td>
+	</tr>
+	<tr>
+		<td>CENTROID</td>
+		<td>Centroid</td>
+	</tr>
+	<tr>
+		<td>FROM_MP</td>
+		<td>From MP</td>
+	</tr>
+	<tr>
+		<td>TO_MP</td>
+		<td>To MP</td>
+	</tr>
+	<tr>
+		<td>TRANSITFLOW</td>
+		<td>Transit flow</td>
+	</tr>
+	<tr>
+		<td>BASEIVTT</td>
+		<td>Base in-vehicle time</td>
+	</tr>
+	<tr>
+		<td>COST</td>
+		<td>Cost</td>
+	</tr>
+	<tr>
+		<td>VOC</td>
+		<td>Volume to Capacity</td>
+	</tr>
+</table>
+
+<a id="132"></a>
+### Aggregated Flow Table - `TRANSIT_AGGFLOW.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>MODE</td>
+		<td>Transit mode (BUS, PREM, ALLPEN)</td>
+	</tr>
+	<tr>
+		<td>ACCESSMODE</td>
+		<td>Access mode (WLK, PNR, KNR)</td>
+	</tr>
+	<tr>
+		<td>TOD</td>
+		<td>Time of day (EA, AM, MD, PM, EV)</td>
+	</tr>
+	<tr>
+		<td>LINK_ID</td>
+		<td>Link ID</td>
+	</tr>
+	<tr>
+		<td>AB_TransitFlow</td>
+		<td>A-B Direction Transit Flow</td>
+	</tr>
+	<tr>
+		<td>BA_TransitFlow</td>
+		<td>B-A Direction Transit Flow</td>
+	</tr>
+	<tr>
+		<td>AB_NonTransit</td>
+		<td>A-B Direction Non Transit Flow</td>
+	</tr>
+	<tr>
+		<td>BA_NonTransit</td>
+		<td>B-A Direction Non Transit Flow</td>
+	</tr>
+	<tr>
+		<td>AB_TotalFlow</td>
+		<td>A-B Direction Total Flow</td>
+	</tr>
+	<tr>
+		<td>BA_TotalFlow</td>
+		<td>B-A Direction Total Flow</td>
+	</tr>
+	<tr>
+		<td>AB_Access_Walk_Flow</td>
+		<td>A-B Direction Access Walk Flow</td>
+	</tr>
+	<tr>
+		<td>BA_Access_Walk_Flow</td>
+		<td>B-A Direction Access Walk Flow</td>
+	</tr>
+	<tr>
+		<td>AB_Xfer_Walk_Flow</td>
+		<td>A-B Direction Transfer Walk Flow</td>
+	</tr>
+	<tr>
+		<td>BA_Xfer_Walk_Flow</td>
+		<td>B-A Direction Transfer Walk Flow</td>
+	</tr>
+	<tr>
+		<td>AB_Egress_Walk_Flow</td>
+		<td>A-B Direction Egress Walk Flow</td>
+	</tr>
+	<tr>
+		<td>BA_Egress_Walk_Flow</td>
+		<td>B-A Direction Egress Walk Flow</td>
+	</tr>
+</table>
+
+<a id="133"></a>
+### Transit Stops File - `TRSTOP.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Stop_ID</td>
+		<td>Sequential Stop ID</td>
+	</tr>
+	<tr>
+		<td>Route_ID</td>
+		<td>Route Number</td>
+	</tr>
+	<tr>
+		<td>Link_ID</td>
+		<td>Link ID</td>
+	</tr>
+	<tr>
+		<td>Pass_Count</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Milepost</td>
+		<td>Milepost</td>
+	</tr>
+	<tr>
+		<td>Longitude</td>
+		<td>Longitude of the stop</td>
+	</tr>
+	<tr>
+		<td>Lattitude</td>
+		<td>Lattitude of the stop</td>
+	</tr>
+	<tr>
+		<td>NearNode</td>
+		<td>Nearest node id</td>
+	</tr>
+	<tr>
+		<td>FareZone</td>
+		<td>Fare zone</td>
+	</tr>
+	<tr>
+		<td>StopName</td>
+		<td>Stop name</td>
+	</tr>
+</table>
+
+<a id="134"></a>
+### Transit Route File - `TRRT.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Route_ID</td>
+		<td>Sequential Route Number</td>
+	</tr>
+	<tr>
+		<td>Route_Name</td>
+		<td>Route name and configuration</td>
+	</tr>
+	<tr>
+		<td>Mode</td>
+		<td>
+			Line Haul Mode of route:<br>
+			4 = coaster<br>
+			5 = sprinter/trolley<br>
+			8 = prem express<br>
+			9 = regular express<br>
+			10 = local bus
+		</td>
+	</tr>
+	<tr>
+		<td>AM_Headway</td>
+		<td>AM Period Headway</td>
+	</tr>
+	<tr>
+		<td>PM_Headway</td>
+		<td>PM Period Headway</td>
+	</tr>
+	<tr>
+		<td>OP_Headway</td>
+		<td>Off-peak period headway</td>
+	</tr>
+	<tr>
+		<td>Config</td>
+		<td>Same as Route_Name</td>
+	</tr>
+	<tr>
+		<td>Fare</td>
+		<td>Route fare</td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
