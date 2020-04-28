@@ -3372,10 +3372,10 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 ### Number of Vehicles in CBD by MGRA - `CBDBYMGRA_VEHICLES.CSV`
 
 <table>
-	<td>
+	<tr>
 		<th>Column Name</th>
 		<th>Description</th>
-	</td>
+	</tr>
 	<tr>
 		<td>MGRA</td>
 		<td>MGRA geography zone</td>
