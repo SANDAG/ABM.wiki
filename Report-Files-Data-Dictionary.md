@@ -1229,7 +1229,7 @@ The table below contains brief descriptions of the report files (under the **rep
 	<tr>
 		<td>...</td>
 		<td>
-			Refer to the <a href="output-files-data-dictionary#esri_hwy_link">ESRI Highway Network Link Input</a> Table
+			Refer to the <a href="input-files-data-dictionary#esri_hwy_link">ESRI Highway Network Link Input</a> Table
 		</td>
 	</tr>
 	<tr>
