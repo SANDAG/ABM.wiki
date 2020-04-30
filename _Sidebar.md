@@ -6,7 +6,7 @@
 * [Setup and Configuration](setup-and-configuration)
 * [Utility Expression Calculator](utility-expression-calculator)
 * [UEC Data Sheet](uec-data-sheet)
-* [UEC Utility Sheet](uec-facility-sheet)
+* [UEC Utility Sheet](uec-utility-sheet)
 * [Input Files](input-files)
 * [Properties File](properties-file)
 * [Run the Model](run-the-model)
