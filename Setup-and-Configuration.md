@@ -10,7 +10,7 @@ A travel model scenario consists of both application and data files organized in
 * The **bin** directory contains command line batch files to run ABM from DOS, a batch file to set environmental variables, and the stand-alone executables like psexec and pskill.  
 * The **conf** directory contains the model configuration files, Java instructions and properties files, and the Java logging files. 
 * The **emme_project** directory contains the Emme-related data and settings, as well as the scripts to run the model, including highway, transit skims, and assignment, as well as commercial vehicle model, the external model, and the truck model.  
-* The **uec** directory contains the Utility Expression Calculator (UEC) files that specify the choice models.  
+* The **uec** directory contains the [Utility Expression Calculator](utility-expression-calculator) (UEC) files that specify the choice models.  
 * The **input** directory contains the input files required to run the specific scenario. 
 * The **input_truck** directory contains all truck model input files. 
 * The **logFiles** contains all logging files created during a model run, including logging from the client, logging for each computing node, and logging for specific ABM modules.  These files will contain debugging information in case of an error; the same information is also logged in the Modeller Logbook.
