@@ -5,7 +5,7 @@ The UEC Utility Sheet has three sections:
 2. The second sets Tokens that can be used in subsequent utility expressions. 
 3. The third contains the actual utility terms, generally consisting of a variable and coefficient specific to one or more alternatives. 
 
-Each of these sections are described in more detail below.
+Each of these sections are described in more detail below. 
 
 ## Model Definition and Structure
 

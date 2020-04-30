@@ -2,7 +2,7 @@ The [Utility Expression Calculator](utility-expression-calculator) (UEC) is a Ja
 
 ## Methodology
 
-An example of a partial UEC Data Sheet is displayed below:
+An example of a partial UEC Data Sheet is displayed below: 
 
 ![](wiki_images/ExampleDataSheet.png)
 
