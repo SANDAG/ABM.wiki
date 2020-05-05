@@ -595,7 +595,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td colspan="4"><a id="emerging_mobility"><b>Emerging Mobility Section</b><br><i>Modify when changing AV, TNC and Micromobility Assumptions</i></a></td>
     </tr>
     <tr>
-        <td colspan="4"><a id="av_mobility">AV Mobility Scenario Parameters</a></td>
+        <td colspan="4"><a id="av_mobility"><b>AV Mobility Scenario Parameters</b></a></td>
     </tr>
     <tr>
         <td>Mobility.AV.Share</td>
@@ -658,7 +658,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td></td>
     </tr>
     <tr>
-        <td colspan="4"><a id="taxi_tnc_cost">Taxi and TNC Cost and Wait Time Parameters</a></td>
+        <td colspan="4"><a id="taxi_tnc_cost"><b>Taxi and TNC Cost and Wait Time Parameters</b></a></td>
     </tr>
     <tr>
         <td>taxi.baseFare</td>
@@ -769,7 +769,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td></td>
     </tr>
     <tr>
-        <td colspan="4"><a id="taxi_tnc_conv_factors">Taxi and TNC Vehicle Trip Conversion Factors</a></td>
+        <td colspan="4"><a id="taxi_tnc_conv_factors"><b>Taxi and TNC Vehicle Trip Conversion Factors</b></a></td>
     </tr>
     <tr>
         <td>Taxi.da.share</td>
@@ -844,7 +844,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td></td>
     </tr>
     <tr>
-        <td colspan="4"><a id="maas_routing">MAAS Routing Model Properties</a></td>
+        <td colspan="4"><a id="maas_routing"><b>MAAS Routing Model Properties</b></a></td>
     </tr>
     <tr>
         <td>Maas.RoutingModel.maxDistanceForPickup</td>
