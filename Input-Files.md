@@ -1,73 +1,650 @@
 The table below contains brief descriptions of the input files required to execute the SANDAG travel model. See the [Input Files Data Dictionary](input-files-data-dictionary) appendix for more details on all variables in each input file.
 
-| File Name | Purpose | File Type | Category | Prepared By |
-|---|---|---|---|---|
-| `mgra13_based_input####.csv` | Land use forecast of the size and structure of the region’s economy and corresponding demographic forecast | CSV | Land Use | Land Use Modelers, Transportation Modelers, and GIS |
-| `activity_code_indcen_acs` | PECAS activity code categories mapping to Census industry codes; This is used for military occupation mapping.  | CSV | Land Use | Land Use Modelers |
-| `pecas_occ_occsoc_acs.csv` | PECAS activity code categories mapping to Census industry codes | CSV | Land Use | Land Use Modelers |
-| `externalZones.xls` | List of external LUZs | Excel File | Land Use | Land Use Modelers |
-| `household.csv` | Synthetic households | CSV | PopSyn Data | Transportation Modelers |
-| `persons.csv` | Synthetic persons | CSV | PopSyn Data | Transportation Modelers |
-| `hwycov.e00` | Highway network from GIS | ESRI input exchange | Network: Highway | Transportation Modelers |
-| `Turns.csv` | Highway network turns file | CSV | Network: Highway | Transportation Modelers |
-| `LINKTYPETURNS.dbf` | Highway network link type turns table | DBF | Network: Highway | Transportation Modelers |
-| `trcov.e00` | Transit link layer from GIS | ESRI input exchange | Network: Transit | Transportation Modelers |
-| `trlink.csv` | Transit route with a list of links file | CSV | Network: Transit | Transportation Modelers |
-| `trrt.csv` | Transit route attribute file | CSV | Network: Transit | Transportation Modelers |
-| `trstop.csv` | Transit stop attribute file | TCSV | Network: Transit | Transportation Modelers |
-| `MODE5TOD.dbf` | Transit mode parameters table | DBF | Network: Transit | Transportation Modelers |
-| `modexfer.dbf` | Transit mode transfer prohibition table | DBF | Network: Transit | Transportation Modelers |
-| `timexfer.csv` | Transit timed transfers between routes table | CSV | Network: Transit | Transportation Modelers |
-| `Special_fares.txt` | Fares to coaster | Text File | Network: Transit | Transportation Modelers |
-| `SANDAG_Bike_Net.dbf` | Bike network links |DBF| Network: Bike Network | GIS |
-| `SANDAG_Bike_Node.dbf` | Bike network nodes |DBF| Network: Bike Network | GIS |
-| `accessam.csv` | Specifies TAPs within drive distance from TAZS for AM period. | Space Delimited Text File | Network: Auxiliary Data | Transportation Modelers |
-| `tap.ptype` | TAP Parking type file | Space Delimited Text File | Network: Auxiliary Data | Transportation Modelers |
-| `accessibilities.csv` | Origin-based accessibilities | CSV | Intermediate file |   |
-| `bikeTazLogsum.csv` | Bike TAZ logsum | CSV | Intermediate: Calculated Accessibilities Data | Transportation Modelers |
-| `bikeMgraLogsum.csv` | Bike MGRA logsum | CSV | Intermediate: Calculated Accessibilities Data | Transportation Modelers |
-| `walkMgraEquivMinutes.csv` <br> (*not saved in inputs, instead, run at the beginning of a model run*) | Walk, in minutes, between MGRAs | CSV | Intermediate: Calculated Accessibilities Data | Transportation Modelers |
-| `walkMgraTapEquivMinutes.csv` <br> (*not saved in inputs, instead, run at the beginning of a model run*) | Walk, in minutes, between MGRAs and TAPs | CSV | Intermediate: Calculated Accessibilities Data | Transportation Modelers |
-| `airport_purpose.csv` | Airport model tour purpose frequency table | CSV | Special Market: Airport Survey | Transportation Modelers |
-| `airport_party.csv` | Airport model party type frequency table | CSV | Special Market: Airport Survey | Transportation Modelers |
-| `airport_nights.csv` | Airport model trip duration frequency table | CSV | Special Market: Airport Survey | Transportation Modelers |
-| `airport_income.csv` | Airport model trip income distribution table | CSV | Special Market: Airport Survey | Transportation Modelers |
-| `airport_departure.csv` | Airport model time-of-day distribution for departing trips | CSV | Special Market: Airport Survey | Transportation Modelers |
-| `airport_arrival.csv` | Airport model time-of-day distribution for arriving trips | CSV | Special Market: Airport Survey | Transportation Modelers |
-| `commVehFF.csv` | Commercial Vehicle Model friction factors | CSV | Commercial Vehicle Data | Transportation Modelers |
-| `crossBorder_tourPurpose_nonSENTRI.csv` | Cross Border Model tour purpose distribution for Non-SENTRI tours | CSV | Special Market: Cross Border Survey | Transportation Modelers |
-| `crossBorder_tourPurpose_SENTRI.csv` | Cross Border Model tour purpose distribution for SENTRI tours | CSV | Special Market: Cross Border Survey | Transportation Modelers |
-| `crossBorder_tourEntryAndReturn.csv` | Cross Border Model tour entry and return time-of-day distribution | CSV | Special Market: Cross Border Survey | Transportation Modelers |
-| `crossBorder_supercolonia.csv` | Cross Border Model distance from Colonias to border crossing locations | CSV | Special Market: Cross Border Survey | Transportation Modelers |
-| `crossBorder_pointOfEntryWaitTime.csv` | Cross Border Model wait times at border crossing locations table | CSV | Special Market: Border Patrol | GIS - Pat L vtsql |
-| `crossBorder_stopFrequency.csv` | Cross Border Model stop frequency data | CSV | Special Market: Cross Border Survey | Transportation Modelers |
-| `crossBorder_stopPurpose.csv` | Cross Border Model stop purpose distribution | CSV | Special Market: Cross Border Survey | Transportation Modelers |
-| `crossBorder_outboundStopDuration.csv` | Cross Border Model time-of-day offsets for outbound stops | CSV | Special Market: Cross Border Survey | Transportation Modelers |
-| `crossBorder_inboundStopDuration.csv` | Cross Border Model time-of-day offsets for inbound stops | CSV | Special Market: Cross Border Survey | Transportation Modelers |
-| `externalExternalTrips.csv` <br> (*raw inputs have these by year*) | External origin-destination station trip matrix | CSV | Special Market: Derived from SCAG Survey | Transportation Modelers |
-| `externalInternalControlTotals.csv` <br> (*raw inputs have these by year*) | External Internal station control totals read by GISDK | CSV | Special Market: Derived from SCAG Survey | Transportation Modelers |
-| `internalExternal_tourTOD.csv` | Internal-External Model tour time-of-day frequency distribution | CSV | Special Market: Derived from SCAG Survey | Transportation Modelers |
-| `specialEvent_eventData.csv` | Special events model event data | CSV | Special Market: Special Event Survey | Transportation Modelers |
-| `specialEvent_partySize.csv` | Special events model party size frequency distribution | CSV | Special Market: Special Event Survey | Transportation Modelers |
-| `specialEvent_income.csv` |Special events model income distribution | CSV | Special Market: Special Event Survey | Transportation Modelers |
-| `specialGenerators.csv` |   | CSV |  | Transportation Modelers |
-| `visitor_businessFrequency.csv` | Visitor model tour frequency distribution for business travelers | CSV | Special Market: Visitor Survey | Transportation Modelers |
-| `visitor_personalFrequency.csv` | Visitor model tour frequency distribution for personal travelers | CSV | Special Market: Visitor Survey | Transportation Modelers |
-| `visitor_partySize.csv` | Visitor model party size distribution | CSV | Special Market: Visior Survey | Transportation Modelers |
-| `visitor_autoAvailable.csv` | Visitor model auto availability distribution | CSV | Special Market: Visitor Survey | Transportation Modelers |
-| `visitor_income.csv` | Visitor model income distribution | CSV | Special Market: Visitor Survey | Transportation Modelers |
-| `visitor_tourTOD.csv` | Visitor model tour time-of-day distribution | CSV | Special Market: Visitor Survey | Transportation Modelers |
-| `visitor_stopFrequency.csv` | Visitor model stop frequency distribution | CSV | Special Market: Visitor Survey | Transportation Modelers |
-| `visitor_stopPurpose.csv` | Visitor model stop purpose distribution | CSV | Special Market: Visitor Survey | Transportation Modelers |
-| `visitor_outboundStopDuration.csv` | Visitor model time-of-day offsets for outbound stops | CSV | Special Market: Visitor Survey | Transportation Modelers |
-| `visitor_inboundStopDuration.csv` | Visitor model time-of-day offsets for inbound stops | CSV | Special Market: Visitor Survey | Transportation Modelers |
-| `TruckTripRates.csv` | Truck model data: Truck trip rates | CSV | Truck Inputs | Transportation Modelers |
-| `regionalEItrips<year>.csv` | Truck model data: Truck external to internal data | CSV | Truck Inputs | Transportation Modelers |
-| `regionalIEtrips<year>.csv` | Truck model data: Truck internal to external data | CSV | Truck Inuts | Transportation Modelers |
-| `regionalEEtrips<year>.csv` | Truck model data: Truck external to external data | CSV | Truck Inputs | Transportation Modelers |
-| `specialGenerators.csv` | Truck model data: Truck special generator data | CSV | Truck Inputs | Transportation Modelers |
-| `temporaryStaticInputs.csv` | Transponder ownership input file | CSV | Transdonder Ownership Input File | Transportation Modelers |
-|  `luzToTazSeries13.xls` | Mapping between LUZ to TAZ | Excel File | GIS | GIS |
-| `trip_XX.omx` | Warm start trip table; XX is the TOD (EA, AM, MD, PM, and EV) | OMX | Warm Start Trip Tables | Transportation Modelers |
+<table>
+    <tr>
+        <th>File Name</th>
+        <th>Purpose</th>
+        <th>File Type</th>
+        <th>Category</th>
+        <th>Prepared By</th>
+    </tr>
+    <tr>
+        <td><code>mgra13_based_input####.csv</code></td>
+        <td>Land use forecast of the size and structure of the region’s economy and corresponding demographic forecast</td>
+        <td>CSV</td>
+        <td>Land Use</td>
+        <td>Land Use Modelers, Transportation Modelers, and GIS</td>
+    </tr>
+    <tr>
+        <td><code>activity_code_indcen_acs.csv</code></td>
+        <td>PECAS activity code categories mapping to Census industry codes; This is used for military occupation mapping.</td>
+        <td>CSV</td>
+        <td>Land Use</td>
+        <td>Land Use Modelers</td>
+    </tr>
+    <tr>
+    	<td><code>pecas_occ_occsoc_acs.csv</code></td>
+    	<td>PECAS activity code categories mapping to Census industry codes</td>
+    	<td>CSV</td>
+    	<td>Land Use</td>
+    	<td>Lande Use Modelers</td>
+    </tr>
+    <tr>
+        <td><code>externalZones.xls</code></td>
+        <td>List of external LUZs</td>
+        <td>Excel File</td>
+        <td>Land Use</td>
+        <td>Land Use Modelers</td>
+    </tr>
+    <tr>
+        <td><code>households.csv</code></td>
+        <td>Synthetic households</td>
+        <td>CSV</td>
+        <td>PopSyn Data</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>persons.csv</code></td>
+        <td>Synthetic persons</td>
+        <td>CSV</td>
+        <td>PopSyn Data</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>hwycov.e00</code></td>
+        <td>Highway network from GIS</td>
+        <td>ESRI input exchange</td>
+        <td>Network: Highway</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>turns.csv</code></td>
+        <td>Highway network turns file</td>
+        <td>CSV</td>
+        <td>Network: Highway</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>LINKTYPETURNS.dbf</code></td>
+        <td>Highway network link type turns table</td>
+        <td>DBF</td>
+        <td>Network: Highway</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+    	<td><code>LINKTYPETURNSCST.DBF</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+        <td><code>trcov.e00</code></td>
+        <td>Transit link layer from GIS</td>
+        <td>ESRI input exchange</td>
+        <td>Network: Transit</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>trlink.csv</code></td>
+        <td>Transit route with a list of links file</td>
+        <td>CSV</td>
+        <td>Network: Transit</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>trrt.csv</code></td>
+        <td>Transit route attribute file</td>
+        <td>CSV</td>
+        <td>Network: Transit</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>trstop.csv</code></td>
+        <td>Transit stop attribute file</td>
+        <td>TCSV</td>
+        <td>Network: Transit</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>MODE5TOD.dbf</code></td>
+        <td>Transit mode parameters table</td>
+        <td>DBF</td>
+        <td>Network: Transit</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>modexfer.dbf</code></td>
+        <td>Transit mode transfer prohibition table</td>
+        <td>DBF</td>
+        <td>Network: Transit</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>timexfer.csv</code></td>
+        <td>Transit timed transfers between routes table</td>
+        <td>CSV</td>
+        <td>Network: Transit</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>special_fares.txt</code></td>
+        <td>Fares to coaster</td>
+        <td>Text File</td>
+        <td>Network: Transit</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>SANDAG_Bike_Net.dbf</code></td>
+        <td>Bike network links</td>
+        <td>DBF</td>
+        <td>Network: Bike Network</td>
+        <td>GIS</td>
+    </tr>
+    <tr>
+        <td><code>SANDAG_Bike_Node.dbf</code></td>
+        <td>Bike network nodes</td>
+        <td>DBF</td>
+        <td>Network: Bike Network</td>
+        <td>GIS</td>
+    </tr>
+    <tr>
+        <td><code>accessam.csv</code></td>
+        <td>Specifies TAPs within drive distance from TAZS for AM period.</td>
+        <td>Space Delimited Text File</td>
+        <td>Network: Auxiliary Data</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>tap.ptype</code></td>
+        <td>TAP Parking type file</td>
+        <td>Space Delimited Text File</td>
+        <td>Network: Auxiliary Data</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>accessibilities.csv</code></td>
+        <td>Origin-based accessibilities</td>
+        <td>CSV</td>
+        <td>Intermediate file</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><code>bikeTazLogsum.csv</code></td>
+        <td>Bike TAZ logsum</td>
+        <td>CSV</td>
+        <td>Intermediate: Calculated Accessibilities Data</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>bikeMgraLogsum.csv</code></td>
+        <td>Bike MGRA logsum</td>
+        <td>CSV</td>
+        <td>Intermediate: Calculated Accessibilities Data</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>walkMgraEquivMinutes.csv</code><br> (<i>not saved in inputs, instead, run at the beginning of a model run</i>)</td>
+        <td>Walk, in minutes, between MGRAs</td>
+        <td>CSV</td>
+        <td>Intermediate: Calculated Accessibilities Data</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>walkMgraTapEquivMinutes.csv</code><br> (<i>not saved in inputs, instead, run at the beginning of a model run</i>)</td>
+        <td>Walk, in minutes, between MGRAs and TAPs</td>
+        <td>CSV</td>
+        <td>Intermediate: Calculated Accessibilities Data</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>airport_purpose.csv</code></td>
+        <td>Airport model tour purpose frequency table</td>
+        <td>CSV</td>
+        <td>Special Market: Airport Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>airport_party.csv</code></td>
+        <td>Airport model party type frequency table</td>
+        <td>CSV</td>
+        <td>Special Market: Airport Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>airport_nights.csv</code></td>
+        <td>Airport model trip duration frequency table</td>
+        <td>CSV</td>
+        <td>Special Market: Airport Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>airport_income.csv</code></td>
+        <td>Airport model trip income distribution table</td>
+        <td>CSV</td>
+        <td>Special Market: Airport Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>airport_departure.csv</code></td>
+        <td>Airport model time-of-day distribution for departing trips</td>
+        <td>CSV</td>
+        <td>Special Market: Airport Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>airport_arrival.csv</code></td>
+        <td>Airport model time-of-day distribution for arriving trips</td>
+        <td>CSV</td>
+        <td>Special Market: Airport Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+    	<td><code>AM.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+        <td><code>commVehFF.csv</code></td>
+        <td>Commercial Vehicle Model friction factors</td>
+        <td>CSV</td>
+        <td>Commercial Vehicle Data</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+    	<td><code>crossBorder_tourPurpose_control.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+        <td><code>crossBorder_tourPurpose_nonSENTRI.csv</code></td>
+        <td>Cross Border Model tour purpose distribution for Non-SENTRI tours</td>
+        <td>CSV</td>
+        <td>Special Market: Cross Border Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>crossBorder_tourPurpose_SENTRI.csv</code></td>
+        <td>Cross Border Model tour purpose distribution for SENTRI tours</td>
+        <td>CSV</td>
+        <td>Special Market: Cross Border Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>crossBorder_tourEntryAndReturn.csv</code></td>
+        <td>Cross Border Model tour entry and return time-of-day distribution</td>
+        <td>CSV</td>
+        <td>Special Market: Cross Border Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>crossBorder_supercolonia.csv</code></td>
+        <td>Cross Border Model distance from Colonias to border crossing locations</td>
+        <td>CSV</td>
+        <td>Special Market: Cross Border Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>crossBorder_pointOfEntryWaitTime.csv</code></td>
+        <td>Cross Border Model wait times at border crossing locations table</td>
+        <td>CSV</td>
+        <td>Special Market: Border Patrol</td>
+        <td>GIS - Pat L vtsql</td>
+    </tr>
+    <tr>
+        <td><code>crossBorder_stopFrequency.csv</code></td>
+        <td>Cross Border Model stop frequency data</td>
+        <td>CSV</td>
+        <td>Special Market: Cross Border Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>crossBorder_stopPurpose.csv</code></td>
+        <td>Cross Border Model stop purpose distribution</td>
+        <td>CSV</td>
+        <td>Special Market: Cross Border Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>crossBorder_outboundStopDuration.csv</code></td>
+        <td>Cross Border Model time-of-day offsets for outbound stops</td>
+        <td>CSV</td>
+        <td>Special Market: Cross Border Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>crossBorder_inboundStopDuration.csv</code></td>
+        <td>Cross Border Model time-of-day offsets for inbound stops</td>
+        <td>CSV</td>
+        <td>Special Market: Cross Border Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>externalExternalTrips.csv</code><br> (<i>raw inputs have these by year</i>)</td>
+        <td>External origin-destination station trip matrix</td>
+        <td>CSV</td>
+        <td>Special Market: Derived from SCAG Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>externalInternalControlTotals.csv</code><br> (<i>raw inputs have these by year</i>)</td>
+        <td>External Internal station control totals read by GISDK</td>
+        <td>CSV</td>
+        <td>Special Market: Derived from SCAG Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>internalExternal_tourTOD.csv</code></td>
+        <td>Internal-External Model tour time-of-day frequency distribution</td>
+        <td>CSV</td>
+        <td>Special Market: Derived from SCAG Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>specialEvent_eventData.csv</code></td>
+        <td>Special events model event data</td>
+        <td>CSV</td>
+        <td>Special Market: Special Event Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>specialEvent_partySize.csv</code></td>
+        <td>Special events model party size frequency distribution</td>
+        <td>CSV</td>
+        <td>Special Market: Special Event Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>specialEvent_income.csv</code></td>
+        <td>Special events model income distribution</td>
+        <td>CSV</td>
+        <td>Special Market: Special Event Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>specialGenerators.csv</code></td>
+        <td></td>
+        <td>CSV</td>
+        <td></td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>visitor_businessFrequency.csv</code></td>
+        <td>Visitor model tour frequency distribution for business travelers</td>
+        <td>CSV</td>
+        <td>Special Market: Visitor Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>visitor_personalFrequency.csv</code></td>
+        <td>Visitor model tour frequency distribution for personal travelers</td>
+        <td>CSV</td>
+        <td>Special Market: Visitor Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>visitor_partySize.csv</code></td>
+        <td>Visitor model party size distribution</td>
+        <td>CSV</td>
+        <td>Special Market: Visior Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>visitor_autoAvailable.csv</code></td>
+        <td>Visitor model auto availability distribution</td>
+        <td>CSV</td>
+        <td>Special Market: Visitor Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>visitor_income.csv</code></td>
+        <td>Visitor model income distribution</td>
+        <td>CSV</td>
+        <td>Special Market: Visitor Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>visitor_tourTOD.csv</code></td>
+        <td>Visitor model tour time-of-day distribution</td>
+        <td>CSV</td>
+        <td>Special Market: Visitor Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>visitor_stopFrequency.csv</code></td>
+        <td>Visitor model stop frequency distribution</td>
+        <td>CSV</td>
+        <td>Special Market: Visitor Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>visitor_stopPurpose.csv</code></td>
+        <td>Visitor model stop purpose distribution</td>
+        <td>CSV</td>
+        <td>Special Market: Visitor Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>visitor_outboundStopDuration.csv</code></td>
+        <td>Visitor model time-of-day offsets for outbound stops</td>
+        <td>CSV</td>
+        <td>Special Market: Visitor Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>visitor_inboundStopDuration.csv</code></td>
+        <td>Visitor model time-of-day offsets for inbound stops</td>
+        <td>CSV</td>
+        <td>Special Market: Visitor Survey</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>TruckTripRates.csv</code></td>
+        <td>Truck model data: Truck trip rates</td>
+        <td>CSV</td>
+        <td>Truck Inputs</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>regionalEItrips<year>.csv</code></td>
+        <td>Truck model data: Truck external to internal data</td>
+        <td>CSV</td>
+        <td>Truck Inputs</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>regionalIEtrips<year>.csv</code></td>
+        <td>Truck model data: Truck internal to external data</td>
+        <td>CSV</td>
+        <td>Truck Inuts</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>regionalEEtrips<year>.csv</code></td>
+        <td>Truck model data: Truck external to external data</td>
+        <td>CSV</td>
+        <td>Truck Inputs</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>specialGenerators.csv</code></td>
+        <td>Truck model data: Truck special generator data</td>
+        <td>CSV</td>
+        <td>Truck Inputs</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>temporaryStaticInputs.csv</code></td>
+        <td>Transponder ownership input file</td>
+        <td>CSV</td>
+        <td>Transdonder Ownership Input File</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>luzToTazSeries13.xls</code></td>
+        <td>Mapping between LUZ to TAZ</td>
+        <td>Excel File</td>
+        <td>GIS</td>
+        <td>GIS</td>
+    </tr>
+    <tr>
+        <td><code>trip_XX.omx</code></td>
+        <td>Warm start trip table; XX is the TOD (EA, AM, MD, PM, and EV)</td>
+        <td>OMX</td>
+        <td>Warm Start Trip Tables</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+    	<td><code>CVMToursAccess.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>EmfacToSandagVehcode.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>FA.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>GO.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>IN.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>MD.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>Non_Mand_Tours_ArrDep_Distbn.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>OE.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>OL.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>parametersByYears.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>passes.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>PM.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>RE.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>SV.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>tapcov.dbf</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>tazcentroids_cvm.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>TH.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>transponderModelAccessibilities.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>WH.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>Zonal Properties CVM.csv</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
+    	<td><code>zone.term</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+</table>
 
 <a href="#top">Go To Top</a>

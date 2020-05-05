@@ -6,19 +6,34 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
 * <a href="#logging_properties">Logging Properties</a>
 * <a href="#path_properties">Path Properties</a>
 * <a href="#scenario_properties">Scenario Properties</a>
+* <a href="#emerging_mobility">Emerging Mobility Section</a>
+    * <a href="#av_mobility">AV Mobility Scenario Parameters</a>
+    * <a href="#taxi_tnc_cost">Taxi and TNC Cost and Wait Time Parameters</a>
+    * <a href="#taxi_tnc_conv_factors">Taxi and TNC Vehicle Trip Conversion Factors</a>
+    * <a href="#maas_routing">MAAS Routing Model Properties</a>
 * <a href="#core_model">Core Model Run Properties: Control Steps Run in Core Model</a>
 * <a href="#input_properties">Input Properties</a>
 * <a href="#output_properties">Output Properties</a>
 * <a href="#core_model_uec">Core Model UECs</a>
 * <a href="#ie_model">IE Model Settings</a>
+* <a href="#cross_border_model">Cross-Border Model Settings</a>
 * <a href="#visitor_model">Visitor Model Settings</a>
-* <a href="#airport_model">Airport Model Settings</a>
+* <a href="#san_airport_model">SAN Airport Model Settings</a>
+* <a href="#cbx_airport_model">CBX Airport Model Settings</a>
 * <a href="#truck_model">Truck Model Settings</a>
+* <a href="#comm_veh">Commercial Vehicle Model Settings</a>
 * <a href="#report_section">Report Section</a>
 * <a href="#trip_table">Trip Table Settings</a>
 * <a href="#active_transportation">Active Transportation Model Settings</a>
 * <a href="#summit_settings">Summit Settings</a>
-* <a href="#special_event">Special Event Settings</a>
+* <a href="#taps_creation">TAPs Creation Settings</a>
+* <a href="#special_event">Special Event Model Settings</a>
+* <a href="#military_adj">Military Adjustment Section</a>
+* <a href="#transit_shed">Transit Shed Properties</a>
+* <a href="#smart_signal">Smart Signal Properties</a>
+* <a href="#atdm">ATDM Properties</a>
+* <a href="#local_drive">Local Drive Run Settings</a>
+* <a href="#visualizer">Visualizer Settings</a>
 
 <table>
     <tr>
@@ -34,7 +49,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     	<td>ABM version</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="cluster_properties"><b>Cluster Properties</b> (properties for java processes) </a></td>
+        <td colspan="4"><a id="cluster_properties"><b>Cluster Properties</b><br><i>Modify when changing cluster configuration or moving to new cluster</i> (properties for java processes) </a></td>
     </tr>
     <tr>
         <td>RunModel.MatrixServerAddress</td>
@@ -61,10 +76,10 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Household server port number</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="run_properties"><b>Run Properties: Model Component Switches</b> (switches to turn on/off model steps)</p></td>
+        <td colspan="4"><a id="run_properties"><b>Run Properties</b><br><i>Model Component Switches</i> (switches to turn on/off model steps)</p></td>
     </tr>
     <tr>
-        <td>sample_rate</td>
+        <td>sample_rates</td>
         <td>String</td>
         <td>0.2, 0.5, 1.0</td>
         <td>CT-RAMP Sample rate</td>
@@ -74,6 +89,30 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Float</td>
         <td>0.0005</td>
         <td>Highway assignment convergence criteria</td>
+    </tr>
+    <tr>
+        <td>RunModel.useLocalDrive</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>RunModel.skipInitialization</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>RunModel.deleteAllMatrices</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>RunModel.skip4Ds</td>
+        <td></td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>RunModel.skipCopyWarmupTripTables</td>
@@ -154,6 +193,12 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Skip non-core simulated models (airport models cross-border modeland visitor model)</td>
     </tr>
     <tr>
+        <td>RunModel.skipMAASModel</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
         <td>RunModel.skipSpecialEventModel </td>
         <td>Boolean</td>
         <td>false, false, false</td>
@@ -220,6 +265,12 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Skip creating land use skims</td>
     </tr>
     <tr>
+        <td>RunModel.skipVisualizer</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
         <td>RunModel.skipDataExport</td>
         <td>Boolean</td>
         <td>false</td>
@@ -250,7 +301,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Minimum space (MB) on C drive</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="logging_properties"><b>Logging Properties</b></a></td>
+        <td colspan="4"><a id="logging_properties"><b>Logging Properties</b><br><i>Use for tracing households or agents through simulation</i></b></a></td>
     </tr>
     <tr>
         <td>Trace</td>
@@ -349,7 +400,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Log results into a text file</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="path_properties"><b>Path Properties</b></a></td>
+        <td colspan="4"><a id="path_properties"><b>Path Properties</b><br><i>Modify as needed when copy release to a local run folder</i></b></a></td>
     </tr>
     <tr>
         <td>Project.Directory</td>
@@ -400,7 +451,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Number of threads for visitor model</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="scenario_properties"><b>Scenario Properties</b></a></td>
+        <td colspan="4"><a id="scenario_properties"><b>Scenario Properties</b><br><i>Modify when running new scenario, if necessary</i></a></td>
     </tr>
     <tr>
         <td>mgra.socec.file </td>
@@ -541,7 +592,382 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Specify the year that the truck model is being run for</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="core_model"><b>Core Model Run Properties: Control Steps Run in Core Model</b></a></td>
+        <td colspan="4"><a id="emerging_mobility"><b>Emerging Mobility Section</b><br><i>Modify when changing AV, TNC and Micromobility Assumptions</i></a></td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="av_mobility">AV Mobility Scenario Parameters</a></td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.Share</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.ProbabilityBoost.AutosLTDrivers</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.ProbabilityBoost.AutosGEDrivers</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.IVTFactor</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.ParkingCostFactor</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.CostPerMileFactor</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.TerminalTimeFactor</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.MinimumAgeDriveAlone</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Mobility.TNC.shared.IVTFactor</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>crossBorder.avShare</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="taxi_tnc_cost">Taxi and TNC Cost and Wait Time Parameters</a></td>
+    </tr>
+    <tr>
+        <td>taxi.baseFare</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taxi.costPerMile</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taxi.costPerMinute</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.single.baseFare</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.single.costPerMile</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.single.costPerMinute</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.single.costMinimum</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.shared.baseFare</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.shared.costPerMile</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.shared.costPerMinute</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.shared.costMinimum</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.single.waitTime.mean</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.single.waitTime.sd</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.shared.waitTime.mean</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.shared.waitTime.sd</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Taxi.waitTime.mean</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Taxi.waitTime.sd</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>WaitTimeDistribution.EndPopEmpPerSqMi</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="taxi_tnc_conv_factors">Taxi and TNC Vehicle Trip Conversion Factors</a></td>
+    </tr>
+    <tr>
+        <td>Taxi.da.share</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Taxi.s2.share</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Taxi.s3.share</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Taxi.passengersPerVehicle</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.single.da.share</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.single.s2.share</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.single.s3.share</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.single.passengersPerVehicle</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.shared.da.share</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.shared.s2.share</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.shared.s3.share</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNC.shared.passengersPerVehicle</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="maas_routing">MAAS Routing Model Properties</a></td>
+    </tr>
+    <tr>
+        <td>Maas.RoutingModel.maxDistanceForPickup</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.RoutingModel.maxDiversionTimeForPickup</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.RoutingModel.minutesPerSimulationPeriod</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.RoutingModel.maxPassengers</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.RoutingModel.maxWalkDistance</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.RoutingModel.vehicletrip.output.file</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.RoutingModel.vehicletrip.output.matrix</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.RoutingModel.routeIntrazonal</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.RoutingModel.Modes</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.RoutingModel.SharedEligible</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.RoutingModel.maxDistanceBeforeRefuel</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.RoutingModel.timeRequiredForRefuel</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.AVAllocationModel.vehicletrip.output.file</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.AVAllocationModel.vehicletrip.output.matrix</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.AVAllocation.uec.file</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.AVAllocation.data.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.AVAllocation.vehiclechoice.model.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.AVAllocation.parkingchoice.model.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Maas.AVAllocation.triputility.model.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.RemoteParkingCostPerHour</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="core_model"><b>Core Model Run Properties</b><br><i>Control Steps Run in Core Model</i></a></td>
     </tr>
     <tr>
         <td>Model.Random.Seed </td>
@@ -554,6 +980,12 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Boolean</td>
         <td>false</td>
         <td>Clear matrix manager at the start of run</td>
+    </tr>
+    <tr>
+        <td>acc.read.input.file</td>
+        <td></td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>UsualWorkLocationChoice.ShadowPrice.Input.File </td>
@@ -901,7 +1333,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Location of zonal terminal time file</td>
     </tr>
     <tr>
-        <td>Maz.tap.tapLines</td>
+        <td>maz.tap.tapLines</td>
         <td>String</td>
         <td>Output/tapLines.csv</td>
         <td>Location of tap lines file</td>
@@ -1034,6 +1466,12 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>String</td>
         <td>OMX</td>
         <td>Matrix type for trip tables</td>
+    </tr>
+    <tr>
+        <td>Results.segmentByTransponderOwnership</td>
+        <td></td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>Results.AutoOwnership</td>
@@ -1429,6 +1867,12 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Transponder ownership UEC utility page</td>
     </tr>
     <tr>
+        <td>tc.everyone.owns</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
         <td>fp.uec.file </td>
         <td>String</td>
         <td>ParkingProvision.xls</td>
@@ -1445,6 +1889,24 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Integer</td>
         <td>1</td>
         <td>Parking Provision UEC utility page</td>
+    </tr>
+    <tr>
+        <td>te.uec.file</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>te.data.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>te.model.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>cdap.uec.file </td>
@@ -1631,6 +2093,18 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Integer</td>
         <td>13</td>
         <td>At-Work Sub-Tour Destination Choice UEC utility page</td>
+    </tr>
+    <tr>
+        <td>nmdc.SampleTODPeriod</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>nmdc.SampleTODPeriod.file</td>
+        <td></td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td>nmdc.soa.uec.file </td>
@@ -2383,6 +2857,36 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>TAZ Distance UEC Evening utility page</td>
     </tr>
     <tr>
+        <td>taz.od.time.ea.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taz.od.time.am.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taz.od.time.md.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taz.od.time.pm.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taz.od.time.ev.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
         <td>skim.walk.transit.walk.uec.file </td>
         <td>String</td>
         <td>WalkTransitWalkSkims.xls</td>
@@ -2455,7 +2959,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td></td>
     </tr>
     <tr>
-        <td colspan="4"><a id="ie_model"><b>IE Model Settings (Run as part of CT-RAMP)</b></a></td>
+        <td colspan="4"><a id="ie_model"><b>IE Model Settings</b><br><i>Run as part of CT-RAMP</i></a></td>
     </tr>
     <tr>
         <td>RunModel.InternalExternal </td>
@@ -2570,6 +3074,9 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>String</td>
         <td>output/othrInternalExternalTrips</td>
         <td>File location/name of internal external resulting other modes trips</td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="cross_border_model"><b>Cross-Border Model Settings</b></a></td>
     </tr>
     <tr>
         <td>crossBorder.tours </td>
@@ -3031,6 +3538,24 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Visitor Trip Mode Choice UEC utility page</td>
     </tr>
     <tr>
+        <td>visitor.micromobility.uec.file</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>visitor.micromobility.data.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>visitor.micromobility.model.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
         <td>visitor.tour.output.file </td>
         <td>String</td>
         <td>output/visitorTours.csv</td>
@@ -3085,162 +3610,321 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Visitor UEC size terms page (for visitor estimation only)</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="airport_model"><b>Airport Model Settings</b></a></td>
+        <td colspan="4"><a id="san_airport_model"><b>SAN Airport Model Settings</b></a></td>
     </tr>
     <tr>
-        <td>airport.purpose.file </td>
+        <td>airport.SAN.purpose.file </td>
         <td>String</td>
-        <td>input/airport_purpose.csv</td>
+        <td>input/airport_purpose.SAN.csv</td>
         <td>File location/name of Airport model tour purpose proportions</td>
     </tr>
     <tr>
-        <td>airport.size.file </td>
+        <td>airport.SAN.size.file </td>
         <td>String</td>
-        <td>input/airport_party.csv</td>
+        <td>input/airport_party.SAN.csv</td>
         <td>File location/name of Airport model distribution of tours by party size and tour purpose</td>
     </tr>
     <tr>
-        <td>airport.duration.file </td>
+        <td>airport.SAN.duration.file </td>
         <td>String</td>
-        <td>input/airport_nights.csv</td>
+        <td>input/airport_nights.SAN.csv</td>
         <td>File location/name of Airport model distribution of tours by number of nights and tour purpose</td>
     </tr>
     <tr>
-        <td>airport.income.file </td>
+        <td>airport.SAN.income.file </td>
         <td>String</td>
-        <td>input/airport_income.csv</td>
+        <td>input/airport_income.SAN.csv</td>
         <td>File location/name of Airport model distribution of tours by income group and tour purpose</td>
     </tr>
     <tr>
-        <td>airport.departureTime.file </td>
+        <td>airport.SAN.departureTime.file </td>
         <td>String</td>
-        <td>input/airport_departure.csv</td>
+        <td>input/airport_departure.SAN.csv</td>
         <td>File location/name of Airport model distribution of tours by departure time and tour purpose</td>
     </tr>
     <tr>
-        <td>airport.arrivalTime.file </td>
+        <td>airport.SAN.arrivalTime.file </td>
         <td>String</td>
-        <td>input/airport_arrival.csv</td>
+        <td>input/airport_arrival.SAN.csv</td>
         <td>File location/name of Airport model distribution of tours by arrival time and tour purpose</td>
     </tr>
     <tr>
-        <td>airport.output.file </td>
+        <td>airport.SAN.output.file </td>
         <td>String</td>
-        <td>output/airport_out.csv</td>
+        <td>output/airport_out.SAN.csv</td>
         <td>File location/name of Airport model output</td>
     </tr>
     <tr>
-        <td>airport.results.matrixType </td>
+        <td>airport.SAN.dc.uec.file </td>
         <td>String</td>
-        <td>TRANSCAD</td>
-        <td>Specify resulting matrix file type</td>
-    </tr>
-    <tr>
-        <td>airport.dc.uec.file </td>
-        <td>String</td>
-        <td>AirportDestinationChoice.xls </td>
+        <td>AirportDestinationChoice.SAN.xls </td>
         <td>File name of Airport Destination Choice UEC</td>
-    </tr>
+    </tr>   
     <tr>
-        <td>airport.dc.data.page </td>
+        <td>airport.SAN.dc.data.page </td>
         <td>Integer</td>
         <td>0</td>
         <td>Airport Destination Choice UEC data page</td>
     </tr>
     <tr>
-        <td>airport.dc.size.page </td>
+        <td>airport.SAN.dc.size.page </td>
         <td>Integer</td>
         <td>5</td>
         <td>Airport Destination Choice UEC size terms page</td>
     </tr>
     <tr>
-        <td>airport.dc.segment1.page </td>
+        <td>airport.SAN.dc.segment1.page </td>
         <td>Integer</td>
         <td>1</td>
         <td>Airport Destination Choice UEC Resident business segment utility page</td>
     </tr>
     <tr>
-        <td>airport.dc.segment2.page </td>
+        <td>airport.SAN.dc.segment2.page </td>
         <td>Integer</td>
         <td>2</td>
         <td>Airport Destination Choice UEC Resident personal segment utility page</td>
     </tr>
     <tr>
-        <td>airport.dc.segment3.page </td>
+        <td>airport.SAN.dc.segment3.page </td>
         <td>Integer</td>
         <td>3</td>
         <td>Airport Destination Choice UEC Visitor business segment utility page</td>
     </tr>
     <tr>
-        <td>airport.dc.segment4.page </td>
+        <td>airport.SAN.dc.segment4.page </td>
         <td>Integer</td>
         <td>4</td>
         <td>Airport Destination Choice UEC Visitor personal segment utility page</td>
     </tr>
     <tr>
-        <td>airport.mc.uec.file </td>
+        <td>airport.SAN.mc.uec.file </td>
         <td>String</td>
-        <td>AirportModeChoice.xls </td>
+        <td>AirportModeChoice.SAN.xls </td>
         <td>File name of Airport Mode choice UEC</td>
     </tr>
     <tr>
-        <td>airport.mc.data.page </td>
+        <td>airport.SAN.mc.data.page </td>
         <td>Integer</td>
         <td>0</td>
         <td>Airport Mode Choice UEC data page</td>
     </tr>
     <tr>
-        <td>airport.mc.da.page </td>
+        <td>airport.SAN.mc.da.page </td>
         <td>Integer</td>
         <td>1</td>
         <td>Airport Mode Choice UEC Drive Alone utility page</td>
     </tr>
     <tr>
-        <td>airport.mc.s2.page </td>
+        <td>airport.SAN.mc.s2.page </td>
         <td>Integer</td>
         <td>2</td>
         <td>Airport Mode Choice UEC Shared Ride 2 utility page</td>
     </tr>
     <tr>
-        <td>airport.mc.s3.page </td>
+        <td>airport.SAN.mc.s3.page </td>
         <td>Integer</td>
         <td>3</td>
         <td>Airport Mode Choice UEC Shared Ride 3+ utility page</td>
     </tr>
     <tr>
-        <td>airport.mc.transit.page </td>
+        <td>airport.SAN.mc.transit.page </td>
         <td>Integer</td>
         <td>4</td>
         <td>Airport Mode Choice UEC Transit utility page</td>
     </tr>
     <tr>
-        <td>airport.mc.accessMode.page </td>
+        <td>airport.SAN.mc.accessMode.page </td>
         <td>Integer</td>
         <td>5</td>
         <td>Airport Mode Choice UEC Arrival Mode utility page</td>
     </tr>
     <tr>
-        <td>airport.results.autoTripMatrix </td>
+        <td>airport.SAN.externalStationFile</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>airport.SAN.results.autoTripMatrix </td>
         <td>String</td>
-        <td>output/autoAirportTrips</td>
+        <td>output/autoAirportTrips.SAN</td>
         <td>File location/name of Airport Auto Trips output file</td>
     </tr>
     <tr>
-        <td>airport.results.nMotTripMatrix </td>
+        <td>airport.SAN.results.nMotTripMatrix </td>
         <td>String</td>
-        <td>output/nmotAirportTrips</td>
+        <td>output/nmotAirportTrips.SAN</td>
         <td>File location/name of Airport non-motorized Trips output file</td>
     </tr>
     <tr>
-        <td>airport.results.tranTripMatrix </td>
+        <td>airport.SAN.results.tranTripMatrix </td>
         <td>String</td>
-        <td>output/tranAirportTrips</td>
+        <td>output/tranAirportTrips.SAN</td>
         <td>File location/name of Airport transit Trips output file</td>
     </tr>
     <tr>
-        <td>airport.results.othrTripMatrix </td>
+        <td>airport.SAN.results.othrTripMatrix </td>
         <td>String</td>
-        <td>output/othrAirportTrips</td>
+        <td>output/othrAirportTrips.SAN</td>
+        <td>File location/name of Airport other modes Trips output file</td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="cbx_airport_model"><b>CBX Airport Model Settings</b></a></td>
+    </tr>
+    <tr>
+        <td>airport.CBX.purpose.file </td>
+        <td>String</td>
+        <td>input/airport_purpose.CBX.csv</td>
+        <td>File location/name of Airport model tour purpose proportions</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.size.file </td>
+        <td>String</td>
+        <td>input/airport_party.CBX.csv</td>
+        <td>File location/name of Airport model distribution of tours by party size and tour purpose</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.duration.file </td>
+        <td>String</td>
+        <td>input/airport_nights.CBX.csv</td>
+        <td>File location/name of Airport model distribution of tours by number of nights and tour purpose</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.income.file </td>
+        <td>String</td>
+        <td>input/airport_income.CBX.csv</td>
+        <td>File location/name of Airport model distribution of tours by income group and tour purpose</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.departureTime.file </td>
+        <td>String</td>
+        <td>input/airport_departure.CBX.csv</td>
+        <td>File location/name of Airport model distribution of tours by departure time and tour purpose</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.arrivalTime.file </td>
+        <td>String</td>
+        <td>input/airport_arrival.CBX.csv</td>
+        <td>File location/name of Airport model distribution of tours by arrival time and tour purpose</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.output.file </td>
+        <td>String</td>
+        <td>output/airport_out.CBX.csv</td>
+        <td>File location/name of Airport model output</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.dc.uec.file </td>
+        <td>String</td>
+        <td>AirportDestinationChoice.CBX.xls </td>
+        <td>File name of Airport Destination Choice UEC</td>
+    </tr>   
+    <tr>
+        <td>airport.CBX.dc.data.page </td>
+        <td>Integer</td>
+        <td>0</td>
+        <td>Airport Destination Choice UEC data page</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.dc.size.page </td>
+        <td>Integer</td>
+        <td>5</td>
+        <td>Airport Destination Choice UEC size terms page</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.dc.segment1.page </td>
+        <td>Integer</td>
+        <td>1</td>
+        <td>Airport Destination Choice UEC Resident business segment utility page</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.dc.segment2.page </td>
+        <td>Integer</td>
+        <td>2</td>
+        <td>Airport Destination Choice UEC Resident personal segment utility page</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.dc.segment3.page </td>
+        <td>Integer</td>
+        <td>3</td>
+        <td>Airport Destination Choice UEC Visitor business segment utility page</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.dc.segment4.page </td>
+        <td>Integer</td>
+        <td>4</td>
+        <td>Airport Destination Choice UEC Visitor personal segment utility page</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.mc.uec.file </td>
+        <td>String</td>
+        <td>AirportModeChoice.CBX.xls </td>
+        <td>File name of Airport Mode choice UEC</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.mc.data.page </td>
+        <td>Integer</td>
+        <td>0</td>
+        <td>Airport Mode Choice UEC data page</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.mc.da.page </td>
+        <td>Integer</td>
+        <td>1</td>
+        <td>Airport Mode Choice UEC Drive Alone utility page</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.mc.s2.page </td>
+        <td>Integer</td>
+        <td>2</td>
+        <td>Airport Mode Choice UEC Shared Ride 2 utility page</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.mc.s3.page </td>
+        <td>Integer</td>
+        <td>3</td>
+        <td>Airport Mode Choice UEC Shared Ride 3+ utility page</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.mc.transit.page </td>
+        <td>Integer</td>
+        <td>4</td>
+        <td>Airport Mode Choice UEC Transit utility page</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.mc.accessMode.page </td>
+        <td>Integer</td>
+        <td>5</td>
+        <td>Airport Mode Choice UEC Arrival Mode utility page</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.externalStationFile</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>airport.CBX.results.autoTripMatrix </td>
+        <td>String</td>
+        <td>output/autoAirportTrips.CBX</td>
+        <td>File location/name of Airport Auto Trips output file</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.results.nMotTripMatrix </td>
+        <td>String</td>
+        <td>output/nmotAirportTrips.CBX</td>
+        <td>File location/name of Airport non-motorized Trips output file</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.results.tranTripMatrix </td>
+        <td>String</td>
+        <td>output/tranAirportTrips.CBX</td>
+        <td>File location/name of Airport transit Trips output file</td>
+    </tr>
+    <tr>
+        <td>airport.CBX.results.othrTripMatrix </td>
+        <td>String</td>
+        <td>output/othrAirportTrips.CBX</td>
         <td>File location/name of Airport other modes Trips output file</td>
     </tr>
     <tr>
@@ -3257,6 +3941,51 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Boolean</td>
         <td>False</td>
         <td>Setting that is based upon the old truck model code. It should always be set to false. Allows one to override the land-use data with a different file called “lu.csv”</td>
+    </tr>
+    <tr>
+        <td colspan="comm_veh"><b>Commercial Vehicle Model Settings</b></td>
+    </tr>
+    <tr>
+        <td>cvm.scale_factor</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>cvm.scale_light</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>cvm.scale_medium</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>cvm.scale_heavy</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>cvm.share_light</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>cvm.share_medium</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>cvm.share_heavy</td>
+        <td></td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td colspan="4"><a id="report_section"><b>Report Section</b></a></td>
@@ -3610,6 +4339,60 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>6</td>
     </tr>
     <tr>
+        <td>active.micromobility.speed</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>active.micromobility.variableCost</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>active.micromobility.fixedCost</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>active.micromobility.rentalTime</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>active.micromobility.constant</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>active.micromobility.vot</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>micromobility.uec.file</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>micromobility.data.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>micromobility.model.page</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
         <td>active.trace.origins.taz</td>
         <td></td>
         <td>500, 1000, 1500, 2000, 2500, 3000, 3500, 4000, 4500</td>
@@ -3723,6 +4506,18 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td></td>
         <td>bikeAssignmentResults.csv</td>
         <td>Determines to which file the results of the bicycle network assignment should be written.</td>
+    </tr>
+    <tr>
+        <td>AtTransitConsistency.xThreshold</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>AtTransitConsistency.yThreshold</td>
+        <td></td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td colspan="4"><a id="summit_settings"><b>Summit Settings</b></a></td>
@@ -3902,7 +4697,91 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Specify upper limit code for PM time period</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="special_event"><b>Special Event Settings</b></a></td>
+        <td colspan="4"><a id="taps_creation"><b>TAPs Creation Settings</b></a></td>
+    </tr>
+    <tr>
+        <td>taps.formal.premium.maxDist</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taps.formal.express.maxDist</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taps.formal.local.maxDist</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taps.informal.premium.maxDist</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taps.informal.express.maxDist</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taps.informal.local.maxDist</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taps.premium.modes</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taps.express.modes</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taps.local.modes</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taps.skim</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taps.skim.dist</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>taps.skim.time</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="military_adj"><b>Military Adjustment Section</b></a></td>
+    </tr>
+    <tr>
+        <td>RunModel.militaryCtmAdjustment</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="special_event"><b>Special Event Model Settings</b></a></td>
     </tr>
     <tr>
         <td>specialEvent.event.file </td>
@@ -3993,6 +4872,153 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>String</td>
         <td>output/specialEventTrips.csv</td>
         <td>File location/name for special event trips output file</td>
+    </tr>
+    <tr>
+        <td>specialEvent.results.autoTripMatrix</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>specialEvent.results.nMotTripMatrix</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>specialEvent.results.tranTripMatrix</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>specialEvent.results.othrTripMatrix</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="transit_shed"><b>Transit Shed Properties</a></b></td>
+    </tr>
+    <tr>
+        <td>RunModel.skipTransitShed</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>transitShed.threshold</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>transitShed.TOD</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>transitShed.walkTransitTimeComponents</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>transitShed.driveTransitTimeComponents</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="smart_signal"><b>Smart Signal Properties</b></a></td>
+    </tr>
+    <tr>
+        <td>smartSignal.factor.LC</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>smartSignal.factor.MA</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>smartSignal.factor.PA</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="atdm"><b>ATDM Properties</b></a></td>
+    </tr>
+    <tr>
+        <td>atdm.factor</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="local_drive"><b>Local Drive Run Settings</b></a></td>
+    </tr>
+    <tr>
+        <td>RunModel.FileMask.Download</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>RunModel.FileMask.Upload</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="4"><a id="visualizer"><b>Visualizer Settings</b><br><i>Run once after feedback loops</i></a></td>
+    </tr>
+    <tr>
+        <td>visualizer.reference.path</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>visualizer.output</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>visualizer.reference.label</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>visualizer.build.label</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>RunModel.skipExternalExternal</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>SavedFrom</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>SavedLast</td>
+        <td></td>
+        <td></td>
+        <td></td>
     </tr>
 </table>
 
