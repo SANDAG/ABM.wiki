@@ -61,7 +61,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Household server port number</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="run_properties"><b>Run Properties: Model Component Switches</b> (switches to turn on/off model steps)</p></td>
+        <td colspan="4"><a id="run_properties"><b>Run Properties: Model Component Switches</b> (switches to turn on/off individual model steps)</p></td>
     </tr>
     <tr>
         <td>sample_rate</td>
@@ -250,7 +250,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Minimum space (MB) on C drive</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="logging_properties"><b>Logging Properties</b></a></td>
+        <td colspan="4"><a id="logging_properties"><b>Logging Properties</b> (logging while debugging/tracing issues in a model run)</a></td>
     </tr>
     <tr>
         <td>Trace</td>
@@ -349,7 +349,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Log results into a text file</td>
     </tr>
     <tr>
-        <td colspan="4"><a id="path_properties"><b>Path Properties</b></a></td>
+        <td colspan="4"><a id="path_properties"><b>Path Properties</b> (paths used in a model run)</a></td>
     </tr>
     <tr>
         <td>Project.Directory</td>
