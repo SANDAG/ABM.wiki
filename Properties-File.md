@@ -92,26 +92,26 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>RunModel.useLocalDrive</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>false</td>
         <td></td>
     </tr>
     <tr>
         <td>RunModel.skipInitialization</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>false</td>
         <td></td>
     </tr>
     <tr>
         <td>RunModel.deleteAllMatrices</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>true</td>
         <td></td>
     </tr>
     <tr>
         <td>RunModel.skip4Ds</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>true</td>
         <td></td>
     </tr>
     <tr>
@@ -145,10 +145,10 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>Skip creating walk logsum in output folder</td>
     </tr>
     <tr>
-        <td>RunModel.skipBuildHwyNetwork </td>
+        <td>RunModel.skipBuildNetwork </td>
         <td>Boolean</td>
         <td>false</td>
-        <td>Skip building highway network</td>
+        <td>Skip building network</td>
     </tr>
     <tr>
         <td>RunModel.skipBuildTransitNetwork </td>
@@ -194,8 +194,8 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>RunModel.skipMAASModel</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>true, true, true</td>
         <td></td>
     </tr>
     <tr>
@@ -266,8 +266,8 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>RunModel.skipVisualizer</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>true</td>
         <td></td>
     </tr>
     <tr>
@@ -396,7 +396,7 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     <tr>
         <td>RunModel.LogResults </td>
         <td>Boolean</td>
-        <td> true</td>
+        <td>true</td>
         <td>Log results into a text file</td>
     </tr>
     <tr>
@@ -599,62 +599,62 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>Mobility.AV.Share</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.0</td>
         <td></td>
     </tr>
     <tr>
         <td>Mobility.AV.ProbabilityBoost.AutosLTDrivers</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.2</td>
         <td></td>
     </tr>
     <tr>
         <td>Mobility.AV.ProbabilityBoost.AutosGEDrivers</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.1</td>
         <td></td>
     </tr>
     <tr>
         <td>Mobility.AV.IVTFactor</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.75</td>
         <td></td>
     </tr>
     <tr>
         <td>Mobility.AV.ParkingCostFactor</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.5</td>
         <td></td>
     </tr>
     <tr>
         <td>Mobility.AV.CostPerMileFactor</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.7</td>
         <td></td>
     </tr>
     <tr>
         <td>Mobility.AV.TerminalTimeFactor</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.65</td>
         <td></td>
     </tr>
     <tr>
         <td>Mobility.AV.MinimumAgeDriveAlone</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>13</td>
         <td></td>
     </tr>
     <tr>
         <td>Mobility.TNC.shared.IVTFactor</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.25</td>
         <td></td>
     </tr>
     <tr>
         <td>crossBorder.avShare</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.0</td>
         <td></td>
     </tr>
     <tr>
@@ -662,110 +662,110 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>taxi.baseFare</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>2.2</td>
         <td></td>
     </tr>
     <tr>
         <td>taxi.costPerMile</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>2.3</td>
         <td></td>
     </tr>
     <tr>
         <td>taxi.costPerMinute</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.1</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.single.baseFare</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>2.2</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.single.costPerMile</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.33</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.single.costPerMinute</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.24</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.single.costMinimum</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>7.2</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.shared.baseFare</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>2.2</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.shared.costPerMile</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.44</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.shared.costPerMinute</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.08</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.shared.costMinimum</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>3.0</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.single.waitTime.mean</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>10.3,8.5,8.4,6.3,4.7</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.single.waitTime.sd</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>4.1,4.1,4.1,4.1,4.1</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.shared.waitTime.mean</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>15.0,15.0,11.0,8.0,7.0</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.shared.waitTime.sd</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>4.1,4.1,4.1,4.1,4.1</td>
         <td></td>
     </tr>
     <tr>
         <td>Taxi.waitTime.mean</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>26.5,17.3,13.3,9.5,5.5</td>
         <td></td>
     </tr>
     <tr>
         <td>Taxi.waitTime.sd</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>6.4,6.4,6.4,6.4,6.4</td>
         <td></td>
     </tr>
     <tr>
         <td>WaitTimeDistribution.EndPopEmpPerSqMi</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>500,2000,5000,15000,9999999999</td>
         <td></td>
     </tr>
     <tr>
@@ -773,74 +773,74 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>Taxi.da.share</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.0</td>
         <td></td>
     </tr>
     <tr>
         <td>Taxi.s2.share</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.9</td>
         <td></td>
     </tr>
     <tr>
         <td>Taxi.s3.share</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.1</td>
         <td></td>
     </tr>
     <tr>
         <td>Taxi.passengersPerVehicle</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.1</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.single.da.share</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.0</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.single.s2.share</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.8</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.single.s3.share</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.2</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.single.passengersPerVehicle</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.2</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.shared.da.share</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.0</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.shared.s2.share</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.3</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.shared.s3.share</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.7</td>
         <td></td>
     </tr>
     <tr>
         <td>TNC.shared.passengersPerVehicle</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>2.0</td>
         <td></td>
     </tr>
     <tr>
@@ -848,122 +848,122 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>Maas.RoutingModel.maxDistanceForPickup</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>5</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.RoutingModel.maxDiversionTimeForPickup</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>5</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.RoutingModel.minutesPerSimulationPeriod</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>5</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.RoutingModel.maxPassengers</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>6</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.RoutingModel.maxWalkDistance</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.15</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.RoutingModel.vehicletrip.output.file</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>output/TNCTrips.csv</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.RoutingModel.vehicletrip.output.matrix</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>output/TNCVehicleTrips</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.RoutingModel.routeIntrazonal</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>false</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.RoutingModel.Modes</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>0,0,0,0,0,0,0,0,0,0,1,1,1,0</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.RoutingModel.SharedEligible</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>0,0,0,0,0,0,0,0,0,0,0,0,1,0</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.RoutingModel.maxDistanceBeforeRefuel</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>300</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.RoutingModel.timeRequiredForRefuel</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>15</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.AVAllocationModel.vehicletrip.output.file</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>output/householdAVTrips.csv</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.AVAllocationModel.vehicletrip.output.matrix</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>output/emptyAVTrips</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.AVAllocation.uec.file</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>AutonomousVehicleAllocationChoice.xls</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.AVAllocation.data.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>0</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.AVAllocation.vehiclechoice.model.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>1</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.AVAllocation.parkingchoice.model.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>2</td>
         <td></td>
     </tr>
     <tr>
         <td>Maas.AVAllocation.triputility.model.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>3</td>
         <td></td>
     </tr>
     <tr>
         <td>Mobility.AV.RemoteParkingCostPerHour</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.0</td>
         <td></td>
     </tr>
     <tr>
@@ -983,8 +983,8 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>acc.read.input.file</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>false</td>
         <td></td>
     </tr>
     <tr>
@@ -1469,8 +1469,8 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>Results.segmentByTransponderOwnership</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>true</td>
         <td></td>
     </tr>
     <tr>
@@ -1868,8 +1868,8 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>tc.everyone.owns</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>0</td>
         <td></td>
     </tr>
     <tr>
@@ -1892,20 +1892,20 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>te.uec.file</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>Telecommute.xls</td>
         <td></td>
     </tr>
     <tr>
         <td>te.data.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>0</td>
         <td></td>
     </tr>
     <tr>
         <td>te.model.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>1</td>
         <td></td>
     </tr>
     <tr>
@@ -2096,14 +2096,14 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>nmdc.SampleTODPeriod</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>true</td>
         <td></td>
     </tr>
     <tr>
         <td>nmdc.SampleTODPeriod.file</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>input/Non_Mand_Tours_ArrDep_Distbn.csv</td>
         <td></td>
     </tr>
     <tr>
@@ -2858,32 +2858,32 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>taz.od.time.ea.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>6</td>
         <td></td>
     </tr>
     <tr>
         <td>taz.od.time.am.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>7</td>
         <td></td>
     </tr>
     <tr>
         <td>taz.od.time.md.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>8</td>
         <td></td>
     </tr>
     <tr>
         <td>taz.od.time.pm.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>9</td>
         <td></td>
     </tr>
     <tr>
         <td>taz.od.time.ev.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>10</td>
         <td></td>
     </tr>
     <tr>
@@ -3539,20 +3539,20 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>visitor.micromobility.uec.file</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>VisitorMicromobilityChoice.xls</td>
         <td></td>
     </tr>
     <tr>
         <td>visitor.micromobility.data.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>0</td>
         <td></td>
     </tr>
     <tr>
         <td>visitor.micromobility.model.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>1</td>
         <td></td>
     </tr>
     <tr>
@@ -3740,8 +3740,8 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>airport.SAN.externalStationFile</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>uec/InternalExternalDestinationChoiceAlternatives.csv</td>
         <td></td>
     </tr>
     <tr>
@@ -3899,8 +3899,8 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>airport.CBX.externalStationFile</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>uec/InternalExternalDestinationChoiceAlternatives.csv</td>
         <td></td>
     </tr>
     <tr>
@@ -3947,44 +3947,44 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>cvm.scale_factor</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>1</td>
         <td></td>
     </tr>
     <tr>
         <td>cvm.scale_light</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>1,2,3,2,1</td>
         <td></td>
     </tr>
     <tr>
         <td>cvm.scale_medium</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>1,1,1,1,1</td>
         <td></td>
     </tr>
     <tr>
         <td>cvm.scale_heavy</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>1,1,1,1,1</td>
         <td></td>
     </tr>
     <tr>
         <td>cvm.share_light</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.04</td>
         <td></td>
     </tr>
     <tr>
         <td>cvm.share_medium</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.64</td>
         <td></td>
     </tr>
     <tr>
         <td>cvm.share_heavy</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>0</td>
         <td></td>
     </tr>
     <tr>
@@ -4340,56 +4340,56 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>active.micromobility.speed</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>12</td>
         <td></td>
     </tr>
     <tr>
         <td>active.micromobility.variableCost</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>0.2</td>
         <td></td>
     </tr>
     <tr>
         <td>active.micromobility.fixedCost</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.0</td>
         <td></td>
     </tr>
     <tr>
         <td>active.micromobility.rentalTime</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>1</td>
         <td></td>
     </tr>
     <tr>
         <td>active.micromobility.constant</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>60</td>
         <td></td>
     </tr>
     <tr>
         <td>active.micromobility.vot</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>15</td>
         <td></td>
     </tr>
     <tr>
         <td>micromobility.uec.file</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>MicromobilityChoice.xls</td>
         <td></td>
     </tr>
     <tr>
         <td>micromobility.data.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>0</td>
         <td></td>
     </tr>
     <tr>
         <td>micromobility.model.page</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>1</td>
         <td></td>
     </tr>
     <tr>
@@ -4509,14 +4509,14 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>AtTransitConsistency.xThreshold</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.0</td>
         <td></td>
     </tr>
     <tr>
         <td>AtTransitConsistency.yThreshold</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.0</td>
         <td></td>
     </tr>
     <tr>
@@ -4701,74 +4701,74 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>taps.formal.premium.maxDist</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>10.0</td>
         <td></td>
     </tr>
     <tr>
         <td>taps.formal.express.maxDist</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>4.0</td>
         <td></td>
     </tr>
     <tr>
         <td>taps.formal.local.maxDist</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>4.0</td>
         <td></td>
     </tr>
     <tr>
         <td>taps.informal.premium.maxDist</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>4.0</td>
         <td></td>
     </tr>
     <tr>
         <td>taps.informal.express.maxDist</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>2.0</td>
         <td></td>
     </tr>
     <tr>
         <td>taps.informal.local.maxDist</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>2.0</td>
         <td></td>
     </tr>
     <tr>
         <td>taps.premium.modes</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>4,5,6,7</td>
         <td></td>
     </tr>
     <tr>
         <td>taps.express.modes</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>8,9</td>
         <td></td>
     </tr>
     <tr>
         <td>taps.local.modes</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>10</td>
         <td></td>
     </tr>
     <tr>
         <td>taps.skim</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>traffic_skims_AM.omx</td>
         <td></td>
     </tr>
     <tr>
         <td>taps.skim.dist</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>M_SOV_NT_M_DIST</td>
         <td></td>
     </tr>
     <tr>
         <td>taps.skim.time</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>AM_SOV_NT_M_TIME</td>
         <td></td>
     </tr>
     <tr>
@@ -4776,8 +4776,8 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>RunModel.militaryCtmAdjustment</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>true</td>
         <td></td>
     </tr>
     <tr>
@@ -4875,26 +4875,26 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>specialEvent.results.autoTripMatrix</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>output/autoSpecialEventTrips</td>
         <td></td>
     </tr>
     <tr>
         <td>specialEvent.results.nMotTripMatrix</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>output/nmotSpecialEventTrips</td>
         <td></td>
     </tr>
     <tr>
         <td>specialEvent.results.tranTripMatrix</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>output/tranSpecialEventTrips</td>
         <td></td>
     </tr>
     <tr>
         <td>specialEvent.results.othrTripMatrix</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>output/othrSpecialEventTrips</td>
         <td></td>
     </tr>
     <tr>
@@ -4902,32 +4902,32 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>RunModel.skipTransitShed</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>true</td>
         <td></td>
     </tr>
     <tr>
         <td>transitShed.threshold</td>
-        <td></td>
-        <td></td>
+        <td>Integer</td>
+        <td>30</td>
         <td></td>
     </tr>
     <tr>
         <td>transitShed.TOD</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>AM</td>
         <td></td>
     </tr>
     <tr>
         <td>transitShed.walkTransitTimeComponents</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>walkAccTime,walkEgrTime,walkAuxTime,1stWaitTime,xferWaitTime,IVTime</td>
         <td></td>
     </tr>
     <tr>
         <td>transitShed.driveTransitTimeComponents</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>drvAccTime,walkEgrTime,walkAuxTime,1stWaitTime,xferWaitTime,IVTime</td>
         <td></td>
     </tr>
     <tr>
@@ -4935,20 +4935,20 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>smartSignal.factor.LC</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.0</td>
         <td></td>
     </tr>
     <tr>
         <td>smartSignal.factor.MA</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.0</td>
         <td></td>
     </tr>
     <tr>
         <td>smartSignal.factor.PA</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.0</td>
         <td></td>
     </tr>
     <tr>
@@ -4956,8 +4956,8 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>atdm.factor</td>
-        <td></td>
-        <td></td>
+        <td>Float</td>
+        <td>1.0</td>
         <td></td>
     </tr>
     <tr>
@@ -4965,14 +4965,14 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>RunModel.FileMask.Download</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>output,report,sql,logFiles</td>
         <td></td>
     </tr>
     <tr>
         <td>RunModel.FileMask.Upload</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>application,bin,input_truck,uec,output\iter*,output\*_1.csv,output\*_2.csv</td>
         <td></td>
     </tr>
     <tr>
@@ -4980,44 +4980,44 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
     </tr>
     <tr>
         <td>visualizer.reference.path</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>T:\\RTP\\2020RP_Fed\\final\\abm_runs\\2016</td>
         <td></td>
     </tr>
     <tr>
         <td>visualizer.output</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>SANDAG_Dashboard</td>
         <td></td>
     </tr>
     <tr>
         <td>visualizer.reference.label</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>REFERENCE</td>
         <td></td>
     </tr>
     <tr>
         <td>visualizer.build.label</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>SDABM</td>
         <td></td>
     </tr>
     <tr>
         <td>RunModel.skipExternalExternal</td>
-        <td></td>
-        <td></td>
+        <td>Boolean</td>
+        <td>true, true, true</td>
         <td></td>
     </tr>
     <tr>
         <td>SavedFrom</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>Emme Modeller properties writer Process ID 9700</td>
         <td></td>
     </tr>
     <tr>
         <td>SavedLast</td>
-        <td></td>
-        <td></td>
+        <td>String</td>
+        <td>Apr-21-2020 10:39:53</td>
         <td></td>
     </tr>
 </table>
