@@ -74,7 +74,7 @@ The table below contains brief descriptions of the input files required to execu
     <tr>
     	<td><code>LINKTYPETURNSCST.DBF</code></td>
     	<td></td>
-    	<td></td>
+    	<td>DBF</td>
     	<td></td>
     	<td></td>
     </tr>
@@ -163,6 +163,19 @@ The table below contains brief descriptions of the input files required to execu
         <td>Transportation Modelers</td>
     </tr>
     <tr>
+    	<td><code>zone.term</code></td>
+    	<td>TAZ terminal times</td>
+    	<td>Space Delimited Text File</td>
+    	<td>Network: Auxiliary Data</td>
+    	<td>Transportation Modelers</td>
+    </tr>
+    <tr>
+    	<td><code>zone.park</code></td>
+    	<td></td>
+    	<td></td>
+    	<td></td>
+    </tr>
+    <tr>
         <td><code>accessibilities.csv</code></td>
         <td>Origin-based accessibilities</td>
         <td>CSV</td>
@@ -242,7 +255,7 @@ The table below contains brief descriptions of the input files required to execu
     <tr>
     	<td><code>AM.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
@@ -256,7 +269,7 @@ The table below contains brief descriptions of the input files required to execu
     <tr>
     	<td><code>crossBorder_tourPurpose_control.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
@@ -501,147 +514,147 @@ The table below contains brief descriptions of the input files required to execu
     <tr>
     	<td><code>CVMToursAccess.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>EmfacToSandagVehcode.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>FA.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>GO.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>IN.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>MD.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>Non_Mand_Tours_ArrDep_Distbn.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>OE.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>OL.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>parametersByYears.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>passes.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>PM.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>RE.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>SV.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>tapcov.dbf</code></td>
     	<td></td>
-    	<td></td>
+    	<td>DBF</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>tazcentroids_cvm.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>TH.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>transponderModelAccessibilities.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>WH.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
     	<td><code>Zonal Properties CVM.csv</code></td>
     	<td></td>
-    	<td></td>
+    	<td>CSV</td>
     	<td></td>
     	<td></td>
     </tr>
     <tr>
-    	<td><code>zone.term</code></td>
+    	<td><code>zone.park</code></td>
     	<td></td>
-    	<td></td>
+    	<td>TERM</td>
     	<td></td>
     	<td></td>
     </tr>

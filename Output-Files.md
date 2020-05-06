@@ -16,12 +16,12 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td colspan="3"><a id="skims"><b>Skims</b></a></td>
 	</tr>
 	<tr>
-    	<td>traffic_skims_XX.omx.mtx</td>
-    	<td>Highway Impedance matrices for 5 time periods (XX=EA, AM, MD, PM,EV)</td>
+    	<td>traffic_skims_[tod].omx.mtx</td>
+    	<td>Highway Impedance matrices for 5 time periods (tod = EA, AM, MD, PM,EV)</td>
     	<td>OMX</td>
     </tr>
     <tr>
-    	<td>Transit_skims.omx </td>
+    	<td>transit_skims.omx </td>
     	<td>Transit Impedance matrix</td>
     	<td>OMX</td>
     </tr>
@@ -59,48 +59,48 @@ The table below contains brief descriptions of the output files from the SANDAG 
     	<td colspan="3"><a id="demand_outputs"><b>Demand Outputs</b></a></td>
     </tr>
     <tr>
-		<td>Aoresults_pre.csv</td>
+		<td>aoResults_pre.csv</td>
 		<td>Pre-Auto-ownership output file</td>
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td>Aoresults.csv</td>
+		<td>aoResults.csv</td>
 		<td>Post-Auto-ownership output file</td>
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td>WsLocrResults_[iteration].csv</td>
-		<td>Work and school location output file for each iteration (=1, 2, and 3)</td>
+		<td>wsLocResults_[iteration].csv</td>
+		<td>Work and school location output file for each iteration (iteration = 1, 2, 3)</td>
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td>householData_[iteration].csv</td>
-		<td>Household output file for each iteration (=1, 2, and 3)</td>
+		<td>householdData_[iteration].csv</td>
+		<td>Household output file for each iteration (iteration = 1, 2, 3)</td>
 		<td>CSV</td>
 	</tr>
 	<tr>
 		<td>personData_[iteration].csv</td>
-		<td>Person output file for each iteration (=1, 2, and 3)</td>
+		<td>Person output file for each iteration (iteration = 1, 2, 3)</td>
 		<td>CSV</td>
 	</tr>
 	<tr>
 		<td>indivTourData_[iteration].csv</td>
-		<td>Individual tour output file for each iteration (=1, 2, and 3)</td>
+		<td>Individual tour output file for each iteration (iteration = 1, 2, 3)</td>
 		<td>CSV</td>
 	</tr>
 	<tr>
 		<td>jointTourData_[iteration].csv</td>
-		<td>Joint tour output file for each iteration (=1, 2, and 3)</td>
+		<td>Joint tour output file for each iteration (iteration = 1, 2, 3)</td>
 		<td>CSV</td>
 	</tr>
 	<tr>
 		<td>indivTripData_[iteration].csv</td>
-		<td>Individual trip output file for each iteration (=1, 2, and 3)</td>
+		<td>Individual trip output file for each iteration (iteration = 1, 2, 3)</td>
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td>joinTripData_[iteration].csv</td>
-		<td>Joint trip output file for each iteration (=1, 2, and 3)</td>
+		<td>jointTripData_[iteration].csv</td>
+		<td>Joint trip output file for each iteration (iteration = 1, 2, 3)</td>
 		<td>CSV</td>
 	</tr>
 	<tr>
@@ -159,7 +159,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td>bikeTazLogsum</td>
+		<td>bikeTazLogsum.csv</td>
 		<td></td>
 		<td>CSV</td>
 	</tr>
@@ -183,7 +183,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 	</tr>
 	<tr>
 		<td>autoTrips_[tod]_[vot].omx</td>
-		<td>Residential Auto Trip Matrix for 5 time periods (tod= EA, AM, MD, PM, EV) and three value of time bins (vot=low, med, high)</td>
+		<td>Residential Auto Trip Matrix for 5 time periods (tod = EA, AM, MD, PM, EV) and three value of time bins (vot = low, med, high)</td>
 		<td>OMX</td>
 	</tr>
 	<tr>
@@ -197,58 +197,58 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>OMX</td>
 	</tr>
 	<tr>
-		<td>othrTrips_XX.omx</td>
-		<td>Residential Other Trip Matrix for 5 time periods: XX = EA, AM, MD, PM, EV</td>
+		<td>othrTrips_[tod].omx</td>
+		<td>Residential Other Trip Matrix for 5 time periods (tod = EA, AM, MD, PM, EV)</td>
 		<td>OMX</td>
 	</tr>
 	<tr>
 		<td>autoAirportTrips.CBX_[tod]_[vot].omx</td>
-		<td>Output CBX airport auto trip tables 5 time periods (tod= EA, AM, MD, PM, EV) and three value-of-time bins (vot=low, med, high)</td>
+		<td>Output CBX airport auto trip tables 5 time periods (tod = EA, AM, MD, PM, EV) and three value-of-time bins (vot = low, med, high)</td>
 		<td>OMX</td>
 	</tr>
 	<tr>
 		<td>[mode]AirportTrips.CBX_[tod].omx</td>
-		<td>Output CBX airport trip tables by 3 non-auto modes (mode=transit, non-motorized, other) and 5 time periods (tod= EA, AM, MD, PM, EV) </td>
+		<td>Output CBX airport trip tables by 3 non-auto modes (mode = tran (transit), nmot (non-motorized), othr (other)) and 5 time periods (tod = EA, AM, MD, PM, EV) </td>
 		<td>OMX</td>
 	</tr>
 	<tr>
 		<td>autoAirportTrips.SAN_[tod]_[vot].omx</td>
-		<td>Output SAN airport auto trip tables 5 time periods (tod= EA, AM, MD, PM, EV) and three value-of-time bins (vot=low, med, high)</td>
+		<td>Output SAN airport auto trip tables 5 time periods (tod = EA, AM, MD, PM, EV) and three value-of-time bins (vot = low, med, high)</td>
 		<td>OMX</td>
 	</tr>
 	<tr>
 		<td>[mode]AirportTrips.SAN_[tod].omx</td>
-		<td>Output SAN airport trip tables by 3 non-auto modes (mode=transit, non-motorized, other) and 5 time periods (tod= EA, AM, MD, PM, EV) </td>
+		<td>Output SAN airport trip tables by 3 non-auto modes (mode = tran (transit), nmot (non-motorized), othr (other)) and 5 time periods (tod = EA, AM, MD, PM, EV) </td>
 		<td>OMX</td>
 	</tr>
 	<tr>
 		<td>autoCrossBorderTrips_[tod]_[vot].omx</td>
-		<td>Output Cross Border auto trip tables by 5 time periods (tod= EA, AM, MD, PM, EV) and three value-of-time bins (vot=low, med, high)</td>
+		<td>Output Cross Border auto trip tables by 5 time periods (tod = EA, AM, MD, PM, EV) and three value-of-time bins (vot = low, med, high)</td>
 		<td>OMX</td>
 	</tr>
 	<tr>
 		<td>[mode]CrossBorderTrips_[tod].omx</td>
-		<td>Output Cross Border trip tables by 3 non-auto modes (mode=transit, non-motorized, other) and 5 time periods (tod= EA, AM, MD, PM, EV)</td>
+		<td>Output Cross Border trip tables by 3 non-auto modes (mode = tran (transit), nmot (non-motorized), othr (other)) and 5 time periods (tod = EA, AM, MD, PM, EV)</td>
 		<td>OMX</td>
 	</tr>
 	<tr>
 		<td>autoVisitorTrips_[tod]_[vot].omx</td>
-		<td>Output Visitor auto trip tables by 5 time periods (tod= EA, AM, MD, PM, EV) and three value-of-time bins (vot=low, med, high). </td>
+		<td>Output Visitor auto trip tables by 5 time periods (tod = EA, AM, MD, PM, EV) and three value-of-time bins (vot = low, med, high). </td>
 		<td>OMX</td>
 	</tr>
 	<tr>
 		<td>[mode]VisitorTrips_[tod].omx</td>
-		<td>Output Visitor auto trip tables by 3 non-auto modes (mode=transit, non-motorized, other) and 5 time periods (tod= EA, AM, MD, PM, EV)</td>
+		<td>Output Visitor auto trip tables by 3 non-auto modes (mode = tran (transit), nmot (non-motorized), othr (other)) and 5 time periods (tod = EA, AM, MD, PM, EV)</td>
 		<td>OMX</td>
 	</tr>
 	<tr>
 		<td>[mode]InternalExternalTrips_[tod]_[vot].omx</td>
-		<td>Output Internal External trip tables by 4 modes (auto, transit, non-motorized, other) and 5 time periods: XX= EA, AM, MD, PM, EV. </td>
+		<td>Output Internal External trip tables by 4 modes (mode = auto, tran (transit), nmot (non-motorized), othr (other)) and 5 time periods: XX= EA, AM, MD, PM, EV. </td>
 		<td>OMX</td>
 	</tr>
 	<tr>
 		<td>[mode]InternalExternalTrips_[tod].omx</td>
-		<td>Output Internal External trip tables by 3 non-auto modes (mode=transit, non-motorized, other) and 5 time periods (tod= EA, AM, MD, PM, EV)</td>
+		<td>Output Internal External trip tables by 3 non-auto modes (mode = tran (transit), nmot (non-motorized), othr (other)) and 5 time periods (tod = EA, AM, MD, PM, EV)</td>
 		<td>OMX</td>
 	</tr>
 	<tr>
@@ -263,7 +263,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 	</tr>
 	<tr>
 		<td>trip_[tod].omx</td>
-		<td>Total Trip tables to assign to the highway network by 5 time periods (tod=EA, AM, MD, PM, EV)</td>
+		<td>Total Trip tables to assign to the highway network by 5 time periods (tod = EA, AM, MD, PM, EV)</td>
 		<td>OMX</td>
 	</tr>
 	<tr>
@@ -308,6 +308,36 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>EMFAC2017-SANDAG-[YEAR]-[SERVER]-[SEASON]-[YEAR]-sb375_sb375_[DATESTAMP].xls</td>
 		<td>The output emission result form EMFAC2017</td>
 		<td>XLS</td>
+	</tr>
+	<tr>
+		<td>ShadowPricingOutput_school_10.csv</td>
+		<td></td>
+		<td>CSV</td>
+	</tr>
+	<tr>
+		<td>ShadowPricingOutput_work_10.csv</td>
+		<td></td>
+		<td>CSV</td>
+	</tr>
+	<tr>
+		<td>Trip_[actor type]_[tod].csv</td>
+		<td><b><i>FILL IN DESCRIPTION HERE</i></b> ... by 7 actor types (actor type = FA, GO, IN, RE, SV, TH, WH) and 5 time periods (tod = EA, AM, MD, PM, EV) </td>
+		<td>CSV</td>
+	</tr>
+	<tr>
+		<td>TripMatrices.csv</td>
+		<td></td>
+		<td>CSV</td>
+	</tr>
+	<tr>
+		<td>walkMgraEquivMinutes.csv</td>
+		<td></td>
+		<td>CSV</td>
+	</tr>
+	<tr>
+		<td>walkMgraTapEquivMinutes.csv</td>
+		<td></td>
+		<td>CSV</td>
 	</tr>
 </table>
 
