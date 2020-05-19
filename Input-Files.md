@@ -79,6 +79,29 @@ The table below contains brief descriptions of the input files required to execu
     	<td></td>
     </tr>
     <tr>
+        <td><code>vehicle_class_toll_factors.csv</code></td>
+        <td>Relative toll values by six vehicle classes by Facility name. 
+            Used to identify "free for HOV" type managed lane facilties.</td>
+        <td>CSV</td>
+        <td>Network: Highway</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>off_peak_toll_factors.csv</code></td>
+        <td>Relative toll values for the three off-peak times-of-day (EA, MD, EV) by Facility name. 
+            Multiplied together with the values from vehicle_class_toll_factors.csv to get the final toll.</td>
+        <td>CSV</td>
+        <td>Network: Highway</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><code>vehicle_class_availability.csv</code></td>
+        <td>The availability / unavailability of six vehicle classes for five times-of-day by Facility name.</td>
+        <td>CSV</td>
+        <td>Network: Highway</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
         <td><code>trcov.e00</code></td>
         <td>Transit link layer from GIS</td>
         <td>ESRI input exchange</td>
