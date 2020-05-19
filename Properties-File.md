@@ -4982,42 +4982,30 @@ The CT-RAMP software that executes the demand model portion of the SANDAG travel
         <td>visualizer.reference.path</td>
         <td>String</td>
         <td>T:\\RTP\\2020RP_Fed\\final\\abm_runs\\2016</td>
-        <td></td>
+        <td>specify base (no-build) scenario directory to compare the current (build) scenario with </td>
     </tr>
     <tr>
         <td>visualizer.output</td>
         <td>String</td>
         <td>SANDAG_Dashboard</td>
-        <td></td>
+        <td>specify visualizer output file name</td>
     </tr>
     <tr>
         <td>visualizer.reference.label</td>
         <td>String</td>
         <td>REFERENCE</td>
-        <td></td>
+        <td>specify base scenario label in the visualizer</td>
     </tr>
     <tr>
         <td>visualizer.build.label</td>
         <td>String</td>
         <td>SDABM</td>
-        <td></td>
+        <td>specify current (build) scenario label in the visualizer</td>
     </tr>
     <tr>
         <td>RunModel.skipExternalExternal</td>
         <td>Boolean</td>
         <td>true, true, true</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>SavedFrom</td>
-        <td>String</td>
-        <td>Emme Modeller properties writer Process ID 9700</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>SavedLast</td>
-        <td>String</td>
-        <td>Apr-21-2020 10:39:53</td>
         <td></td>
     </tr>
 </table>
