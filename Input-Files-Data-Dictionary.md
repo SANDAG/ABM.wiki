@@ -1690,9 +1690,9 @@ See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_f
 Example:
 ```
 Facility_name, OP_EA_factor, OP_MD_factor, OP_EV_factor
-I-15, 0.75, 1.0, 0.60
-SR-125, 1.0,1.0,1.0
-SR-52, 0.8, 1.0, 0.8
+I-15,                  0.75,          1.0,         0.60
+SR-125,                1.0 ,          1.0,          1.0
+SR-52,                 0.8 ,          1.0,          0.8
 ```
 
 <table>
@@ -1728,12 +1728,12 @@ See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_f
 Example:
 ```
 Facility_name, vehicle_class, EA_Avail, AM_Avail, MD_Avail, PM_Avail, EV_Avail
-I-15, DA, 1,1,1,1,1
-I-15, S2, 1,1,1,1,1
-I-15, S3, 1.0,1.0,1.0,1.0,1.0
-I-15, TRK_L, 1,1,1,1,1
-I-15, TRK_M 1,0,0,0,1
-I-15, TRK_H, 1,0,0,0,1
+I-15,                     DA,        1,        1,        1,        1,        1
+I-15,                     S2,        1,        1,        1,        1,        1
+I-15,                     S3,        1,        0,        1,        0,        1
+I-15,                  TRK_L,        1,        1,        1,        1,        1
+I-15,                  TRK_M,        1,        0,        0,        0,        1
+I-15,                  TRK_H,        1,        0,        0,        0,        1
 ```
 
 <table>
