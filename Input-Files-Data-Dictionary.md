@@ -1650,32 +1650,32 @@ Note that every link must match to a record in this file (a fatal error will occ
 		<th>Description</th>
 	</tr>
 	<tr>
-		<th>Facility_name</th>
-		<th>Name of the facility, used in the substring matching with links by NM, FXNM or TXNM fields</th>
+		<td>Facility_name</td>
+		<td>Name of the facility, used in the substring matching with links by NM, FXNM or TXNM fields</td>
 	</tr>
 	<tr>
-		<th>DA_Factor</th>
-		<th>Positive toll factor for Drive Alone (SOV) vehicle classes</th>
+		<td>DA_Factor</td>
+		<td>Positive toll factor for Drive Alone (SOV) vehicle classes</td>
 	</tr>
 	<tr>
-		<th>S2_Factor</th>
-		<th>Positive toll factor for Shared 2 person (HOV2) vehicle classes</th>
+		<td>S2_Factor</td>
+		<td>Positive toll factor for Shared 2 person (HOV2) vehicle classes</td>
 	</tr>
 	<tr>
-		<th>S3_Factor</th>
-		<th>Positive toll factor for Shared 3+ person (HOV23) vehicle classes</th>
+		<td>S3_Factor</td>
+		<td>Positive toll factor for Shared 3+ person (HOV23) vehicle classes</td>
 	</tr>
 	<tr>
-		<th>TRK_L_Factor</th>
-		<th>Positive toll factor for Light Truck (TRKL) vehicle classes</th>
+		<td>TRK_L_Factor</td>
+		<td>Positive toll factor for Light Truck (TRKL) vehicle classes</td>
 	</tr>
 	<tr>
-		<th>TRK_M_Factor</th>
-		<th>Positive toll factor for Medium Truck (TRKM) vehicle classes</th>
+		<td>TRK_M_Factor</td>
+		<td>Positive toll factor for Medium Truck (TRKM) vehicle classes</td>
 	</tr>
 	<tr>
-		<th>TRK_H_Factor</th>
-		<th>Positive toll factor for Heavy Truck (TRKH) vehicle classes</th>
+		<td>TRK_H_Factor</td>
+		<td>Positive toll factor for Heavy Truck (TRKH) vehicle classes</td>
 	</tr>
 </table>
 
@@ -1701,20 +1701,20 @@ See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_f
 		<th>Description</th>
 	</tr>
 	<tr>
-		<th>Facility_name</th>
-		<th>Name of the facility, used in the substring matching with links by NM, FXNM or TXNM fields</th>
+		<td>Facility_name</td>
+		<td>Name of the facility, used in the substring matching with links by NM, FXNM or TXNM fields</td>
 	</tr>
 	<tr>
-		<th>OP_EA_FACTOR</th>
-		<th>Positive toll factor for Early AM period tolls</th>
+		<td>OP_EA_FACTOR</td>
+		<td>Positive toll factor for Early AM period tolls</td>
 	</tr>
 	<tr>
-		<th>OP_MD_FACTOR</th>
-		<th>Positive toll factor for Midday period tolls</th>
+		<td>OP_MD_FACTOR</td>
+		<td>Positive toll factor for Midday period tolls</td>
 	</tr>
 	<tr>
-		<th>OP_EV_FACTOR</th>
-		<th>Positive toll factor for Evening period tolls</th>
+		<td>OP_EV_FACTOR</td>
+		<td>Positive toll factor for Evening period tolls</td>
 	</tr>
 </table>
 
@@ -1742,32 +1742,32 @@ See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_f
 		<th>Description</th>
 	</tr>
 	<tr>
-		<th>Facility_name</th>
-		<th>Name of the facility, used in the substring matching with links by NM, FXNM or TXNM fields</th>
+		<td>Facility_name</td>
+		<td>Name of the facility, used in the substring matching with links by NM, FXNM or TXNM fields</td>
 	</tr>
 	<tr>
-		<th>Vehicle_class</th>
-		<th>Name of the vehicle class, one of DA, S2, S3, TRK_L, TRK_M, or TRK_H</th>
+		<td>Vehicle_class</td>
+		<td>Name of the vehicle class, one of DA, S2, S3, TRK_L, TRK_M, or TRK_H</td>
 	</tr>
 	<tr>
-		<th>EA_Avail</th>
-		<th>For this facility and vehicle class, is available for Early AM period (0 or 1)</th>
+		<td>EA_Avail</td>
+		<td>For this facility and vehicle class, is available for Early AM period (0 or 1)</td>
 	</tr>
 	<tr>
-		<th>AM_Avail</th>
-		<th>For this facility and vehicle class, is available for AM Peak period (0 or 1)</th>
+		<td>AM_Avail</td>
+		<td>For this facility and vehicle class, is available for AM Peak period (0 or 1)</td>
 	</tr>
 	<tr>
-		<th>MD_Avail</th>
-		<th>For this facility and vehicle class, is available for Midday period (0 or 1)</th>
+		<td>MD_Avail</td>
+		<td>For this facility and vehicle class, is available for Midday period (0 or 1)</td>
 	</tr>
 	<tr>
-		<th>PM_Avail</th>
-		<th>For this facility and vehicle class, is available for PM Peak period (0 or 1)</th>
+		<td>PM_Avail</td>
+		<td>For this facility and vehicle class, is available for PM Peak period (0 or 1)</td>
 	</tr>
 	<tr>
-		<th>EV_Avail</th>
-		<th>For this facility and vehicle class, is available for Evening period (0 or 1)</th>
+		<td>EV_Avail</td>
+		<td>For this facility and vehicle class, is available for Evening period (0 or 1)</td>
 	</tr>
 </table>
 
