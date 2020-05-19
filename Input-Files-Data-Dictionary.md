@@ -12,6 +12,9 @@ The table below contains brief descriptions of the input files (under the **inpu
 * <a href="#hwy_turns">Highway Network Turns File</a>
 * <a href="#hwy_link_turns">Highway Network Link Type Turns Table</a>
 * <a href="#hwy_link_turns_cost">Highway Network Link Type Turns Cost Table</a>
+* <a href="#hwy_link_vehicle_class_toll_factors">Highway Network vehicle class toll factors file</a>
+* <a href="#hwy_link_off_peak_toll_factors">Highway Network off-peak toll factors file</a>
+* <a href="#hwy_link_vehicle_class_availability">Highway Network vehicle class availability file</a>
 * <a href="#esri_arc_att">ESRI Transit Network Arc Attributes Input</a>
 * <a href="#esri_transit_node">ESRI Transit Network Node Attributes Input</a>
 * <a href="#transit_binary_link">Transit Binary Link File</a>
@@ -1618,6 +1621,153 @@ The table below contains brief descriptions of the input files (under the **inpu
 	<tr>
 		<td>UTURN</td>
 		<td>additional cost added to uturn movement (in cents)</td>
+	</tr>
+</table>
+
+<a id="hwy_link_vehicle_class_toll_factors"></a>
+### Highway Network vehicle class toll factors file - `vehicle_class_toll_factors.csv`
+
+Required file. Used to specify the relative toll values by six vehicle classes by Facility name. 
+Can be used, for example, to identify "free for HOV" type managed lane facilties. 
+Used by the Import network Modeller tool.
+
+Example:
+```
+Facility_name, DA_Factor, S2_Factor, S3_Factor, TRK_L_Factor, TRK_M_Factor, TRK_H_Factor
+I-15,                1.0,       0.0,       0.0,          1.0,         1.03,         2.03
+SR-125,              1.0,       1.0,       1.0,          1.0,         1.03,         2.03
+```
+
+The toll values for each class on each link are calculated by multiplying the input toll value from hwycov.e00 (ITOLLA, ITOLLP, ITOLLO) by this factor, matched by the Facility name (together with the toll factors from <a href="#hwy_link_off_peak_toll_factors">off_peak_toll_factors.csv</a> in converting ITOLLO to the off-peak times-of-day). 
+
+The network links are matched to a record in this file based on the NM, FXNM or TXNM values (in that order). A simple substring matching is used, so the record with Facility_name "I-15" matches any link with name "I-15 SB", "I-15 NB", "I-15/DEL LAGO DAR NB" etc. The records should not be overlapping: if there are two records which match a given link it will be an arbitrary choice as to which one is used.
+
+Note that every link must match to a record in this file (a fatal error will occur on import otherwise). It is OK if there are records for which there are no link tolls.
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Facility_name</td>
+		<td>Name of the facility, used in the substring matching with links by NM, FXNM or TXNM fields</td>
+	</tr>
+	<tr>
+		<td>DA_Factor</td>
+		<td>Positive toll factor for Drive Alone (SOV) vehicle classes</td>
+	</tr>
+	<tr>
+		<td>S2_Factor</td>
+		<td>Positive toll factor for Shared 2 person (HOV2) vehicle classes</td>
+	</tr>
+	<tr>
+		<td>S3_Factor</td>
+		<td>Positive toll factor for Shared 3+ person (HOV23) vehicle classes</td>
+	</tr>
+	<tr>
+		<td>TRK_L_Factor</td>
+		<td>Positive toll factor for Light Truck (TRKL) vehicle classes</td>
+	</tr>
+	<tr>
+		<td>TRK_M_Factor</td>
+		<td>Positive toll factor for Medium Truck (TRKM) vehicle classes</td>
+	</tr>
+	<tr>
+		<td>TRK_H_Factor</td>
+		<td>Positive toll factor for Heavy Truck (TRKH) vehicle classes</td>
+	</tr>
+</table>
+
+<a id="hwy_link_off_peak_toll_factors"></a>
+### Highway Network off-peak toll factors file - `off_peak_toll_factors.csv`
+
+Optional file. Used to specify different tolls in the off-peak time-of-day scenarios based on the single link ITOLLO field, together with the tolls by vehicle class from <a href="#hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>.
+Used by the Import network Modeller tool.
+
+Example:
+```
+Facility_name, OP_EA_factor, OP_MD_factor, OP_EV_factor
+I-15,                  0.75,          1.0,         0.75
+SR-125,                1.0 ,          1.0,         1.0
+SR-52,                 0.8 ,          1.0,         0.8
+```
+
+See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>. Note that all facilities need not be specified, links not matched will use a factor of 1.0.
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Facility_name</td>
+		<td>Name of the facility, used in the substring matching with links by NM, FXNM or TXNM fields</td>
+	</tr>
+	<tr>
+		<td>OP_EA_FACTOR</td>
+		<td>Positive toll factor for Early AM period tolls</td>
+	</tr>
+	<tr>
+		<td>OP_MD_FACTOR</td>
+		<td>Positive toll factor for Midday period tolls</td>
+	</tr>
+	<tr>
+		<td>OP_EV_FACTOR</td>
+		<td>Positive toll factor for Evening period tolls</td>
+	</tr>
+</table>
+
+<a id="hwy_link_vehicle_class_availability"></a>
+### Highway Network vehicle class toll factors file - `vehicle_class_availability.csv`
+
+Optional file. Specifies the availability / unavailability of six vehicle classes for five times-of-day by Facility name. This will override any mode / vehicle class availability specified directly on the network (hwycov.e00), via ITRUCK and IHOV fields. Used in the generation of time-of-day Emme scenarios in the Master run Modeller tool.
+
+Example:
+```
+Facility_name, vehicle_class, EA_Avail, AM_Avail, MD_Avail, PM_Avail, EV_Avail
+I-15,                     DA,        1,        1,        1,        1,        1
+I-15,                     S2,        1,        1,        1,        1,        1
+I-15,                     S3,        1,        0,        1,        0,        1
+I-15,                  TRK_L,        1,        1,        1,        1,        1
+I-15,                  TRK_M,        1,        0,        0,        0,        1
+I-15,                  TRK_H,        1,        0,        0,        0,        1
+```
+
+See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>. Note that all facilities need not be specified, links not matched will use the availability as indicated by the link fields in hwycov.e00.
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Facility_name</td>
+		<td>Name of the facility, used in the substring matching with links by NM, FXNM or TXNM fields</td>
+	</tr>
+	<tr>
+		<td>Vehicle_class</td>
+		<td>Name of the vehicle class, one of DA, S2, S3, TRK_L, TRK_M, or TRK_H</td>
+	</tr>
+	<tr>
+		<td>EA_Avail</td>
+		<td>For this facility and vehicle class, is available for Early AM period (0 or 1)</td>
+	</tr>
+	<tr>
+		<td>AM_Avail</td>
+		<td>For this facility and vehicle class, is available for AM Peak period (0 or 1)</td>
+	</tr>
+	<tr>
+		<td>MD_Avail</td>
+		<td>For this facility and vehicle class, is available for Midday period (0 or 1)</td>
+	</tr>
+	<tr>
+		<td>PM_Avail</td>
+		<td>For this facility and vehicle class, is available for PM Peak period (0 or 1)</td>
+	</tr>
+	<tr>
+		<td>EV_Avail</td>
+		<td>For this facility and vehicle class, is available for Evening period (0 or 1)</td>
 	</tr>
 </table>
 
