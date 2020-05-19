@@ -1679,10 +1679,10 @@ SR-125,        1.0,       1.0,       1.0,       1.0,          1.03,         2.03
 
 <a id="#hwy_link_off_peak_toll_factors"></a>
 ### Highway Network off-peak toll factors file - `off_peak_toll_factors.csv`
-Optional file. Used to specify different tolls in the off-peak time-of-day scenarios based on the single link ITOLLO field, together with the tolls by vehicle class from <a id="hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>.
+Optional file. Used to specify different tolls in the off-peak time-of-day scenarios based on the single link ITOLLO field, together with the tolls by vehicle class from <a href="hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>.
 Used by the Import network Modeller tool.
 
-See note re: network link matching under <a id="hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>. Note that all facilities need not be specified, links not matched will use a factor of 1.0.
+See note re: network link matching under <a href="hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>. Note that all facilities need not be specified, links not matched will use a factor of 1.0.
 
 Example:
 ```
@@ -1717,7 +1717,7 @@ SR-52, 0.8, 1.0, 0.8
 ### Highway Network vehicle class toll factors file - `vehicle_class_availability.csv`
 Optional file. Specifies the availability / unavailability of six vehicle classes for five times-of-day by Facility name. This will override any mode / vehicle class availability specified directly on the network (hwycov.e00), via ITRUCK and IHOV fields. Used in the generation of time-of-day Emme scenarios in the Master run Modeller tool.
 
-See note re: network link matching under <a id="hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>. Note that all facilities need not be specified, links not matched will use the availability as indicated by the link fields in hwycov.e00.
+See note re: network link matching under <a href="hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>. Note that all facilities need not be specified, links not matched will use the availability as indicated by the link fields in hwycov.e00.
 
 Example:
 ```
