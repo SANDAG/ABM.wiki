@@ -1631,18 +1631,18 @@ Required file. Used to specify the relative toll values by six vehicle classes b
 Can be used, for example, to identify "free for HOV" type managed lane facilties. 
 Used by the Import network Modeller tool.
 
+Example:
+```
+Facility_name, DA_Factor, S2_Factor, S3_Factor, TRK_L_Factor, TRK_M_Factor, TRK_H_Factor
+I-15,                1.0,       0.0,       0.0,          1.0,         1.03,         2.03
+SR-125,              1.0,       1.0,       1.0,          1.0,         1.03,         2.03
+```
+
 The toll values for each class on each link are calculated by multiplying the input toll value from hwycov.e00 (ITOLLA, ITOLLP, ITOLLO) by this factor, matched by the Facility name (together with the toll factors from <a href="#hwy_link_off_peak_toll_factors">off_peak_toll_factors.csv</a> in converting ITOLLO to the off-peak times-of-day). 
 
 The network links are matched to a record in this file based on the NM, FXNM or TXNM values (in that order). A simple substring matching is used, so the record with Facility_name "I-15" matches any link with name "I-15 SB", "I-15 NB", "I-15/DEL LAGO DAR NB" etc. The records should not be overlapping: if there are two records which match a given link it will be an arbitrary choice as to which one is used.
 
 Note that every link must match to a record in this file (a fatal error will occur on import otherwise). It is OK if there are records for which there are no link tolls.
-
-Example:
-```
-Facility_name, DA_Factor, S2_Factor, S3_Factor, TRK_L_Factor, TRK_M_Factor, TRK_H_Factor
-I-15,          1.0,         0,         0,       1.0,          1.03,         2.03
-SR-125,        1.0,       1.0,       1.0,       1.0,          1.03,         2.03
-```
 
 <table>
 	<tr>
@@ -1685,15 +1685,15 @@ SR-125,        1.0,       1.0,       1.0,       1.0,          1.03,         2.03
 Optional file. Used to specify different tolls in the off-peak time-of-day scenarios based on the single link ITOLLO field, together with the tolls by vehicle class from <a href="#hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>.
 Used by the Import network Modeller tool.
 
-See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>. Note that all facilities need not be specified, links not matched will use a factor of 1.0.
-
 Example:
 ```
 Facility_name, OP_EA_factor, OP_MD_factor, OP_EV_factor
-I-15,                  0.75,          1.0,         0.60
-SR-125,                1.0 ,          1.0,          1.0
-SR-52,                 0.8 ,          1.0,          0.8
+I-15,                  0.75,          1.0,         0.75
+SR-125,                1.0 ,          1.0,         1.0
+SR-52,                 0.8 ,          1.0,         0.8
 ```
+
+See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>. Note that all facilities need not be specified, links not matched will use a factor of 1.0.
 
 <table>
 	<tr>
@@ -1723,8 +1723,6 @@ SR-52,                 0.8 ,          1.0,          0.8
 
 Optional file. Specifies the availability / unavailability of six vehicle classes for five times-of-day by Facility name. This will override any mode / vehicle class availability specified directly on the network (hwycov.e00), via ITRUCK and IHOV fields. Used in the generation of time-of-day Emme scenarios in the Master run Modeller tool.
 
-See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>. Note that all facilities need not be specified, links not matched will use the availability as indicated by the link fields in hwycov.e00.
-
 Example:
 ```
 Facility_name, vehicle_class, EA_Avail, AM_Avail, MD_Avail, PM_Avail, EV_Avail
@@ -1735,6 +1733,8 @@ I-15,                  TRK_L,        1,        1,        1,        1,        1
 I-15,                  TRK_M,        1,        0,        0,        0,        1
 I-15,                  TRK_H,        1,        0,        0,        0,        1
 ```
+
+See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_factors">vehicle_class_toll_factors.csv</a>. Note that all facilities need not be specified, links not matched will use the availability as indicated by the link fields in hwycov.e00.
 
 <table>
 	<tr>
