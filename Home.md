@@ -7,7 +7,7 @@ This wiki is intended to serve as a user guide to describe the overall structure
 ### Overview
 The SANDAG resident travel model is based on the CT-RAMP (Coordinated Travel Regional Activity-Based Modeling Platform) family of activity-based models. The model has been developed to ensure that the regional transportation planning process can rely on forecasting tools that will be adequate for new socioeconomic environments and emerging planning challenges. It is also equally suitable for conventional highway projects, transit projects, and various policy studies such as highway pricing and HOV analysis. 
 
-The CT-RAMP resident travel model is implemented in the PB Common Modeling Framework (CMF), an open-source library created specifically for implementing advanced models. In addition to the CT-RAMP resident travel model, a number of other model components have been developed and integrated into an overall modeling system. These other model components include:
+In addition to the CT-RAMP resident travel model, a number of other model components have been developed and integrated into an overall modeling system. These other model components include:
 * A heavy truck model covering heavy (8,500 pounds or more) trucks into, out of, and through San Diego
 * An interim commercial vehicle model covering other goods and services movements within San Diego
 * An internal-external travel model covering travel into and out of San Diego made by San Diego residents
@@ -18,7 +18,7 @@ The CT-RAMP resident travel model is implemented in the PB Common Modeling Frame
 * A visitor model covering trips made within San Diego County by overnight visitors
 * A special event model, covering trips made to and from special events
 
-Some of these models are also implemented in Java using the CMF, while other, aggregate model components are implemented in Emme, along with network skimming and assignment procedures. The figure below shows the overall model system. 
+Some of these models are implemented in Java, while other, aggregate model components are implemented in Emme, along with network skimming and assignment procedures. The figure below shows the overall model system. 
 
 ![](wiki_images/sandag_modeling_system.png)
 
@@ -30,6 +30,6 @@ There are four other documents that complement the User’s Guide, which can be 
 * The [Activity-Based Travel Model Estimation Report](files/abm_estimation.pdf), which describes the estimation results for each model component, with more details on the formulation of each model and the interpretation of the parameter values; and,
 * The [Activity-Based Model and Commercial Vehicle Model Validation Report](files/abm_cvm_validation_report.pdf), which describes the goodness-of-fit of each model component to observed data for the base year (2008) and the process of adjusting parameters to better match observed data. Since then, the base year has been changed to 2010, to 2012, and to 2016 to reflect changes in 2010 Census and San Diego Forward, the new SANDAG RTP. Additional calibration and validation reports for base year 2010,2012, and 2016 are also available as additions to the 2008 calibration and validation report.
 
-[Next Section: Computing Environment](computing-environment)
-
 <a href="#top">Go To Top</a>
+
+[Next Section: Computing Environment](computing-environment)
