@@ -1,4 +1,7 @@
+This section provides provides an overview of model components.
+
 The model is implemented using two frameworks:
+
 1. Assignments and aggregate demand model components implemented using Python and Emme
 2. The CT-RAMP family of activity-based models in Java 
 
