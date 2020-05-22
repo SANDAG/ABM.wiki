@@ -109,7 +109,7 @@ The table below contains brief descriptions of the input files required to execu
     </tr>
     <tr>
         <td><code>vehicle_class_availability.csv</code></td>
-        <td>The availability / unavailability of six vehicle classes for five times-of-day by Facility name.</td>
+        <td>The availability / unavailability of six vehicle classes for five times-of-day by facility name.</td>
         <td>CSV</td>
         <td>Network: Highway</td>
         <td>Transportation Modelers</td>
@@ -217,7 +217,7 @@ The table below contains brief descriptions of the input files required to execu
     	<td>Space Delimited Text File</td>
     	<td>Network: Auxiliary Data</td>
     	<td>Transportation Modelers</td>
-        <td>No</td>
+        <td></td>
     </tr>
     <tr>
     	<td><code>zone.park</code></td>
@@ -227,7 +227,7 @@ The table below contains brief descriptions of the input files required to execu
         <td></td>
     </tr>
     <tr>
-        <td><code>accessibilities.csv</code></td>
+        <td><code>accessibilities.csv</code><br> (<i>not saved in inputs, instead, produced at the beginning of a CT-RAMP model run</i>)</td>
         <td>Origin-based accessibilities</td>
         <td>CSV</td>
         <td>Intermediate file</td>
@@ -255,16 +255,24 @@ The table below contains brief descriptions of the input files required to execu
         <td>Walk, in minutes, between MGRAs</td>
         <td>CSV</td>
         <td>Intermediate: Calculated Accessibilities Data</td>
-        <td>Transportation Modelers</td>
-        <td>Yes</td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td><code>walkMgraTapEquivMinutes.csv</code><br> (<i>not saved in inputs, instead, run at the beginning of a model run</i>)</td>
         <td>Walk, in minutes, between MGRAs and TAPs</td>
         <td>CSV</td>
-        <td>Intermediate: Calculated Accessibilities Data</td>
-        <td>Transportation Modelers</td>
-        <td>Yes</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td><code>transponderModelAccessibilities.csv</code><br> (<i>not saved in inputs, instead, run at the beginning of a model run</i>)</td>
+    	<td>Accessibility input file for transponder model</td>
+    	<td>CSV</td>
+    	<td>Intermediate: Calculated Accessibilities Data</td>
+    	<td></td>
+        <td></td>
     </tr>
     <tr>
         <td><code>airport_purpose.csv</code></td>
@@ -316,10 +324,10 @@ The table below contains brief descriptions of the input files required to execu
     </tr>
     <tr>
     	<td><code>AM.csv</code></td>
-    	<td></td>
+    	<td>Commercial vehicle model parameters file for AM period </td>
     	<td>CSV</td>
-    	<td></td>
-    	<td></td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
@@ -587,14 +595,6 @@ The table below contains brief descriptions of the input files required to execu
         <td></td>
     </tr>
     <tr>
-        <td><code>temporaryStaticInputs.csv</code></td>
-        <td>Transponder ownership input file</td>
-        <td>CSV</td>
-        <td>Transdonder Ownership Input File</td>
-        <td>Transportation Modelers</td>
-        <td></td>
-    </tr>
-    <tr>
         <td><code>luzToTazSeries13.xls</code></td>
         <td>Mapping between LUZ to TAZ</td>
         <td>Excel File</td>
@@ -627,55 +627,7 @@ The table below contains brief descriptions of the input files required to execu
         <td></td>
     </tr>
     <tr>
-    	<td><code>FA.csv</code></td>
-    	<td></td>
-    	<td>CSV</td>
-    	<td></td>
-    	<td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td><code>GO.csv</code></td>
-    	<td></td>
-    	<td>CSV</td>
-    	<td></td>
-    	<td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td><code>IN.csv</code></td>
-    	<td></td>
-    	<td>CSV</td>
-    	<td></td>
-    	<td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td><code>MD.csv</code></td>
-    	<td></td>
-    	<td>CSV</td>
-    	<td></td>
-    	<td></td>
-        <td></td>
-    </tr>
-    <tr>
     	<td><code>Non_Mand_Tours_ArrDep_Distbn.csv</code></td>
-    	<td></td>
-    	<td>CSV</td>
-    	<td></td>
-    	<td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td><code>OE.csv</code></td>
-    	<td></td>
-    	<td>CSV</td>
-    	<td></td>
-    	<td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td><code>OL.csv</code></td>
     	<td></td>
     	<td>CSV</td>
     	<td></td>
@@ -699,67 +651,116 @@ The table below contains brief descriptions of the input files required to execu
         <td></td>
     </tr>
     <tr>
-    	<td><code>PM.csv</code></td>
-    	<td></td>
-    	<td>CSV</td>
-    	<td></td>
-    	<td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td><code>RE.csv</code></td>
-    	<td></td>
-    	<td>CSV</td>
-    	<td></td>
-    	<td></td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td><code>SV.csv</code></td>
-    	<td></td>
-    	<td>CSV</td>
-    	<td></td>
-    	<td></td>
-        <td></td>
-    </tr>
-    <tr>
     	<td><code>tapcov.dbf</code></td>
     	<td></td>
     	<td>DBF</td>
-    	<td></td>
-    	<td></td>
+    	<td>Network: Transit</td>
+    	<td>Network Modelers</td>
         <td>Yes</td>
     </tr>
     <tr>
     	<td><code>tazcentroids_cvm.csv</code></td>
-    	<td></td>
+    	<td>Zone centroid coordinates in state plane feet and albers</td>
     	<td>CSV</td>
-    	<td></td>
-    	<td></td>
-        <td>Yes</td>
-    </tr>
-    <tr>
-    	<td><code>TH.csv</code></td>
-    	<td></td>
-    	<td>CSV</td>
-    	<td></td>
-    	<td></td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td><code>transponderModelAccessibilities.csv</code><br> (<i>not saved in inputs, instead, run at the beginning of a model run</i>)</td>
-    	<td>Accessibility input file for transponder model</td>
+    	<td><code>FA.csv</code></td>
+    	<td>Commercial vehicle model parameters file for fleet allocator (FA) industry</td>
     	<td>CSV</td>
-    	<td>Intermediate: Calculated Accessibilities Data</td>
-    	<td></td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td><code>GO.csv</code></td>
+    	<td>Commercial vehicle model parameters file for government/ office (GO) industry</td>
+    	<td>CSV</td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td><code>IN.csv</code></td>
+    	<td>Commercial vehicle model parameters file for industrial (IN) industry</td>
+    	<td>CSV</td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td><code>MD.csv</code></td>
+    	<td>Commercial vehicle model parameters file for mid-day (MD) period</td>
+    	<td>CSV</td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td><code>OE.csv</code></td>
+    	<td>Commercial vehicle model parameters file for off-peak early (OE) period</td>
+    	<td>CSV</td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td><code>OL.csv</code></td>
+    	<td>Commercial vehicle model parameters file for off-peak late (OL) period</td>
+    	<td>CSV</td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td><code>FA.csv</code></td>
+    	<td>Commercial vehicle model parameters file for fleet allocator (FA) industry</td>
+    	<td>CSV</td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td><code>PM.csv</code></td>
+    	<td>Commercial vehicle model parameters file for PM period</td>
+    	<td>CSV</td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td><code>RE.csv</code></td>
+    	<td>Commercial vehicle model parameters file for retail (RE) industry</td>
+    	<td>CSV</td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modeler</td>
+        <td></td>
+    </tr>
+    <tr>
+    	<td><code>SV.csv</code></td>
+    	<td>Commercial vehicle model parameters file for service (SV) industry</td>
+    	<td>CSV</td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
+        <td></td>
+    </tr>
+
+    <tr>
+    	<td><code>TH.csv</code></td>
+    	<td>Commercial vehicle model parameters file transport and handling (TH) industry</td>
+    	<td>CSV</td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
     	<td><code>WH.csv</code></td>
-    	<td></td>
+    	<td>Commercial vehicle model parameters file wholesale (WH) industry</td>
     	<td>CSV</td>
-    	<td></td>
-    	<td></td>
+    	<td>Commercial Vehicle Data</td>
+    	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
