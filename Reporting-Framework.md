@@ -1,6 +1,8 @@
+This section describes how to access model outputs with SQL as well as the model's integration with greenhouse gas emission analysis.
+
 ## Overview
 
-All relevant ABM output is loaded into a Microsoft SQL Server Enterprise 2014 database. Reporting is currently handled in the database via programmability objects and ad-hoc queries. In order to access the output database the user should have Microsoft SQL Server Management Studio 2014 installed. A data warehouse and reporting suite leveraging Microsoft SQL Server Analysis and Reporting services is still in development. 
+All relevant ABM output is loaded into a [Microsoft SQL Server Enterprise 2014](https://www.microsoft.com/en-us/download/details.aspx?id=42299 "Microsoft SQL Server 2014 Express") database. Reporting is currently handled in the database via programmability objects and ad-hoc queries. In order to access the output database the user should have Microsoft SQL Server Management Studio 2014 installed. A data warehouse and reporting suite leveraging Microsoft SQL Server Analysis and Reporting services is still in development. 
 
 ## Database
 
