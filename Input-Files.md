@@ -7,7 +7,7 @@ The table below contains brief descriptions of the input files required to execu
         <th>File Type</th>
         <th>Category</th>
         <th>Prepared By</th>
-        <th>Will Vary Across Model Runs</th>
+        <th>Vary Across Scenarios</th>
     </tr>
     <tr>
         <td><code>mgra13_based_input####.csv</code></td>
@@ -15,7 +15,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Land Use</td>
         <td>Land Use Modelers, Transportation Modelers, and GIS</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>activity_code_indcen_acs.csv</code></td>
@@ -47,7 +47,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>PopSyn Data</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>persons.csv</code></td>
@@ -55,7 +55,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>PopSyn Data</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>hwycov.e00</code></td>
@@ -63,7 +63,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>ESRI input exchange</td>
         <td>Network: Highway</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>turns.csv</code></td>
@@ -71,7 +71,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Network: Highway</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>LINKTYPETURNS.dbf</code></td>
@@ -96,7 +96,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Network: Highway</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>off_peak_toll_factors.csv</code></td>
@@ -105,7 +105,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Network: Highway</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>vehicle_class_availability.csv</code></td>
@@ -121,7 +121,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>ESRI input exchange</td>
         <td>Network: Transit</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>trlink.csv</code></td>
@@ -129,7 +129,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Network: Transit</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>trrt.csv</code></td>
@@ -137,7 +137,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Network: Transit</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>trstop.csv</code></td>
@@ -145,7 +145,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>TCSV</td>
         <td>Network: Transit</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>MODE5TOD.dbf</code></td>
@@ -153,7 +153,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>DBF</td>
         <td>Network: Transit</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>modexfer.dbf</code></td>
@@ -161,7 +161,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>DBF</td>
         <td>Network: Transit</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>timexfer.csv</code></td>
@@ -169,7 +169,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Network: Transit</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>special_fares.txt</code></td>
@@ -177,7 +177,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>Text File</td>
         <td>Network: Transit</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>No</td>
     </tr>
     <tr>
         <td><code>SANDAG_Bike_Net.dbf</code></td>
@@ -185,7 +185,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>DBF</td>
         <td>Network: Bike Network</td>
         <td>GIS</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>SANDAG_Bike_Node.dbf</code></td>
@@ -193,7 +193,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>DBF</td>
         <td>Network: Bike Network</td>
         <td>GIS</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>accessam.csv</code></td>
@@ -201,7 +201,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>Space Delimited Text File</td>
         <td>Network: Auxiliary Data</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>tap.ptype</code></td>
@@ -209,7 +209,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>Space Delimited Text File</td>
         <td>Network: Auxiliary Data</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
     	<td><code>zone.term</code></td>
@@ -217,7 +217,7 @@ The table below contains brief descriptions of the input files required to execu
     	<td>Space Delimited Text File</td>
     	<td>Network: Auxiliary Data</td>
     	<td>Transportation Modelers</td>
-        <td></td>
+        <td>No</td>
     </tr>
     <tr>
     	<td><code>zone.park</code></td>
@@ -240,7 +240,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Intermediate: Calculated Accessibilities Data</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>bikeMgraLogsum.csv</code></td>
@@ -248,7 +248,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Intermediate: Calculated Accessibilities Data</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>walkMgraEquivMinutes.csv</code><br> (<i>not saved in inputs, instead, run at the beginning of a model run</i>)</td>
@@ -256,7 +256,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Intermediate: Calculated Accessibilities Data</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>walkMgraTapEquivMinutes.csv</code><br> (<i>not saved in inputs, instead, run at the beginning of a model run</i>)</td>
@@ -264,7 +264,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Intermediate: Calculated Accessibilities Data</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>airport_purpose.csv</code></td>
@@ -560,7 +560,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Truck Inputs</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>regionalIEtrips<year>.csv</code></td>
@@ -576,7 +576,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>CSV</td>
         <td>Truck Inputs</td>
         <td>Transportation Modelers</td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><code>specialGenerators.csv</code></td>
@@ -728,7 +728,7 @@ The table below contains brief descriptions of the input files required to execu
     	<td>DBF</td>
     	<td></td>
     	<td></td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
     	<td><code>tazcentroids_cvm.csv</code></td>
@@ -736,7 +736,7 @@ The table below contains brief descriptions of the input files required to execu
     	<td>CSV</td>
     	<td></td>
     	<td></td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
     	<td><code>TH.csv</code></td>
@@ -747,10 +747,10 @@ The table below contains brief descriptions of the input files required to execu
         <td></td>
     </tr>
     <tr>
-    	<td><code>transponderModelAccessibilities.csv</code></td>
-    	<td></td>
+    	<td><code>transponderModelAccessibilities.csv</code><br> (<i>not saved in inputs, instead, run at the beginning of a model run</i>)</td>
+    	<td>Accessibility input file for transponder model</td>
     	<td>CSV</td>
-    	<td></td>
+    	<td>Intermediate: Calculated Accessibilities Data</td>
     	<td></td>
         <td></td>
     </tr>
@@ -763,12 +763,12 @@ The table below contains brief descriptions of the input files required to execu
         <td></td>
     </tr>
     <tr>
-    	<td><code>Zonal Properties CVM.csv</code></td>
-    	<td></td>
+    	<td><code>Zonal Properties CVM.csv</code><br> (<i>not saved in inputs, instead, run at the beginning of a model run</i>)</td>
+    	<td>Zonal data for commercial vehicle model</td>
     	<td>CSV</td>
+    	<td>Intermediate: Calculated zonal Data</td>
     	<td></td>
-    	<td></td>
-        <td></td>
+        <td>Yes</td>
     </tr>
     <tr>
     	<td><code>zone.park</code></td>
