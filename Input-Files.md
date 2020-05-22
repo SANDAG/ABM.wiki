@@ -1,5 +1,20 @@
 The table below contains brief descriptions of the input files required to execute the SANDAG travel model. See the [Input Files Data Dictionary](input-files-data-dictionary) appendix for more details on all variables in each input file.
 
+### Input Files Contents
+* <a href="#Land Use">Land Use</a>
+* <a href="#Synthetic Population">Synthetic Population</a>
+* <a href="#Network: Highway">Network: Highway</a>
+* <a href="#Network: Transit">Network: Transit</a>
+* <a href="#Network: Active Transportation">Network: Active Transportation</a>
+* <a href="#Visitor Model">Visitor Model</a>
+* <a href="#Airport Model">Airport Model</a>
+* <a href="#Cross-Border Model">Cross-Border Model</a>
+* <a href="#Special Event Model">Special Event Model</a>
+* <a href="#External Models">External Models</a>
+* <a href="#Commercial Vehicle Model">Commercial Vehicle Model</a>
+* <a href="#Truck Model">Truck Model</a>
+* <a href="#Other">Other</a>
+* <a href="#Intermediate Files">Intermediate Files</a>
 <table>
     <tr>
         <th>File Name</th>
