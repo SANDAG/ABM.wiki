@@ -9,7 +9,7 @@ A travel model scenario consists of both application and data files organized in
 * The **application** directory contains ABM model jar file `sandag_abm.jar` and third-party libraries. 
 * The **bin** directory contains command line batch files to run ABM from DOS, a batch file to set environmental variables, and the stand-alone executables like psexec and pskill.  
 * The **conf** directory contains the model configuration files, Java instructions and properties files, and the Java logging files. 
-* The **emme_project** directory contains the Emme-related data and settings, as well as the scripts to run the model, including highway, transit skims, and assignment, as well as commercial vehicle model, the external model, and the truck model.  
+* The <a href="#emme_project_directory"><strong>emme_project</strong></a> directory contains the Emme-related data and settings, as well as the scripts to run the model, including highway, transit skims, and assignment, as well as commercial vehicle model, the external model, and the truck model.  
 * The **uec** directory contains the [Utility Expression Calculator](utility-expression-calculator) (UEC) files that specify the choice models.  
 * The **input** directory contains the input files required to run the specific scenario. 
 * The **input_truck** directory contains all truck model input files. 
@@ -19,6 +19,7 @@ A travel model scenario consists of both application and data files organized in
 * The **python** directory contains all Python scripts for creating EMFAC2011 and EMFAC2014 input files. 
 * The **report** directory contains the network and matrix results at the end of the model run for processing by the data loader. 
 
+<a id="emme_project_directory"></a>
 ### Emme Project Directory
 
 Prior to a model run, the **emme_project** directory is a template project with a pre-configured Emme database and project settings, but not yet populated with data. This template Emme project, configured for use with the SANDAG model, can be generated using the [init_emme_project.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/init_emme_project.py) script found under the [emme directory](https://github.com/SANDAG/ABM/tree/ABM2_TRUNK/src/main/emme) in the SANDAG ABM github repository. This script can be run from a command line with the Emme libraries installed under python. Use `python init_emme_project.py –h` or `--help` for usage instructions.
@@ -62,17 +63,31 @@ The **input** directory contains the input files required to run the specific sc
 
 ### UEC Directory
 
+*Under normal circumstances, users would not need to edit any of these files.*
+
 The **uec** files are used by the CT-RAMP UEC Java package to both locate input variables and specify utility equations that describe each discrete choice. The input variables and specifications are defined and stored in a Microsoft Excel workbook. The use of Excel enhances the flexibility and transparency of the model system (utility coefficients, model structures, etc.) can be edited via Excel (rather than via difficult to follow text files or source code).  Each UEC workbook (i.e. Excel file) consists of at least two worksheets. One must be the UEC datasheet, which defines the input files used in the utility expressions, including zonal (vector) data and level-of-service "skims" (matrix data). The second, third, fourth, etc. page specifies one or more multinomial or nested logit models via a unique UEC utility sheet. The utility sheet consists of three sections, as follows: 
 
 * The first section specifies the nesting structure of the logit model -- if omitted, a multinomial structure is assumed; 
 * Next, variable names, or tokens, are defined for use in subsequent (moving down rows) utility equations; and, 
 * The final section defines the utility terms, typically a variable and a coefficient for each of the logit model's alternatives.  
-
 The CT-RAMP Java code controls model flow handles output files (e.g., trip tables, tour records), facilitates debugging, and allows for the UECs to access variables stored in memory (e.g., the results from upstream logit models). The UEC solve method returns an array of doubles dimensioned to the number of alternatives specified in the utility sheet. The array contains the sum-product of each of the formulas and coefficients for each alternative, which is the utility for each alternative. This array can then be used with a logit model object to first compute alternative probabilities and then simulate choices.
+
+<a id="hh_matrix"></a>
+### Household Manager and Matrix Manager
+
+Before executing a model run, the travel model requires a Household Manager and a Matrix Manager to be created. In the SANDAG model application, the Matrix Manager resides on the same machine as the main CT-RAMP client process. The Matrix Manager is tasked with managing all of the skim matrices used by the choice models. When a skim is needed, a request is made to the Matrix Manager, which then reads the required skim from disk and stores it in memory. Once in memory, each matrix is available to any other JPPF node process that may need it.
+
+The Household Manager is tasked with managing the simulated households, as well as each simulated person in each simulated household. The Household Manager provides the JPPF nodes with information regarding the households for which the JPPF nodes are applying choice models and stores the resulting information computed by the JPPF nodes. To help keep run time down, the synthetic population is read from disk and stored in memory at the beginning of the application and then continuously updated as choice models are completed and iterations are performed. When the last iteration is complete, the necessary information is written to disk.
+
+Both the Household Manager and Matrix Manager have substantial memory footprints.
 
 ## Setup
 
+The following sections describes how to set up and configure the SANDAG travel model prior to running it.
+
 ### Step 1: Create Networks
+
+Follow the steps below to create a new network:
 
 1. Navigate to `T:\ABM\release\version_14xxxx\dist` and click on `createStudyAndScenario.exe`
 2. Click *Yes* and fill in the new study location and where to copy initial networks from.
@@ -91,7 +106,7 @@ The CT-RAMP Java code controls model flow handles output files (e.g., trip table
 
 ### Step 2: Create Scenario Folder
 
-Follow the steps below to create a model scenario folder using a SANDAG’s tool:
+Follow the steps below to create a model scenario folder using SANDAG’s tool:
 
 1. Check for an open server using the DOS tool mascot-abm.
 2. Log into server
@@ -107,7 +122,9 @@ Follow the steps below to create a model scenario folder using a SANDAG’s tool
 
 ### Step 3: Configure the CT-RAMP and JPPF Services
 
-As described previously, to execute a model run, the files controlling the CT-RAMP and JPPF services must be configured. [System Design](system-design) provides a broad overview of these services. When executing the travel model, the user first executes the `bin/runMtxMgr.cmd` file which sets the project drive, directory, kills existing java processes, and specifies the location of the **conf** directory and the `sandag_abm.jar` file. The `runDriver.cmd` file sets the java driver properties.
+*If Maven was set up correctly, users do not need to edit any of the files mentioned in this subsection.*
+
+As described previously, to execute a model run, the files controlling the CT-RAMP and JPPF services must be configured. The <a href="#hh_matrix">Household Manager and Matrix Manager</a> section provides a broad overview of these services. When executing the travel model, the user first executes the `bin/runMtxMgr.cmd` file which sets the project drive, directory, kills existing java processes, and specifies the location of the **conf** directory and the `sandag_abm.jar` file. The `runDriver.cmd` file sets the java driver properties.
 
 The [StartHHandNodes.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/StartHHAndNodes.cmd) file kills all java processes currently running, starts the household manager ([runHHMgr.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runHhMgr.cmd)) and specifies the nodes to be used for the model run ([runSandag01.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runSandag01.cmd), [runSandag02.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runSandag02.cmd), [runSandag03.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runSandag03.cmd)). The `sandag_abm.properties` file specifies the location of all the inputs, outputs, UEC files, and other tokens that need to be set. It also specifies which model components to run.
 
@@ -142,9 +159,6 @@ After preparing the computing environment by setting paths, the `runSandagXX.cmd
 
 Most of the JPPF-related configuration parameters have been optimized for the SANDAG travel model application and, as such, need not be modified. There are, however, a handful of parameters described in the table below that may need to be modified to meet the specifications of the computing environment upon which the model is being executed. Each of the files listed below can be found in the **conf** directory.
 
-<!--
-    html was used to create this table given cell merging was required and markdown does not support such functionality 
--->
 <table>
 	<tr>
 		<th>File Name</th>
@@ -180,6 +194,8 @@ Most of the JPPF-related configuration parameters have been optimized for the SA
 	</tr>
 </table>
 
-The final configuration file that needs to be edited prior to executing a model run is the `sandag_abm.properties` file located in **conf**. This file serves as the general control module for the entire model application. Descriptions of the properties can be found in [Properties File](properties-files).
+The final configuration file that needs to be edited prior to executing a model run is the `sandag_abm.properties` file located in **conf**. This file serves as the general control module for the entire model application. Descriptions of the properties can be found in [Properties File](properties-file).
 
 <a href="#top">Go To Top</a>
+
+[Next Section: Input Files](input-files)

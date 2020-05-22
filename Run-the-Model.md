@@ -74,7 +74,7 @@ An additional step RunEMFAC2011 needs to be run from DOD command line to create 
 
 ![](basic-model-design.png)
 
-## ERUN Only CT-RAMP Components
+## Run Only CT-RAMP Components
 
 The CT-RAMP model components can be run without Emme if the highway and transit skims have already been created. This method of running the model is useful for calibrating certain components of the model. It can be run for any iteration, and at any sample rate. It is useful to run these models at a sample rate of 20 to 25% for calibration since the model runs for only one to two hours.
 
@@ -86,3 +86,5 @@ Prior to executing the CT-RAMP model, the user must call these **DOS** commands 
 * Finally with the Household Manager, Matrix Manager, and JPPF Driver started and standing by on the main machine and JPPF nodes standing by on each of the satellite machines, the travel model can be executed by typing this after the prompt: `runSandagAbm_SDRM.cmd<<<<drive letter:>><<space>> <<path of scenario directory>><<sample rate>><<space>><<iteration>> Example: runSandagAbm_SDRM.cmd d: /projects/sandag/series12/base2008_5_period 0.25 1` (Note the forward slashes for running the model)
 
 <a href="#top">Go To Top</a>
+
+[Next Section: Output Files](output-files)
