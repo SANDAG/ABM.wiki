@@ -1,4 +1,6 @@
-This section provides provides an overview of model components.
+This section provides an overview of the model components.
+
+## Model Frameworks
 
 The model is implemented using two frameworks:
 
@@ -6,6 +8,8 @@ The model is implemented using two frameworks:
 2. The CT-RAMP family of activity-based models in Java 
 
 The main interchange between these two frameworks are skim and demand matrices stored in OMX files. The model is operated and controlled from Emme using the *Master run* tool.
+
+## Traffic and Transit Databases
 
 There are two different zone systems used in the Emme models: one for traffic and one for transit. The traffic assignment demand and skims are based on 4,996 Traffic Analysis Zones (TAZ) and the transit assignment demand and skims are based on 1,766 (for the base 2012 year) Transit Access Points (TAP). The number and location of TAPs can change in different networks. The zone systems and corresponding network and matrices are maintained in two distinct Emme databases.
 
