@@ -746,7 +746,6 @@ The table below contains brief descriptions of the input files required to execu
     	<td>Transportation Modelers</td>
         <td></td>
     </tr>
-
     <tr>
     	<td><code>TH.csv</code></td>
     	<td>Commercial vehicle model parameters file transport and handling (TH) industry</td>
