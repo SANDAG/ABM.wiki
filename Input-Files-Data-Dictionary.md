@@ -653,7 +653,7 @@ The table below contains brief descriptions of the input files (under the **inpu
 		<td>HINCCAT1</td>
 		<td>
 			Household income category:<br>
-			<$30k<br>
+			&lt;$30k<br>
 			$30-60k<br>
 			$60-100k<br>
 			$100-150k<br>
