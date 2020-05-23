@@ -1,10 +1,10 @@
 ## User Guide
 
 * [Model Overview](home)
-* [Computing Environment](computing-environment)
-* [Setup and Configuration](setup-and-configuration)
-* [System Design](system-design)
-* [Reporting Framework](reporting-framework)
+* Model Setup
+  * [Computing Environment](computing-environment)
+  * [Setup and Configuration](setup-and-configuration)
+  * [System Design](system-design)
 * [Run the Model](run-the-model)
 * [Input Files](input-files)
 * [Main Properties File](properties-file)
