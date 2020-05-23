@@ -2,13 +2,13 @@
 
 * [Model Overview](home)
 * [Computing Environment](computing-environment)
-* [System Design](system-design)
 * [Setup and Configuration](setup-and-configuration)
-* [Input Files](input-files)
-* [Properties File](properties-file)
-* [Run the Model](run-the-model)
-* [Output Files](output-files)
+* [System Design](system-design)
 * [Reporting Framework](reporting-framework)
+* [Run the Model](run-the-model)
+* [Input Files](input-files)
+* [Main Properties File](properties-file)
+* [Output Files](output-files)
 
 ## Appendices
 
