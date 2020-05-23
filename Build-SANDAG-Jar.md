@@ -108,6 +108,6 @@ Set environment variable to python install - python 2.7.15
 	   - User settings must be already set to settings.xml under your local user directory
 	   - Click "Run"
 
-This should results in a successful build. The build files are stored here: {project_directory}\target\SANDAG CT-RAMP Activity Based Model\version_14_2_0
+ - This should results in a successful build. The build files are stored here: {project_directory}\target\SANDAG CT-RAMP Activity Based Model\version_14_2_0
 
 If build fails, contact Wu.Sun@sandag.org for support.
