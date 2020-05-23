@@ -5,6 +5,7 @@
 * Model Setup
   * [Computing Environment](computing-environment)
   * [Setup and Configuration](setup-and-configuration)
+  * [Scenario Directory](Scenario-Directory)
 * [Run the Model](run-the-model)
 * Data Dictionary
   * [Main Properties File](properties-file)
