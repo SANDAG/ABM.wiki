@@ -67,12 +67,3 @@ The **uec** files are used by the CT-RAMP UEC Java package to both locate input 
 * Next, variable names, or tokens, are defined for use in subsequent (moving down rows) utility equations; and, 
 * The final section defines the utility terms, typically a variable and a coefficient for each of the logit model's alternatives.  
 The CT-RAMP Java code controls model flow handles output files (e.g., trip tables, tour records), facilitates debugging, and allows for the UECs to access variables stored in memory (e.g., the results from upstream logit models). The UEC solve method returns an array of doubles dimensioned to the number of alternatives specified in the utility sheet. The array contains the sum-product of each of the formulas and coefficients for each alternative, which is the utility for each alternative. This array can then be used with a logit model object to first compute alternative probabilities and then simulate choices.
-
-<a id="hh_matrix"></a>
-### Household Manager and Matrix Manager
-
-Before executing a model run, the travel model requires a Household Manager and a Matrix Manager to be created. In the SANDAG model application, the Matrix Manager resides on the same machine as the main CT-RAMP client process. The Matrix Manager is tasked with managing all of the skim matrices used by the choice models. When a skim is needed, a request is made to the Matrix Manager, which then reads the required skim from disk and stores it in memory. Once in memory, each matrix is available to any other JPPF node process that may need it.
-
-The Household Manager is tasked with managing the simulated households, as well as each simulated person in each simulated household. The Household Manager provides the JPPF nodes with information regarding the households for which the JPPF nodes are applying choice models and stores the resulting information computed by the JPPF nodes. To help keep run time down, the synthetic population is read from disk and stored in memory at the beginning of the application and then continuously updated as choice models are completed and iterations are performed. When the last iteration is complete, the necessary information is written to disk.
-
-Both the Household Manager and Matrix Manager have substantial memory footprints.
