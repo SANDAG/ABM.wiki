@@ -1,10 +1,10 @@
 ## User Guide
 
 * [Model Overview](home)
+* [System Design](system-design)
 * Model Setup
   * [Computing Environment](computing-environment)
   * [Setup and Configuration](setup-and-configuration)
-  * [System Design](system-design)
 * [Run the Model](run-the-model)
 * Data Dictionary
   * [Main Properties File](properties-file)
