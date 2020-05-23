@@ -1,25 +1,12 @@
-This section provides an overview of the model components.
-
-## Model Frameworks
-
-The model is implemented using two frameworks:
+This section provides an overview of the model components. The model is implemented using three frameworks:
 
 1. Assignments and aggregate demand model components implemented using Python and Emme
 2. The CT-RAMP family of activity-based models in Java 
+3. Reporting framework in SQL
 
-The main interchange between these two frameworks are skim and demand matrices stored in OMX files. The model is operated and controlled from Emme using the *Master run* tool.
+The main interchange between these frameworks are skim and demand matrices stored in OMX files. The model is operated and controlled from Emme using the *Master run* tool.
 
-## Traffic and Transit Databases
-
-There are two different zone systems used in the Emme models: one for traffic and one for transit. The traffic assignment demand and skims are based on 4,996 Traffic Analysis Zones (TAZ) and the transit assignment demand and skims are based on 1,766 (for the base 2012 year) Transit Access Points (TAP). The number and location of TAPs can change in different networks. The zone systems and corresponding network and matrices are maintained in two distinct Emme databases.
-
-The main Emme database (located under the **Database** directory) contains the combined traffic and transit networks, TAZ system, traffic demand and skim matrices as well as the traffic result scenarios. The second transit Emme database (located under the **Database_transit** directory) contains the TAP zone system with the transit demand, skim matrices and transit result scenarios. Additional information on the file system setup can be found in [Setup and Configuration](setup-and-configuration).
-
-![](wiki_images/emmebanks_scenarios.PNG)
-
-The first base scenario (*Scenario 100*) contains the imported data from the E00 (and associated) files with all inputs for all time periods. These files are generated from the TCOVED network manager. To contain the results for each of the five time period assignments, the base scenario is copied to five additional scenarios. The base database may contain an extra *Scenario 1: Empty scenario*, which is part of the template Emme project, but can be deleted after the model run.
-
-## Model Description
+## Model System
 
 The SANDAG travel demand model imports network details from ArcInfo Interchange Files (.E00) (for the nodes and links), text (.csv) and data (.dbf) files (for the transit routes, turn restrictions and other network attributes). A base Emme scenario is created from the merged traffic and transit data, with attributes for all time periods. The main zone system corresponds to the TAZs for the traffic assignment; while the TAPs for the transit assignment are applied in a separate transit assignment database.
 
@@ -36,6 +23,15 @@ Once the skims are complete, the CT-RAMP simulation models are initiated which i
 The aggregate commercial vehicle, truck, external-internal and external-external models are then run. Note only the first of these is run every iteration, while the final three are only run for the initial iteration (this is an adopted methodology to optimize runtime which was carried over from the previous implementation). These models operate directly on the Emme database, using the saved skims from the assignments and saving the demand matrices within the database. After the demand models are all completed, the demands from the disaggregate models are imported from OMX and summed up by mode and time-of-day, along with the commercial vehicle, external-internal and external-external auto demands for the next iteration of assignments and skims. 
 
 The demand model components are run for three iterations, with the traffic and transit assignments run four times. After the model run is completed, the assignment (network) results, skims and demands are exported to OMX and CSV files for later import into a database for reporting services.
+
+## Emme Databank (Traffic and Transit Databases)
+There are two different zone systems used in the Emme models: one for traffic and one for transit. The traffic assignment demand and skims are based on 4,996 Traffic Analysis Zones (TAZ) and the transit assignment demand and skims are based on 1,766 (for the base 2012 year) Transit Access Points (TAP). The number and location of TAPs can change in different networks. The zone systems and corresponding network and matrices are maintained in two distinct Emme databases.
+
+The main Emme database (located under the **Database** directory) contains the combined traffic and transit networks, TAZ system, traffic demand and skim matrices as well as the traffic result scenarios. The second transit Emme database (located under the **Database_transit** directory) contains the TAP zone system with the transit demand, skim matrices and transit result scenarios. Additional information on the file system setup can be found in [Setup and Configuration](setup-and-configuration).
+
+![](wiki_images/emmebanks_scenarios.PNG)
+
+The first base scenario (*Scenario 100*) contains the imported data from the E00 (and associated) files with all inputs for all time periods. These files are generated from the TCOVED network manager. To contain the results for each of the five time period assignments, the base scenario is copied to five additional scenarios. The base database may contain an extra *Scenario 1: Empty scenario*, which is part of the template Emme project, but can be deleted after the model run.
 
 ## Reporting Framework
 This section describes how to access model outputs with SQL as well as the model's integration with greenhouse gas emission analysis.
