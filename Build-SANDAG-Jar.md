@@ -1,4 +1,4 @@
-This section describes the process to build SANDAG jar file (sandag_abm.jar). The section is divided in the following sub-sections: 
+This section describes the process to build SANDAG jar file (sandag_abm.jar) and is divided in the following sub-sections: 
 
 * <a href="#software-requirements">Software Requirements</a>
 * <a href="#environment-variables">Environment Variables</a>
