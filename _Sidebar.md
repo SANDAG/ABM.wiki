@@ -6,9 +6,10 @@
   * [Setup and Configuration](setup-and-configuration)
   * [System Design](system-design)
 * [Run the Model](run-the-model)
-* [Input Files](input-files)
-* [Main Properties File](properties-file)
-* [Output Files](output-files)
+* Data Dictionary
+  * [Main Properties File](properties-file)
+  * [Input Files](input-files)
+  * [Output Files](output-files)
 
 ## Appendices
 
