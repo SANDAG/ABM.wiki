@@ -1,8 +1,8 @@
+This section describes instructions to build SANDAG jar file (sandag_abm.jar). The content is divided in the following sub-sections: 
 
 * <a href="#software-requirements">Software Requirements</a>
 * <a href="#environment-variables">Environment Variables</a>
 * <a href="#build-jar">Build Jar</a>
-
 
 # Software Requirements
 
@@ -98,7 +98,7 @@ set environment variable to this python install - python 2.7.15
 	 - Click "Finish"
 	 - Bring you back to Properties window. Click "Apply and Close"
  - Build a Maven Project
-   - connect to SANDAG VPN (required to download Maven dependencies). TODO: create settings.xml under user account and provide that during build. use credentials provided by Wu. Also, ask Joel how he has his file setup. 
+   - connect to SANDAG VPN (required to download Maven dependencies). 
    - Right click on the maven project under package explorer
    - Choose Run As --> 4 Maven build... (sometimes it is 5 Maven build...)
    - Under the "Edit Configuration" window 
@@ -111,10 +111,10 @@ set environment variable to this python install - python 2.7.15
 	   - Base Directory must be already set to your project
 	   - User settings must be already set to settings.xml under your local user directory
 	   - Click "Run"
-  - This should results in a successful build
-  - If build fails, contact Wu.Sun@sandag.org
+This should results in a successful build. If build fails contact Wu.Sun@sandag.org for support.
 
-- The build files are stored here: {project_directory}\target\SANDAG CT-RAMP Activity Based Model\version_14_2_0
-- When recent changes are pulled from Git
+The build files are stored here: {project_directory}\target\SANDAG CT-RAMP Activity Based Model\version_14_2_0
+
+When recent changes are pulled from Git
   - Right click on the project --> Compare with --> HEAD revision
   - Build the project using steps in "Build A Maven Project"
