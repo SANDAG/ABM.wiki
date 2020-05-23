@@ -1,5 +1,10 @@
 
-# SOFTWARE REQUIREMENTS
+* <a href="#software-requirements">Software Requirements</a>
+* <a href="#environment-variables">Environment Variables</a>
+* <a href="#build-jar">Build Jar</a>
+
+
+# Software Requirements
 
 ## Eclipse
 - go to https://www.eclipse.org/downloads/ and download Eclipse 2019-06
@@ -50,7 +55,7 @@
 - Download installer for windows
 - To install, double click on the installer and follow instructions
 
-# ENVIRONMENT VARIABLES
+# Environment Variables
 
 set environment variable to this python install - python 2.7.15
 - Open system properties --> Advanced System Settings --> Environment variables.. --> Select PATH under "System Variables" --> Click Edit and add your python installation path at the end of it, ex. C:\Program Files\Python27
@@ -63,7 +68,7 @@ set environment variable to this python install - python 2.7.15
   - Click OK on all windows
 
  
-# BUILD JAR
+# Build Jar
 - Create a Local Git Repository
   - Download SANDAG GitHub repository from here: https://github.com/SANDAG/ABM
   - you can use git and tortoise git and clone the directory to your local machine
