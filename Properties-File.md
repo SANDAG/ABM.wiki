@@ -6,7 +6,7 @@ The SANDAG AB model system is controlled by a properties file, [sandag_abm.prope
 * <a href="#logging_properties">Logging Properties</a>
 * <a href="#path_properties">Path Properties</a>
 * <a href="#scenario_properties">Scenario Properties</a>
-* <a href="#emerging_mobility">Emerging Mobility Section</a>
+* Emerging Mobility
     * <a href="#av_mobility">AV Mobility Scenario Parameters</a>
     * <a href="#taxi_tnc_cost">Taxi and TNC Cost and Wait Time Parameters</a>
     * <a href="#taxi_tnc_conv_factors">Taxi and TNC Vehicle Trip Conversion Factors</a>
