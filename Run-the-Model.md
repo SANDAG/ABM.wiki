@@ -6,13 +6,13 @@ One can run though the entire model stream from the CT-RAMP java-based models th
 
 The SANDAG travel demand model is executed via the **Master run** tool, which can be run from **Emme Modeller**. To access the **Master run** tool, start from a project configured as described under [Setup and Configuration](setup-and-configuration).
 
-1. Open **Emme Desktop** using the `emme_project/emme_project.emp` file. Double click on the file, see figure below.
+1. Open **Emme Desktop** using the `emme_project/start_emme_with_virtualenv.bat` file. Double click on the file, see figure below.
 
-![](wiki_images/emme_project_emp.jpg)
+![](wiki_images/start_emme.png)
 
 2. Highlight *Scen. 100 (-- --): Empty Scenario* and click *OK*.
 3. Open the **Emme Modeller** window, from the ![](wiki_images/emme_modeller_icon.png) icon in the toolbar, or from the menu under Tools -> Modeller. If the icon is greyed out, it’s likely due to unsuccessful creation of emmp_project due to invalid Emme license.
-4. From the **Modeller** window, open the SANDAG toolbox in the left-hand pane, and double-click on the **Master run** tool as shown in the figure below.
+4. From the **Modeller** window, click on *SANDAG toolbox* in the left-hand pane, and double-click on the **Master run** tool as shown in the figure below.
 
 ![](wiki_images/emme_modeller_window.png)
 
@@ -70,9 +70,9 @@ The Logbook provides a real time, automated documentation of the model execution
 * Export output data to csv files 
 * Send data loading request using `DataLoadRequest.bat` to load flat output files into SQL database.
 
-An additional step RunEMFAC2011 needs to be run from DOD command line to create EMFAC2011 input files. This step is not included as part of the standard model flow as it relies on a successful loading of output files in the database.
+An additional step RunEMFAC2017 needs to be run from DOD command line to create EMFAC2017 input files. This step is not included as part of the standard model flow as it relies on a successful loading of output files in the database.
 
-![](basic-model-design.png)
+![](basic_model_design.png)
 
 ## Run Only CT-RAMP Components
 

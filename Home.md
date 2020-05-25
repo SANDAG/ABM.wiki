@@ -14,7 +14,8 @@ In addition to the CT-RAMP resident travel model, a number of other model compon
 * An external-internal travel model covering non-resident travel into and out of San Diego made by non-Mexican residents
 * An external-external travel model covering travel through the San Diego region.
 * A Mexican resident (cross border) travel model covering travel into, out of, and within San Diego County made by Mexican residents
-* An airport model covering trips made to and from San Diego airport
+* An airport model covering trips made to and from the San Diego (SAN) airport 
+* An airport model covering trips made to and from the Cross-Border Xpress (CBX) airport terminal 
 * A visitor model covering trips made within San Diego County by overnight visitors
 * A special event model, covering trips made to and from special events
 

@@ -2867,7 +2867,8 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 
 <table>
 	<tr>
-		<th>No.</th>
+		<th>Column Number(s)</th>
+		<th>Column Name(s)</th>
 		<th>Description</th>
 		<th>Model Utilization</th>
 		<th>Attraction Size Variable</th>
@@ -2876,6 +2877,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>1</td>
+		<td>NONMAN_AUTO</td>
 		<td>Access to non-mandatory attractions by SOV in off-peak</td>
 		<td>Car ownership</td>
 		<td>Total weighted employment for all purposes </td>
@@ -2884,6 +2886,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>2</td>
+		<td>NONMAN_TRANSIT</td>
 		<td>Access to non-mandatory attractions by transit in off peak</td>
 		<td>Car ownership</td>
 		<td>Total weighted employment for all purposes </td>
@@ -2892,6 +2895,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>3</td>
+		<td>NONMAN_NONMOTOR</td>
 		<td>Access to non-mandatory attractions by walk</td>
 		<td>Car ownership</td>
 		<td>Total weighted employment for all purposes </td>
@@ -2900,6 +2904,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>4-6</td>
+		<td>NONMAN_SOV_0, NONMAN_SOV_1, NONMAN_SOV_2</td>
 		<td>Access to non-mandatory attractions by all modes except HOV</td>
 		<td>CDAP</td>
 		<td>Total weighted employment for all purposes </td>
@@ -2908,6 +2913,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>7-9</td>
+		<td>NONMAN_HOV_0, NONMAN_HOV_1, NONMAN_HOV_2</td>
 		<td>Access to non-mandatory attractions by all modes except SOV</td>
 		<td>CDAP</td>
 		<td>Total weighted employment for all purposes </td>
@@ -2916,6 +2922,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>10-12</td>
+		<td>SHOP_HOV_0, SHOP_HOV_1, SHOP_HOV_2</td>
 		<td>Access to shopping attractions by all modes except SOV </td>
 		<td>Joint tour frequency</td>
 		<td>Weighted employment for shopping</td>
@@ -2924,6 +2931,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>13-15</td>
+		<td>MAINT_HOV_0, MAINT_HOV_1, MAINT_HOV_2</td>
 		<td>Access to maintenance attractions by all modes except SOV</td>
 		<td>Joint tour frequency</td>
 		<td>Weighted employment for maintenance</td>
@@ -2932,6 +2940,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>16-18</td>
+		<td>EAT_HOV_0, EAT_HOV_1, EAT_HOV_2</td>
 		<td>Access to eating-out attractions by all modes except SOV</td>
 		<td>Joint tour frequency</td>
 		<td>Weighted employment for eating out</td>
@@ -2940,6 +2949,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>19-21</td>
+		<td>VISIT_HOV_0, VISIT_HOV_1, VISIT_HOV_0</td>
 		<td>Access to visiting attractions by all modes except SOV</td>
 		<td>Joint tour frequency</td>
 		<td>Total households</td>
@@ -2948,6 +2958,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>22-24</td>
+		<td>DISCR_HOV_0, DISCR_HOV_1, DESCR</td>
 		<td>Access to discretionary attractions by all modes except SOV</td>
 		<td>Joint tour frequency</td>
 		<td>Weighted employment for discretionary</td>
@@ -2956,6 +2967,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>25-27</td>
+		<td>ESCORT_HOV_0, ESCORT_HOV_1, ESCORT_HOV_2</td>
 		<td>Access to escorting attractions by all modes except SOV</td>
 		<td>Allocated tour frequency</td>
 		<td>Total households</td>
@@ -2964,6 +2976,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>28-30</td>
+		<td>SHOP_SOV_0, SHOP_SOV_1, SHOP_SOV_2</td>
 		<td>Access to shopping attractions by all modes except HOV </td>
 		<td>Allocated tour frequency</td>
 		<td>Weighted employment for shopping</td>
@@ -2972,6 +2985,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>31-33</td>
+		<td>MAINT_SOV_0, MAINT_SOV_1, MAINT_SOV_2</td>
 		<td>Access to maintenance attractions by all modes except HOV</td>
 		<td>Allocated tour frequency</td>
 		<td>Weighted employment for maintenance</td>
@@ -2980,6 +2994,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>34-36</td>
+		<td>EAT_SOV_0, EAT_SOV_1, EAT_SOV_2</td>
 		<td>Access to eating-out attractions by all modes except HOV</td>
 		<td>Individual tour frequency</td>
 		<td>Weighted employment for eating out</td>
@@ -2988,6 +3003,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>36-39</td>
+		<td>VISIT_SOV_0, VISIT_SOV_1, VISIT_SOV_2</td>
 		<td>Access to visiting attractions by all modes except HOV</td>
 		<td>Individual tour frequency</td>
 		<td>Total households</td>
@@ -2996,6 +3012,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>40-41</td>
+		<td>DISCR_SOV_0, DISCR_SOV_1, DISCR_SOV_2</td>
 		<td>Access to discretionary attractions by all modes except HOV</td>
 		<td>Individual tour frequency</td>
 		<td>Weighted employment for discretionary</td>
@@ -3004,6 +3021,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>43-44</td>
+		<td>ATWORK_SOV_0, ATWORK_SOV_2</td>
 		<td>Access to at-work attractions by all modes except HOV</td>
 		<td>Individual sub-tour frequency</td>
 		<td>Weighted employment for at work</td>
@@ -3012,6 +3030,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>45</td>
+		<td>TOTAL_EMP</td>
 		<td>Access to all attractions by all modes of transport in the peak</td>
 		<td>Work location, CDAP</td>
 		<td>Total weighted employment for all purposes </td>
@@ -3020,6 +3039,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>46</td>
+		<td>ATWORK_NM</td>
 		<td>Access to at-work attractions by walk</td>
 		<td>Individual sub-tour frequency</td>
 		<td>Weighted employment for at work</td>
@@ -3028,6 +3048,7 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>47</td>
+		<td>ALL_HHS_TRANSIT</td>
 		<td>Access to all households by all modes of transport in the peak</td>
 		<td>Not currently used</td>
 		<td>Total weighted households for all purposes </td>
@@ -3036,7 +3057,15 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
 	</tr>
 	<tr>
 		<td>48</td>
-		<td>MGRA id</td>
+		<td>NONMAN_MAAS</td>
+		<td>Access to non-mandatory attractions by MAAS in off-peak</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>49</td>
+		<td>MGRA</td>
 		<td></td>
 		<td></td>
 		<td></td>

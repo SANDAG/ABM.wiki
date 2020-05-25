@@ -8,7 +8,7 @@ Follow the steps below to create a new network:
 2. Click *Yes* and fill in the new study location and where to copy initial networks from.
 3. Click *Create*.
 4. If you want the latest TCOV, run `copytcovnew 14` in your new **covs** directory from an arcinfo server (if you will be making changes to networks that you want carried forth for all future modeling, edit `master tcov` first and run `postarc`).
-5. If there are any base AT network changes, please see Data Solutions group to scope out the edits needed. 
+5. If there are any base AT network changes, please see Data Solutions (DS) group to scope out the edits needed. 
 6. Make any necessary changes to highway and transit network in local `tcov`, `hwyproj.prn`, `hwyproj.col`, `headways` files, etc.
 7. Address any unique tolling, capacity, transit fare policies, etc that can be done pre-network generation (ie. `Special_fares.txt`, `timexfer` files).
 8. Run `tchc` and `tctr` amls (or specialty amls) to build highway and transit networks.
@@ -16,7 +16,7 @@ Follow the steps below to create a new network:
 10. Timed Transfer files must match transit network for routes, configurations, and time periods. If any of those changed for Coaster or routes connecting to Coaster, the time `xfer` files must be changed too. 
 11. `Special_fares.txt` must be updated if Coaster configuration changed. Change configuration IDs and, if necessary, the station names at the mid-point (usually around Sorrento Valley station).
 12. Check networks, emphasizing any areas that have changed.
-13. If base AT network changed, wait for DS group to finish changes and add to local `AT_files/bike_editing_sr14.gdb` and re-create centroid connectors. If any TAPs were added, deleted, or changed locations from the time the last AT shapefiles were created, re-create the AT network by following steps outlined in `T:\ABM\docs\final\Active Transportation Network Quick Guide.docx`.
+13. If base AT network changed, wait for DS group to finish changes and add to local `AT_files/bike_editing_sr14.gdb` and re-create centroid connectors. If any TAPs were added, deleted, or changed locations from the time the last AT shapefiles were created, re-create the AT network by following steps outlined in the [Active Transportation Network Quick Guide](files/active_transportation_network_quick_guide.pdf).
 14. If highway, transit, and AT networks and supporting files are built and look good proceed to running the model steps. 
 
 ### Step 2: Create Scenario Folder
@@ -39,7 +39,7 @@ Follow the steps below to create a model scenario folder using SANDAG’s tool:
 
 *If Maven was set up correctly, users do not need to edit any of the files mentioned in this subsection.*
 
-As described previously, to execute a model run, the files controlling the CT-RAMP and JPPF services must be configured. The [Household Manager and Matrix Manager](Household-Manager-and-Matrix-Manager) section provides a broad overview of these services. When executing the travel model, the user first executes the `bin/runMtxMgr.cmd` file which sets the project drive, directory, kills existing java processes, and specifies the location of the **conf** directory and the `sandag_abm.jar` file. The `runDriver.cmd` file sets the java driver properties.
+To execute a model run, the files controlling the CT-RAMP and [JPPF](https://www.jppf.org/ "JPPF Homepage") services must be configured. The [Household Manager and Matrix Manager](Household-Manager-and-Matrix-Manager) section provides a broad overview of these services. When executing the travel model, the user first executes the `bin/runMtxMgr.cmd` file which sets the project drive, directory, kills existing java processes, and specifies the location of the **conf** directory and the `sandag_abm.jar` file. The `runDriver.cmd` file sets the java driver properties.
 
 The [StartHHandNodes.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/StartHHAndNodes.cmd) file kills all java processes currently running, starts the household manager ([runHHMgr.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runHhMgr.cmd)) and specifies the nodes to be used for the model run ([runSandag01.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runSandag01.cmd), [runSandag02.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runSandag02.cmd), [runSandag03.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runSandag03.cmd)). The `sandag_abm.properties` file specifies the location of all the inputs, outputs, UEC files, and other tokens that need to be set. It also specifies which model components to run.
 

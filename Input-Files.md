@@ -48,13 +48,6 @@ The table below contains brief descriptions of the input files required to execu
         <td></td>
     </tr>
     <tr>
-        <td><code>externalZones.xls</code></td>
-        <td>List of external LUZs</td>
-        <td>Excel File</td>
-        <td>Land Use Modelers</td>
-        <td></td>
-    </tr>
-    <tr>
 	<td colspan="5"><a id="Synthetic Population"><b>Synthetic Population</b></a></td>
     </tr>
     <tr>
@@ -164,9 +157,9 @@ The table below contains brief descriptions of the input files required to execu
         <td>Yes</td>
     </tr>
     <tr>
-        <td><code>MODE5TOD.dbf</code></td>
+        <td><code>mode5tod.csv</code></td>
         <td>Transit mode parameters table</td>
-        <td>DBF</td>
+        <td>CSV</td>
         <td>Transportation Modelers</td>
         <td>Yes</td>
     </tr>
@@ -178,8 +171,8 @@ The table below contains brief descriptions of the input files required to execu
         <td>Yes</td>
     </tr>
     <tr>
-        <td><code>timexfer.csv</code></td>
-        <td>Transit timed transfers between routes table</td>
+        <td><code>timexfer_XX.csv</code></td>
+        <td>Transit timed transfers between routes table; XX is the TOD (EA, AM, MD, PM, and EV)</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
         <td>Yes</td>
@@ -189,7 +182,7 @@ The table below contains brief descriptions of the input files required to execu
         <td>Fares to coaster</td>
         <td>Text File</td>
         <td>Transportation Modelers</td>
-        <td>No</td>
+        <td></td>
     </tr>
     <tr>
     	<td><code>passes.csv</code></td>
@@ -452,14 +445,14 @@ The table below contains brief descriptions of the input files required to execu
 	<td colspan="5"><a id="External Models"><b>External Models</b> (<i>Derived from SCAG survey</i>)</a></td>
     </tr>
     <tr>
-        <td><code>externalExternalTrips.csv</code><br> (<i>raw inputs have these by year</i>)</td>
+        <td><code>externalExternalTripsByYear.csv</code><br> (<i>raw inputs have these by year</i>)</td>
         <td>External origin-destination station trip matrix</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-        <td><code>externalInternalControlTotals.csv</code><br> (<i>raw inputs have these by year</i>)</td>
+        <td><code>externalInternalControlTotalsByYear.csv</code><br> (<i>raw inputs have these by year</i>)</td>
         <td>External Internal station control totals read by GISDK</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
@@ -678,20 +671,6 @@ The table below contains brief descriptions of the input files required to execu
     	<td>TAZ terminal times</td>
     	<td>Space Delimited Text File</td>
     	<td>Transportation Modelers</td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td><code>zone.park</code></td>
-    	<td>Parking area type for a zone</td>
-    	<td>Text File</td>
-    	<td>Transportation Modelers</td>
-        <td></td>
-    </tr>
-    <tr>
-    	<td><code>EmfacToSandagVehcode.csv</code></td>
-    	<td></td>
-    	<td>CSV</td>
-    	<td></td>
         <td></td>
     </tr>
     <tr>

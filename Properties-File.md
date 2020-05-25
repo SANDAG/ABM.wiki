@@ -217,6 +217,12 @@ The SANDAG AB model system is controlled by a properties file, [sandag_abm.prope
         <td>Skip external-internal model</td>
     </tr>
     <tr>
+        <td>RunModel.skipExternalExternal</td>
+        <td>Boolean</td>
+        <td>true, true, true</td>
+        <td></td>
+    </tr>
+    <tr>
         <td>RunModel.skipTruck </td>
         <td>Boolean</td>
         <td>false, false, false</td>
@@ -5001,12 +5007,6 @@ The SANDAG AB model system is controlled by a properties file, [sandag_abm.prope
         <td>String</td>
         <td>SDABM</td>
         <td>specify current (build) scenario label in the visualizer</td>
-    </tr>
-    <tr>
-        <td>RunModel.skipExternalExternal</td>
-        <td>Boolean</td>
-        <td>true, true, true</td>
-        <td></td>
     </tr>
 </table>
 
