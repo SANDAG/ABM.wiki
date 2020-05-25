@@ -1,4 +1,9 @@
-This section provides instructions for executing the travel model. For a description of the underlying computing environment, see [Computing Environment](computing-environment); for a general description of the underlying system design, see [System Design](system-design); for a description of the configuration files likely needing to be modified before executing the model, see [Setup and Configuration](setup-and-configuration). 
+This section provides instructions for executing the travel model and is composed of the following sub-sections: 
+
+* <a href="#execute-entire-model-stream-via-emme">Execute Entire Model Stream via Emme</a>
+* <a href="#run-only-ct-ramp-components">Run Only CT-RAMP Components</a>
+
+For a description of the underlying computing environment, see [Computing Environment](computing-environment); for a general description of the underlying system design, see [System Design](system-design); for a description of the configuration files likely needing to be modified before executing the model, see [Setup and Configuration](setup-and-configuration). 
 
 ## Execute Entire Model Stream via Emme
 
@@ -72,7 +77,7 @@ The Logbook provides a real time, automated documentation of the model execution
 
 An additional step RunEMFAC2017 needs to be run from DOD command line to create EMFAC2017 input files. This step is not included as part of the standard model flow as it relies on a successful loading of output files in the database.
 
-![](basic_model_design.png)
+![](wiki_images/basic_model_design.png)
 
 ## Run Only CT-RAMP Components
 
