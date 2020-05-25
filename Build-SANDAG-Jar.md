@@ -23,7 +23,7 @@ This section describes the process to build SANDAG jar file (sandag_abm.jar) and
 - Install python 2.7.15 64-bit version (https://www.python.org/downloads/release/python-2715/) - download "Windows x86-64 MSI installer" and install 
 
 ## Pip 
-Instructions are available at https://phoenixnap.com/kb/install-pip-windows)
+Instructions are available at https://phoenixnap.com/kb/install-pip-windows
  - Check if you already have pip. On a command prompt run: pip --version
  - If an error then pip is not installed and would need to be installed
    - download "get-pip.py" from here: https://bootstrap.pypa.io/get-pip.py
@@ -63,7 +63,6 @@ Set environment variable to python install - python 2.7.15
   - Again, click on "New" and add "%PY_HOME%\Scripts\"
   - Click OK on all windows
 
- 
 # Build Jar
 - Create a Local Git Repository
   - Download SANDAG GitHub repository from here: https://github.com/SANDAG/ABM

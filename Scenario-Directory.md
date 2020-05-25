@@ -5,9 +5,9 @@ A travel model scenario consists of both application and data files organized in
 * The **application** directory contains ABM model jar file `sandag_abm.jar` and third-party libraries. 
 * The **bin** directory contains command line batch files to run ABM from DOS, a batch file to set environmental variables, and the stand-alone executables like psexec and pskill.  
 * The **conf** directory contains the model configuration files, Java instructions and properties files, and the Java logging files. 
-* The <a href="#emme_project_directory"><strong>emme_project</strong></a> directory contains the Emme-related data and settings, as well as the scripts to run the model, including highway, transit skims, and assignment, as well as commercial vehicle model, the external model, and the truck model.  
-* The **uec** directory contains the [Utility Expression Calculator](utility-expression-calculator) (UEC) files that specify the choice models.  
-* The **input** directory contains the input files required to run the specific scenario. 
+* The <a href="#emme-project-directory"><strong>emme_project</strong></a> directory contains the Emme-related data and settings, as well as the scripts to run the model, including highway, transit skims, and assignment, as well as commercial vehicle model, the external model, and the truck model.  
+* The <a href="#uec-directory"><strong>uec</strong></a> directory contains the [Utility Expression Calculator](utility-expression-calculator) (UEC) files that specify the choice models.  
+* The <a href="#input-directory"><strong>input</strong></a> directory contains the input files required to run the specific scenario. 
 * The **input_truck** directory contains all truck model input files. 
 * The **logFiles** contains all logging files created during a model run, including logging from the client, logging for each computing node, and logging for specific ABM modules.  These files will contain debugging information in case of an error; the same information is also logged in the Modeller Logbook.
 * The **output** directory contains all ABM outputs, including both intermediate and final outputs, such as trip lists, trip tables by mode, highway, transit and bike assignment results, highway and transit skimming results, and EMFAC summaries. 
@@ -15,7 +15,6 @@ A travel model scenario consists of both application and data files organized in
 * The **python** directory contains all Python scripts for creating EMFAC2011 and EMFAC2014 input files. 
 * The **report** directory contains the network and matrix results at the end of the model run for processing by the data loader. 
 
-<a id="emme_project_directory"></a>
 ### Emme Project Directory
 
 Prior to a model run, the **emme_project** directory is a template project with a pre-configured Emme database and project settings, but not yet populated with data. This template Emme project, configured for use with the SANDAG model, can be generated using the [init_emme_project.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/init_emme_project.py) script found under the [emme directory](https://github.com/SANDAG/ABM/tree/ABM2_TRUNK/src/main/emme) in the SANDAG ABM github repository. This script can be run from a command line with the Emme libraries installed under python. Use `python init_emme_project.py –h` or `--help` for usage instructions.

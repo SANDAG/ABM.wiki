@@ -1,4 +1,8 @@
-This section provides details on setting up the travel model to run on a cluster of computers, including descriptions of the necessary configuration files. The following steps describes how to set up and configure the SANDAG travel model prior to running it.
+This section provides details on setting up the travel model to run on a cluster of computers, including descriptions of the necessary configuration files. The following steps describes how to set up and configure the SANDAG travel model prior to running it:
+
+* <a href="#step-1-create-networks">Step 1: Create Networks</a>
+* <a href="#step-2-create-scenario-folder">Step 2: Create Scenario Folder</a>
+* <a href="#step-3-configure-the-ct-ramp-and-jppf-services">Step 3: Configure the CT-RAMP and JPPF Services</a>
 
 ### Step 1: Create Networks
 

@@ -1,4 +1,10 @@
-This section provides an overview of the model components. The model is implemented using three frameworks:
+This section provides an overview of the model components and is composed of the following sub-sections:
+
+* <a href="#model-system">Model System</a>
+* <a href="#emme-databank-traffic-and-transit-databases">Emme Databank (Traffic and Transit Databases)</a>
+* <a href="#reporting-framework">Reporting Framework</a>
+
+The model is implemented using three frameworks:
 
 1. Assignments and aggregate demand model components implemented using Python and Emme
 2. The CT-RAMP family of activity-based models in Java 
