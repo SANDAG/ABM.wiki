@@ -1,30 +1,25 @@
 ## User Guide
 
-* [Model Overview](home)
-* [System Design](system-design)
-* Model Setup
-  * [Computing Environment](computing-environment)
-  * [Setup and Configuration](setup-and-configuration)
-  * [Scenario Directory](Scenario-Directory)
-* [Run the Model](run-the-model)
-* Data Dictionary
-  * [Main Properties File](properties-file)
-  * [Input Files](input-files)
-  * [Output Files](output-files)
-  * [Report Files](report-files-data-dictionary)
-
-<details><summary>ABM2+</summary>
+<details>
+	<summary>ABM2+</summary>
 	<ul>
-		<li>Introduction</li>
-		<li>Telecommuting</li>
-		<li>Autonomous Vehicles and Transportation Network Companies</li>
-		<li>Micromobility</li>
-		<li>Tolling</li>
-		<li>Transponder Ownership Model</li>
-		<li>Model Calibration</li>
-		<li>Validation</li>
+		<li><a href="#home">Model Overview</a></li>
+		<li><a href="#system-design">System Design</a></li>
+		<li>Model Setup</li>
+			<ul>
+				<li><a href="#computing-environment">Computing Environment</a></li>
+				<li><a href="#setup-and-configuration">Setup and Configuration</a></li>
+				<li><a href="#scenario-directory">Scenario Directory</li>
+			</ul>
+		<li><a href="#run-the-model">Run the Model</a></li>
+		<li>Data Dictionary</li>
+			<ul>
+				<li><a href="#properties-file">Main Properties File</a></li>
+				<li><a href="#input-files">Input Files</a></li>
+				<li><a href="#output-files">Output Files</a></li>
+				<li><a href="#report-files-data-dictionary">Report Files</a></li>
+			</ul>
 	</ul>
-	
 </details>
 
 ## Appendices
