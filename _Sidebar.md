@@ -18,5 +18,4 @@
 * [Build SANDAG Jar File](Build-SANDAG-Jar)
 * [SANDAG Server Specifications](sandag-server-specifications)
 * [Reports and Documents](Reports-and-Documents)
-* [Input Files Data Dictionary](input-files-data-dictionary)
 * [Output Files Data Dictionary](output-files-data-dictionary)
