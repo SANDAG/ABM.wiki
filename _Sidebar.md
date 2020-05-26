@@ -3,21 +3,21 @@
 <details>
 	<summary>ABM2+</summary>
 	<ul>
-		<li><a href="#home">Model Overview</a></li>
-		<li><a href="#system-design">System Design</a></li>
+		<li><a href="home">Model Overview</a></li>
+		<li><a href="system-design">System Design</a></li>
 		<li>Model Setup</li>
 			<ul>
-				<li><a href="#computing-environment">Computing Environment</a></li>
-				<li><a href="#setup-and-configuration">Setup and Configuration</a></li>
-				<li><a href="#scenario-directory">Scenario Directory</li>
+				<li><a href="computing-environment">Computing Environment</a></li>
+				<li><a href="setup-and-configuration">Setup and Configuration</a></li>
+				<li><a href="scenario-directory">Scenario Directory</li>
 			</ul>
-		<li><a href="#run-the-model">Run the Model</a></li>
+		<li><a href="run-the-model">Run the Model</a></li>
 		<li>Data Dictionary</li>
 			<ul>
-				<li><a href="#properties-file">Main Properties File</a></li>
-				<li><a href="#input-files">Input Files</a></li>
-				<li><a href="#output-files">Output Files</a></li>
-				<li><a href="#report-files-data-dictionary">Report Files</a></li>
+				<li><a href="properties-file">Main Properties File</a></li>
+				<li><a href="input-files">Input Files</a></li>
+				<li><a href="output-files">Output Files</a></li>
+				<li><a href="report-files-data-dictionary">Report Files</a></li>
 			</ul>
 	</ul>
 </details>
