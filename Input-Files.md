@@ -1302,7 +1302,7 @@ Navigate to <a href="#input-files-data-dictionary">Input Files Data Dictionary</
         <th>Description</th>
     </tr>
     <tr>
-        <td>HIHD</td>
+        <td>hhid</td>
         <td>Unique Household ID</td>
     </tr>
     <tr>
@@ -1310,80 +1310,80 @@ Navigate to <a href="#input-files-data-dictionary">Input Files Data Dictionary</
         <td>Household serial number</td>
     </tr>
     <tr>
-        <td>TAZ</td>
+        <td>taz</td>
         <td>TAZ of household</td>
     </tr>
     <tr>
-        <td>MGRA</td>
+        <td>mgra</td>
         <td>MGRA of household</td>
     </tr>
     <tr>
-        <td>HINCCAT1</td>
+        <td>hinccat1</td>
         <td>
             Household income category:<br>
-            &lt;$30k<br>
-            $30-60k<br>
-            $60-100k<br>
-            $100-150k<br>
-            $150k+
+            1 = &lt;$30k<br>
+            2 = $30-60k<br>
+            3 = $60-100k<br>
+            4 = $100-150k<br>
+            5 = $150k+
         </td>
     </tr>
     <tr>
-        <td>HINC</td>
+        <td>hinc</td>
         <td>Household income</td>
     </tr>
     <tr>
-        <td>HWORKERS</td>
+        <td>hworkers</td>
         <td>Number of workers in household</td>
     </tr>
     <tr>
-        <td>VEH</td>
+        <td>veh</td>
         <td>Number of vehicles in household</td>
     </tr>
     <tr>
-        <td>PERSONS</td>
+        <td>persons</td>
         <td>Number of persons in household</td>
     </tr>
     <tr>
-        <td>HHT</td>
+        <td>hht</td>
         <td>
             Household/family type:<br>
-            Not in universe (vacant or GQ)<br>
-            Family household: married-couple<br>
-            Family household: male householder, no wife present<br>
-            Family household: female householder, no husband present<br>
-            Nonfamily household: male householder, living alone<br>
-            Nonfamily household: male householder, not living alone<br>
-            Nonfamily household: female householder, living alone<br>
-            Nonfamily household: female householder, not living alone
+            0 = Not in universe (vacant or GQ)<br>
+            1 = Family household: married-couple<br>
+            2 = Family household: male householder, no wife present<br>
+            3 = Family household: female householder, no husband present<br>
+            4 = Nonfamily household: male householder, living alone<br>
+            5 = Nonfamily household: male householder, not living alone<br>
+            6 = Nonfamily household: female householder, living alone<br>
+            7 = Nonfamily household: female householder, not living alone
         </td>
     </tr>
     <tr>
-        <td>BLDGSZ</td>
+        <td>bldgsz</td>
         <td>
             Building size - Number of Units in Structure & Quality:<br>
-            Mobile home or trailer<br>
-            One-family house detached<br>
-            One-family house attached<br>
-            2 Apartments<br>
-            3-4 Apartments<br>
-            5-9 Apartments<br>
-            10-19 Apartments<br>
-            20-49 Apartments<br>
-            50 or more apartments<br>
-            Boad, RV, van, etc.
+            1 = Mobile home or trailer<br>
+            2 = One-family house detached<br>
+            3 = One-family house attached<br>
+            4 = 2 Apartments<br>
+            5 = 3-4 Apartments<br>
+            6 = 5-9 Apartments<br>
+            7 = 10-19 Apartments<br>
+            8 = 20-49 Apartments<br>
+            9 = 50 or more apartments<br>
+            10 = Boad, RV, van, etc.
         </td>
     </tr>
     <tr>
-        <td>UNITTYPE</td>
+        <td>unittype</td>
         <td>Household unit type. Prsently set to 0.</td>
     </tr>
     <tr>
-        <td>VERSION</td>
+        <td>version</td>
         <td>Synthetic population run version. Presently set to 0.</td>
     </tr>
     <tr>
-        <td>POVERTY</td>
+        <td>poverty</td>
         <td></td>
     </tr>
 </table>
