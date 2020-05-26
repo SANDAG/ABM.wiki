@@ -1,6 +1,6 @@
 ## User Guide
 
-<details>
+<details open>
 	<summary>ABM2+</summary>
 	<ul>
 		<li><a href="home">Model Overview</a></li>

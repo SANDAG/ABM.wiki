@@ -66,3 +66,7 @@ The **uec** files are used by the CT-RAMP UEC Java package to both locate input 
 * Next, variable names, or tokens, are defined for use in subsequent (moving down rows) utility equations; and, 
 * The final section defines the utility terms, typically a variable and a coefficient for each of the logit model's alternatives.  
 The CT-RAMP Java code controls model flow handles output files (e.g., trip tables, tour records), facilitates debugging, and allows for the UECs to access variables stored in memory (e.g., the results from upstream logit models). The UEC solve method returns an array of doubles dimensioned to the number of alternatives specified in the utility sheet. The array contains the sum-product of each of the formulas and coefficients for each alternative, which is the utility for each alternative. This array can then be used with a logit model object to first compute alternative probabilities and then simulate choices.
+
+<a href="#top">Go To Top</a>
+
+[Next Section: Run the Model](run-the-model)

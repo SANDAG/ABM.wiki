@@ -27,4 +27,4 @@ The CT-RAMP software allows discrete choice models to be specified via spreadshe
 
 <a href="#top">Go To Top</a>
 
-[Next Section: System Design](system-design)
+[Next Section: Setup and Configuration](setup-and-configuration)
