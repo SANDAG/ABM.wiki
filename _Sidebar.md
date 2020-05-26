@@ -17,7 +17,7 @@
 				<li><a href="properties-file">Main Properties File</a></li>
 				<li><a href="input-files">Input Files</a></li>
 				<li><a href="output-files">Output Files</a></li>
-				<li><a href="report-files-data-dictionary">Report Files</a></li>
+				<li><a href="report-files">Report Files</a></li>
 			</ul>
 	</ul>
 </details>
