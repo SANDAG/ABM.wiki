@@ -1,4 +1,4 @@
-The table below contains brief descriptions of the report files (under the **report** directory) produced by the SANDAG travel model. Note that report files are generally files in the outputs folder with some additional fields that are needed for the SANDAG’s database. This appendix describes only the fields that are added to the existing output file. When fields are skipped, a reference is provided to the parent table that describes them. test
+The table below contains brief descriptions of the report files (under the **report** directory) produced by the SANDAG travel model. Note that report files are generally files in the outputs folder with some additional fields that are needed for the SANDAG’s database. This appendix describes only the fields that are added to the existing output file. When fields are skipped, a reference is provided to the parent table that describes them.
 
 ### Report Files Directory
 * <a href="#116">CT-RAMP Individual Trips</a>
