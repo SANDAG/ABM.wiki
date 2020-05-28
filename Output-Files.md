@@ -16,7 +16,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td colspan="3"><a id="skims"><b>Skims</b></a></td>
 	</tr>
 	<tr>
-		<td><a href="#auto-skim-by-time-period"><code>traffic_skims_[tod].omx</code></a></td>
+		<td><a href="#auto-skim-by-time-period">traffic_skims_[tod].omx</a></td>
 		<td>Highway Impedance matrices for 5 time periods (tod = EA, AM, MD, PM,EV)</td>
 		<td>OMX</td>
 	</tr>
