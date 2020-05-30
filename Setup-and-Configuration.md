@@ -51,16 +51,16 @@ The [CTRampEnv.bat](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resou
 
 | Statement | Purpose  |
 |---|---|
-| set MATRIX_MANAGER_PORT = 1991 <br> set HH_MANAGER_PORT = 1129 | set ports |
-| set SNODE = yes <br> set MAIN = AZTEC <br> set NODE1 = HAWKEYE <br> set NODE3 = AGGIE <br> set NODE3 = MUSTANG | set machine names, which vary depending on cluster |
-| set MAIN_IP = 172.16.34.40 <br> set HHMGR_IP = 172.16.34.30 |set main IP addresses, which vary depending on cluster | 
-| set MEMORY_MTXMGR_MIN  =  90000m <br> set MEMORY_MTXMGR_MAX = 100000m <br> set MEMORY_HHMGR_MIN = 1000m <br> set MEMORY_HHMGR_MAX = 15000m <br> set MEMORY_CLIENT_MIN = 30000m <br> set MEMORY_CLIENT_MAX = 70000m <br> set MEMORY_SPMARKET_MIN = 30000m <br> set MEMORY_SPMARKET_MAX = 120000m <br> set MEMORY_BIKELOGSUM_MIN = 26000m <br> set MEMORY_BIKELOGSUM_MAX = 26000m <br> set MEMORY_WALKLOGSUM_MIN = 26000m <br> set MEMORY_WALKLOGSUM_MAX = 26000m <br> set MEMORY_BIKEROUTE_MIN = 26000m <br> set MEMORY_BIKEROUTE_MAX = 26000m <br> set MEMORY_DATAEXPORT_MIN = 30000m <br> set MEMORY_DATAEXPORT_MAX = 120000m <br> set MEMORY_EMFAC_MIN = 10000m <br> set MEMORY_EMFAC_MAX = 10000m <br> set MEMORY_VALIDATE_MIN = 10000m <br> set MEMORY_VALIDATE_MAX = 10000m | set JVM allocations |
-| set PROPERTIES_NAME = sandag_abm | set main property file name |
+| set MATRIX_MANAGER_PORT = 1191 <br> set HH_MANAGER_PORT = 1129 | Ports for matrix manager and household manager. Usually the same across machines, so do not change. |
+| set SNODE = yes <br> set MAIN = localhost <br> set NODE1 = localhost <br> set NODE3 = ${node.2.name} <br> set NODE3 = ${node.3.name} | Single setup settings. Do not change unless multi node setup. |
+| set MAIN_IP = 127.0.0.1 <br> set HHMGR_IP = 127.0.0.1 | Main IP addresses. Usually the same on every machine for a single machine setup | 
+| set MEMORY_MTXMGR_MIN  =  60000m <br> set MEMORY_MTXMGR_MAX = 70000m <br> set MEMORY_HHMGR_MIN = 1000m <br> set MEMORY_HHMGR_MAX = 20000m <br> set MEMORY_CLIENT_MIN = 30000m <br> set MEMORY_CLIENT_MAX = 80000m <br> set MEMORY_SPMARKET_MIN = 30000m <br> set MEMORY_SPMARKET_MAX = 180000m <br> set MEMORY_BIKELOGSUM_MIN = 26000m <br> set MEMORY_BIKELOGSUM_MAX = 50000m <br> set MEMORY_WALKLOGSUM_MIN = 26000m <br> set MEMORY_WALKLOGSUM_MAX = 50000m <br> set MEMORY_BIKEROUTE_MIN = 26000m <br> set MEMORY_BIKEROUTE_MAX = 50000m <br> set MEMORY_DATAEXPORT_MIN = 30000m <br> set MEMORY_DATAEXPORT_MAX = 140000m <br> set MEMORY_EMFAC_MIN = 10000m <br> set MEMORY_EMFAC_MAX = 15000m <br> set MEMORY_VALIDATE_MIN = 10000m <br> set MEMORY_VALIDATE_MAX = 15000m | JVM allocations. Do not change. |
+| set PROPERTIES_NAME = sandag_abm | Main property file name |
 | set MAPDRIVE = T: | all nodes need to map the scenario drive, currently mapped as T: |
-| set MAPDRIVEFOLDER = \\\\sandag<i></i>.org\transdata | set MAPDRIVEFOLDER |
-| set USERNAME = XX <br> set PASSWORD = XX  | set account for remote access using psexec |
-| set MAPANDRUN = mapAndRun.bat | location of mapAndRun.bat on remote machines |
-| set JAVA_64_PATH = c:\\\\program files\\\\java\\\\jre7 | specity the 64-bit Java path |
+| set MAPDRIVEFOLDER = \\\\sandag<i></i>.org\transdata | MAPDRIVEFOLDER |
+| set USERNAME = XX <br> set PASSWORD = XX  | Account for remote access using psexec |
+| set MAPANDRUN = mapAndRun.bat | Location of mapAndRun.bat on remote machines |
+| set JAVA_64_PATH = C:\\Progra~1\\Java\\jre1.8.0_151 | 64-bit Java path. Make sure the machine has the path. |
 
 After preparing the computing environment by setting paths, [runDriver.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runDriver.cmd), [runHhMgr.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runHhMgr.cmd), and [runMtxMgr.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runMtxMgr.cmd) then start up three separate Java programs, which need to be initiated prior to the travel model being executed. These three programs are called using the following commands: 
 
