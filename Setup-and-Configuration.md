@@ -1,10 +1,26 @@
-This section provides details on setting up the travel model to run on a cluster of computers, including descriptions of the necessary configuration files. The following steps describes how to set up and configure the SANDAG travel model prior to running it:
+This section provides details on setting up a scenario folder. Due to privacy concerns (mgra land-use file) and large file sizes (networks) not all model inputs are available on the GitHub repository. In addition, a scenario folder structure is different than the folder structure on the repository. To automate the process, SANDAG built a tool that creates a scenario folder with necessary directory structure by assembling files from a locally cloned GitHub repository and in-house input database. Note that scenario tool can be used only on a SANDAG machine.
 
-* <a href="#step-1-create-networks">Step 1: Create Networks</a>
-* <a href="#step-2-create-scenario-folder">Step 2: Create Scenario Folder</a>
-* <a href="#step-3-configure-the-ct-ramp-and-jppf-services">Step 3: Configure the CT-RAMP and JPPF Services</a>
+* <a href="#create-a-scenario-folder">Create a Scenario Folder</a>
+* <a href="#create-networks">Create Networks (SANDAG Staff)</a>
+* <a href="#configure-the-ct-ramp-and-jppf-services">Configure the CT-RAMP and JPPF Services</a>
 
-### Step 1: Create Networks
+### Create a Scenario Folder
+
+Follow the steps below to create a model scenario folder using SANDAG’s tool:
+
+1. Check for an open server using the DOS tool mascot-abm.
+2. Log into server
+3. Using the *show hidden icons* arrow on the task bar, click the *INRO Software Manager* to check if EMME license is operating. If it's not, log into license server on Mustang by typing in the Host box: `mustang.sandag.org:5170 (automatic)`
+4. Using the server’s Windows Explorer, navigate to `T:\ABM\release\ABM\version_14_0_1\dist`
+5. Double click on `createStudyAndScenario.exe` and click *Run*.
+6. On pop-up, enter fields in *Create an ABM scenario*. Make sure to enter the correct version and year and know your *Scenario Folder* (where you will run model from; typically `study area/abm_runs`) and your *Network Folder* (input networks). Browse to an existing folder or copy (*ctrl + c*) and paste (*ctrl + v*) paths to minimize chance of typos. After fields are entered, click *Create*. 
+
+![](wiki_images/create_abm_scenario_gui.png) 
+
+7. A DOS window will open and necessary files will be copied. If you have a server with a valid license, it will pause for about 30-45 seconds on *init emme folder*. You will get a pop-up window that says you have successfully created the scenario. Click *Quit*. Exit the GUI by clicking on *Quit*.
+8. Go to your newly created **abm_run** folder and double check on input files/date stamps to verify they match expected date stamps. Make any modifications to input files (ie `parametersByYears.csv` for adjusting auto operating costs, or `mgra_based_inputXXX.csv` file for adjusting parking costs). Refer to [confluence page](confluence-page) to know how and where to make changes.
+
+### Create Networks (SANDAG staff)
 
 Follow the steps below to create a new network:
 
@@ -23,23 +39,7 @@ Follow the steps below to create a new network:
 13. If base AT network changed, wait for DS group to finish changes and add to local `AT_files/bike_editing_sr14.gdb` and re-create centroid connectors. If any TAPs were added, deleted, or changed locations from the time the last AT shapefiles were created, re-create the AT network by following steps outlined in the [Active Transportation Network Quick Guide](files/active_transportation_network_quick_guide.pdf).
 14. If highway, transit, and AT networks and supporting files are built and look good proceed to running the model steps. 
 
-### Step 2: Create Scenario Folder
-
-Follow the steps below to create a model scenario folder using SANDAG’s tool:
-
-1. Check for an open server using the DOS tool mascot-abm.
-2. Log into server
-3. Using the *show hidden icons* arrow on the task bar, click the *INRO Software Manager* to check if EMME license is operating. If it's not, log into license server on Mustang by typing in the Host box: `mustang.sandag.org:5170 (automatic)`
-4. Using the server’s Windows Explorer, navigate to `T:\ABM\release\ABM\version_14_0_1\dist`
-5. Double click on `createStudyAndScenario.exe` and click *Run*.
-6. On pop-up, enter fields in *Create an ABM scenario*. Make sure to enter the correct version and year and know your *Scenario Folder* (where you will run model from; typically `study area/abm_runs`) and your *Network Folder* (input networks). Browse to an existing folder or copy (*ctrl + c*) and paste (*ctrl + v*) paths to minimize chance of typos. After fields are entered, click *Create*. 
-
-![](wiki_images/create_abm_scenario_gui.png) 
-
-7. A DOS window will open and necessary files will be copied. If you have a server with a valid license, it will pause for about 30-45 seconds on *init emme folder*. You will get a pop-up window that says you have successfully created the scenario. Click *Quit*. Exit the GUI by clicking on *Quit*.
-8. Go to your newly created **abm_run** folder and double check on input files/date stamps to verify they match expected date stamps. Make any modifications to input files (ie `parametersByYears.csv` for adjusting auto operating costs, or `mgra_based_inputXXX.csv` file for adjusting parking costs). Refer to [confluence page](confluence-page) to know how and where to make changes.
-
-### Step 3: Configure the CT-RAMP and JPPF Services
+### Configure the CT-RAMP and JPPF Services
 
 *If Maven was set up correctly, users do not need to edit any of the files mentioned in this subsection.*
 
@@ -114,6 +114,8 @@ Most of the JPPF-related configuration parameters have been optimized for the SA
 </table>
 
 The final configuration file that needs to be edited prior to executing a model run is the `sandag_abm.properties` file located in **conf**. This file serves as the general control module for the entire model application. Descriptions of the properties can be found in [Properties File](properties-file).
+
+
 
 <a href="#top">Go To Top</a>
 
