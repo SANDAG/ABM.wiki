@@ -75,7 +75,7 @@ The Logbook provides a real time, automated documentation of the model execution
 * Export output data to csv files 
 * Send data loading request using `DataLoadRequest.bat` to load flat output files into SQL database.
 
-An additional step RunEMFAC2017 needs to be run from DOD command line to create EMFAC2017 input files. This step is not included as part of the standard model flow as it relies on a successful loading of output files in the database.
+An additional step RunEMFAC2017 needs to be run from DOD command line to create EMFAC2017 input files. This step is not included as part of the standard model flow as it relies on a successful loading of output files in the database. Refer to the [EMFAC](https://github.com/SANDAG/ABM-Reporting/wiki/EMFAC) page under SANDAG's ABM Reporting wiki for additional details on this process. 
 
 ![](wiki_images/basic_model_design.png)
 
