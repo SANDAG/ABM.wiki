@@ -40,8 +40,8 @@ The following steps describe how to impelement the second option:
 
 #### Step 2: Create a Virtual Environment
  * Add the following files to the root of the C drive:
- 	* `add_python_virtualenv.bat`
- 	* `requirements.txt`
+ 	* <a href="#requirements-txt"><code>requirements.txt</code></a>
+ 	* <a href="#add-python-virtualenv-bat"><code>add_python_virtualenv.bat</code></a>
  * Double click `add_python_virtualenv.bat`. Doing so will commence the following processes:
  	* Upgrade *pip* in the current Python distribution 
  	* Install *virtualenv* in the current Python distribution
@@ -50,47 +50,17 @@ The following steps describe how to impelement the second option:
  	* Activate the blank virtual environment
  	* Install all Python libraries listed under *requirements.txt*
 
-##### Requirements.txt
+##### requirements.txt
 
 The external Python libraries (and their versions) required to run the ABM 14_1_0 with Emme 4.4x are contained in the `requirements.txt` file. A preview of the file is shown below:
 
-```
-et-xmlfile==1.0.1
-jdcal==1.4
-numpy==1.16.2
-openpyxl==2.6.0
-pandas==0.24.0
-pyodbc==4.0.26
-pypiwin32==223
-python-dateutil==2.8.0
-pytz==2018.9
-pywin32==224
-PyYAML==3.13
-six==1.12.0
-omx==0.1.0
-```
+![](wiki_images/python_requirements_txt.PNG)
 
-##### Add_python_virtualenv.bat
+##### add_python_virtualenv.bat
 
 This file can be run from any location that has a Python version with pip available. However, the recommended option is to run it from within the installed Emme Shell.
 
-```
-REM
-REM Must be run from the Emme Shell for the installed version of Emme
-REM Requires administrative permissions
-REM Requires the "requirements.txt" with the list of Python libraries
-REM and versions on the C drive (or change the path to requirements.txt)
-REM
-python -m pip install --upgrade pip
-python -m pip install virtualenv
-cd C:\
-IF NOT EXIST python_virtualenv (
-mkdir python_virtualenv
-)
-python -m virtualenv python_virtualenv\abm14_1_0
-C:\ python_virtualenv \ abm14_1_0 \ Scripts \ activate && pip install - r
-python_virtualenv \ requirements.txt && deactivate
-```
+![](wiki_images/python_add_virtual_env_batch.PNG)
 
 #### Step 3: Install the Virtual Environment into the Emme Distribution
 
@@ -100,13 +70,7 @@ To install the newly created virtual environment in the Emme distribution, use a
 
 The PTH file contains the following:
 
-```
-Inserts defined python_virtualenv site-packages into the python module search
-path if defined
-#
-import sys, os; r=os.environ.get( "PYTHON_VIRTUALENV" ); t = 1 if r is None else
-sys.path.insert(0, os.path.join(r, "Lib\\site-packages" ));
-```
+![](wiki_images/python_pth.PNG)
 
 Note that this Python path file relies on an environment variable named `PYTHON_VIRTUALENV`. The SANDAG model can be run using various virtual environments, as long as this environment variable's name is updated. Next, a batch file will be set up that sets this variable's name prior to starting Emme. 
 
@@ -116,10 +80,7 @@ Note that this Python path file relies on an environment variable named `PYTHON_
 
 Create a `start_emme_virtualenv.bat` file and place it in the *emme_project* directory. This batch file must contain the following:
 
-```
-set python_virtualenv =C:\python_virtualenv\abm14_1_0
-start "%EMMEPATH%/programs/EmmeDesktop.exe" ./emme_project.emp
-```
+![](wiki_images/python_start_emme_virtual_env_batch.PNG)
 
 The first line sets the virtual environment variable `PYTHON_VIRTUALENV` to the virtual environment that was just created.
 
