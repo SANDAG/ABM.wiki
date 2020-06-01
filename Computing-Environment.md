@@ -40,8 +40,8 @@ The following steps describe how to impelement the second option:
 
 #### Step 2: Create a Virtual Environment
  * Add the following files to the root of the C drive:
- 	* <a href="#requirements-txt"><code>requirements.txt</code></a>
- 	* <a href="#add-python-virtualenv-bat"><code>add_python_virtualenv.bat</code></a>
+ 	* <a href="#requirements"><code>requirements.txt</code></a>
+ 	* <a href="#add_python_ve"><code>add_python_virtualenv.bat</code></a>
  * Double click `add_python_virtualenv.bat`. Doing so will commence the following processes:
  	* Upgrade *pip* in the current Python distribution 
  	* Install *virtualenv* in the current Python distribution
@@ -50,12 +50,14 @@ The following steps describe how to impelement the second option:
  	* Activate the blank virtual environment
  	* Install all Python libraries listed under *requirements.txt*
 
+<a id="requirements"></a>
 ##### requirements.txt
 
 The external Python libraries (and their versions) required to run the ABM 14_1_0 with Emme 4.4x are contained in the `requirements.txt` file. A preview of the file is shown below:
 
 ![](wiki_images/python_requirements_txt.PNG)
 
+<a id="add_python_ve"></a>
 ##### add_python_virtualenv.bat
 
 This file can be run from any location that has a Python version with pip available. However, the recommended option is to run it from within the installed Emme Shell.
