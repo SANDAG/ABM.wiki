@@ -26,67 +26,68 @@ The output of the travel model is handled by [Microsoft SQL Server 2014](https:/
 The CT-RAMP software allows discrete choice models to be specified via spreadsheets, referred to as a [Utility Expression Calculator](utility-expression-calculator) or UECs. These files are [Excel](https://www.microsoft.com/en-us/microsoft-365/excel "Microsoft Excel Homepage")-based. It is helpful to have Excel installed so that the spreadsheets can be opened, though it is not essential for running the model system.
 
 ### Python
-Emme comes with a [Python](https://www.python.org/ "Python Homepage") distribution which includes multiple Python libraries required by the software as well as a set of Emme Python APIs to work with Emme data and tools. The SANDAG ABM model relies on the Emme APIs and on extra Python libraries which are not distributed with Emme. In order to have a seamless workflow we make use of a virtual environment to combine the Emme Python distribution and the extra libraries required by the SANDAG model. There are two ways of doing this:
+A [Python](https://www.python.org/ "Python Homepage") [virtual environment](https://docs.python.org/3/library/venv.html) is a setup for a Python environment such that the Python interpreter, libraries and scripts installed into it are separated from other Python environments, and (by default) any libraries installed in a “system” Python, i.e., one which is installed as part of your operating system.
 
- * Create a virtual environment, install Emme APIs and extra Python libraries and use this virtual environment as the work environment for the Modeller
- * Create a virtual environment, install the extra Python libraries and include this virtual environment in the Emme installation
+Using a virtual environment allows users to specify which library and their respective versions are required to run the SANDAG ABM model (including Emme APIs). It improves reproducibility of results as a version of the SANDAG ABM model is tied to a specific environment: the model is controlled for AND the environment on which to run the model.
 
-The following steps describe how to impelement the second option:
+The following steps describe how to create a Python virtual environment properly set up to run the SANDAG ABM model and how to install this virtual environment in Emme.
 
-#### Step 1: Install the latest Emme 4.4x Version
- * Navigate to the [INRO](https://www.inrosoftware.com/en/ "INRO Homepage") website and log in to your account
- * Download the latest Windows x64 version
- * Install it on your machine (or sever) 
+#### Step 1: Create a Virtual Environment
 
-#### Step 2: Create a Virtual Environment
- * Add the following files to the root of the C drive:
- 	* <a href="#requirements"><code>requirements.txt</code></a>
- 	* <a href="#add_python_ve"><code>add_python_virtualenv.bat</code></a>
- * Double click `add_python_virtualenv.bat`. Doing so will commence the following processes:
- 	* Upgrade *pip* in the current Python distribution 
- 	* Install *virtualenv* in the current Python distribution
- 	* Create a directory `C:/python_virtualenv`
- 	* Create a blank virtual environment under `C:/python_virtualenv/abm14_1_0`
- 	* Activate the blank virtual environment
- 	* Install all Python libraries listed under *requirements.txt*
+Virtual environments for the SANDAG ABM model are stored on the server under `C:\python_virtualenv`
 
-<a id="requirements"></a>
-##### requirements.txt
+From the ABM repository (and desired branch), copy the following files into `C:\python_virtual_env`
+ * <a href="https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/add_python_virtualenv.bat"><code>add_python_virtual_env.bat</code></a>
+ * <a href="https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/requirements.txt"><code>requirements.txt</code></a>
 
-The external Python libraries (and their versions) required to run the ABM 14_1_0 with Emme 4.4x are contained in the `requirements.txt` file. A preview of the file is shown below:
-
-![](wiki_images/python_requirements_txt.PNG)
-
-<a id="add_python_ve"></a>
-##### add_python_virtualenv.bat
-
-This file can be run from any location that has a Python version with pip available. However, the recommended option is to run it from within the installed Emme Shell.
+Check `add_python_virtualenv.bat` to be similar to the example shown below. Verify that the batch file refers to the proper ABM version (e.g. abm_14_2_0). 
 
 ![](wiki_images/python_add_virtual_env_batch.PNG)
 
-#### Step 3: Install the Virtual Environment into the Emme Distribution
+Open an Emme Shell in admin mode and run `add_python_virtualenv.bat`
 
-To install the newly created virtual environment in the Emme distribution, use a PTH file that will point to its location. The PTH file must be placed in the following location:
+Upon completion, you should now see a new directory:
+ * `C:\python_virtualenv\<ABM_VERSION_HERE:abm14_2_0>` with subdirectories *Lib* and *Scripts*
 
-`C:\Program Files\INRO\Emme\Emme 4\Emme-4.4.0\Python27\Lib\site-packages\python_virtualenv.pth`
+The following libraries and their respective versions described in `requirements.txt` are installed in this virtual environment:
+
+![](wiki_images/python_requirements_txt.PNG)
+
+#### Step 2: Install the Virtual Environment in Emme
+
+Copy the `python_virtualenv.pth` in the Emme distribution (file may be found under <a href="https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/python_virtualenv.pth"><code>src/main/emme/python_virtualenv.pth</code></a> in the GitHub repository) at:
+
+`C:\Program Files\INRO\Emme\Emme 4\Emme-4.4.X\Python27\Lib\site-packages\python_virtualenv.pth`
 
 The PTH file contains the following:
 
 ![](wiki_images/python_pth.PNG)
 
-Note that this Python path file relies on an environment variable named `PYTHON_VIRTUALENV`. The SANDAG model can be run using various virtual environments, as long as this environment variable's name is updated. Next, a batch file will be set up that sets this variable's name prior to starting Emme. 
+*Note that every time a new Emme version is installed, this step needs to be reproduced on every machine (computer/server) where the new version is installed.*
 
-*Note that every time a new version is installed, this step must be repeated (e.g. for Emme 4.4.1)*
+#### Step 3: Start Emme with the Virtual Environment
 
-#### Step 4: Create a Batch File to run Emme with the Virtual Environment
+When creating a new scenario from the PythonGUI, it will contain the file:
 
-Create a `start_emme_virtualenv.bat` file and place it in the *emme_project* directory. This batch file must contain the following:
+`%SCENARIO_FOLDER%\emme_project\start_emme_with_virtualenv.bat`
+
+This file makes sure that:
+ * The virtual environment selected at scenario creation will always be used
+ * The Emme version selected at scenario creation will always bse used
+
+Here is an example of the file content:
 
 ![](wiki_images/python_start_emme_virtual_env_batch.PNG)
 
-The first line sets the virtual environment variable `PYTHON_VIRTUALENV` to the virtual environment that was just created.
+#### Step 4: New Emme Version
 
-The second line uses the Emme Desktop application to open the emme project .emp file. Note that this will use the Emme version pointed at by the environment variable `EMMEPATH`. It is also possible to use a specific version by providing a full path to the `EmmeDesktop.exe` file. 
+When a new Emme version is installed on a machine, step 2 needs to be completed again (i.e. install the virtual environment in this new Emme distribution). 
+
+The Scenario generation GUI also needs to be updated to include the new Emme version:
+
+ * <a href="https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/python/pythonGUI/createStudyAndScenario.py"><code>src/main/python/pythonGUI/createStudyAndScernario.py</code></a> 
+ * Update the `CreateScenarioGUI.emme_version` default value
+ * Update the `optionList` to include the new Emme version number
 
 <a href="#top">Go To Top</a>
 
