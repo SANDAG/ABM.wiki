@@ -165,14 +165,14 @@ The table below contains brief descriptions of the input files required to execu
         <td>Yes</td>
     </tr>
     <tr>
-    	<td>tapcov.dbf</td>
+    	<td><a href=#transit-access-points>tapcov.dbf</a></td>
     	<td>Transit access points (TAP) in the network</td>
     	<td>DBF</td>
     	<td>Transportation Modelers</td>
         <td>Yes</td>
     </tr>
     <tr>
-        <td>mode5tod.csv</td>
+        <td><a href="#transit-mode-parameters">mode5tod.csv</a></td>
         <td>Transit mode parameters table</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
@@ -193,14 +193,14 @@ The table below contains brief descriptions of the input files required to execu
         <td>Yes</td>
     </tr>
     <tr>
-        <td>special_fares.txt</td>
+        <td><a href="#fares-to-coaster">special_fares.txt</a></td>
         <td>Fares to coaster</td>
         <td>Text File</td>
         <td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td>passes.csv</td>
+    	<td><a href="#transit-pass-cost">passes.csv</a></td>
     	<td>Transit pass cost</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
@@ -224,7 +224,7 @@ The table below contains brief descriptions of the input files required to execu
 	<td colspan="5"><a id="Network: Active Transportation"><b>Network: Active Transportation</b></a></td>
     </tr>
     <tr>
-        <td>SANDAG_Bike_Net.dbf</td>
+        <td><a href="bike-network-link-field-list">SANDAG_Bike_Net.dbf</a></td>
         <td>Bike network links</td>
         <td>DBF</td>
         <td>GIS</td>
@@ -387,7 +387,7 @@ The table below contains brief descriptions of the input files required to execu
 	<td colspan="5"><a id="Cross-Border Model"><b>Cross-Border Model</b> (<i>Derived from cross-border survey</i>)</a></td>
     </tr>
     <tr>
-    	<td>crossBorder_tourPurpose_control.csv</td>
+    	<td><a href="#cross-border-model-tour-purpose-distribution">crossBorder_tourPurpose_control.csv</a></td>
     	<td></td>
     	<td>CSV</td>
     	<td></td>
@@ -508,7 +508,7 @@ The table below contains brief descriptions of the input files required to execu
 	<td colspan="5"><a id="Commercial Vehicle Model"><b>Commercial Vehicle Model</b></a></td>
     </tr>
     <tr>
-    	<td>tazcentroids_cvm.csv</td>
+    	<td><a href="#zone-centroid-coordinates">tazcentroids_cvm.csv</a></td>
     	<td>Zone centroid coordinates in state plane feet and albers</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
@@ -522,91 +522,91 @@ The table below contains brief descriptions of the input files required to execu
         <td></td>
     </tr>
     <tr>
-    	<td>OE.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">OE.csv</a></td>
     	<td>Commercial vehicle model parameters file for off-peak early (OE) period</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td>AM.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">AM.csv</a></td>
     	<td>Commercial vehicle model parameters file for AM period </td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td>MD.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">MD.csv</a></td>
     	<td>Commercial vehicle model parameters file for mid-day (MD) period</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td>PM.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">PM.csv</a></td>
     	<td>Commercial vehicle model parameters file for PM period</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td>OL.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">OL.csv</a></td>
     	<td>Commercial vehicle model parameters file for off-peak late (OL) period</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td>FA.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">FA.csv</a></td>
     	<td>Commercial vehicle model parameters file for fleet allocator (FA) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td>GO.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">GO.csv</a></td>
     	<td>Commercial vehicle model parameters file for government/ office (GO) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td>IN.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">IN.csv</a></td>
     	<td>Commercial vehicle model parameters file for industrial (IN) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td>FA.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">FA.csv</a></td>
     	<td>Commercial vehicle model parameters file for fleet allocator (FA) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td>RE.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">RE.csv</a></td>
     	<td>Commercial vehicle model parameters file for retail (RE) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modeler</td>
         <td></td>
     </tr>
     <tr>
-    	<td>SV.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">SV.csv</a></td>
     	<td>Commercial vehicle model parameters file for service (SV) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td>TH.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">TH.csv</a></td>
     	<td>Commercial vehicle model parameters file transport and handling (TH) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
         <td></td>
     </tr>
     <tr>
-    	<td>WH.csv</td>
+    	<td><a href="#commercial-vehicle-model-parameters">WH.csv</a></td>
     	<td>Commercial vehicle model parameters file wholesale (WH) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
@@ -654,14 +654,14 @@ The table below contains brief descriptions of the input files required to execu
 	<td colspan="5"><a id="Other"><b>Other</b></a></td>
     </tr>
     <tr>
-    	<td>parametersByYears.csv</td>
+    	<td><a href="#parameters-by-years">parametersByYears.csv</a></td>
     	<td>Parameters by scenario years. Includes AOC, aiport enplanements, cross-border tours, cross-border sentri share.</td>
     	<td>CSV</td>
     	<td></td>
         <td></td>
     </tr>
     <tr>
-    	<td>Non_Mand_Tours_ArrDep_Distbn.csv</td>
+    	<td><a href="#arrival-and-departure-distribution-by-non-mandatory-tour-purpose">Non_Mand_Tours_ArrDep_Distbn.csv</a></td>
     	<td>Arrival and departure distribution by non-mandatory tour purpose. Used in time of day sampling instead of logsums. </td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
@@ -692,7 +692,7 @@ The table below contains brief descriptions of the input files required to execu
 	<td colspan="5"><a id="Intermediate Files"><b>Intermediate Files</b></a></td>
     </tr>
     <tr>
-    	<td>transponderModelAccessibilities.csv</td>
+    	<td><a href="#accessibility-input-for-transponder-model">transponderModelAccessibilities.csv</a></td>
     	<td>Accessibility input file for transponder model</td>
     	<td>CSV</td>
     	<td>Transponder Model</td>
@@ -706,14 +706,15 @@ The table below contains brief descriptions of the input files required to execu
         <td></td>
     </tr>
     <tr>
-    	<td>Zonal Properties CVM.csv</td>
+    	<td><a href="#zonal-data-for-commercial-vehicle-model">Zonal Properties CVM.csv</a></td>
     	<td>Zonal data for commercial vehicle model</td>
     	<td>CSV</td>
     	<td>Commercial Vehicle Model</td>
         <td></td>
     </tr>
     <tr>
-    	<td>CVMToursAccess.csv</td>
+    	Tour Access Data for Commercial Vehicle Model
+    	<td><a href="#tour-access-data-for-commercial-vehicle-model">CVMToursAccess.csv</a></td>
     	<td></td>
     	<td>CSV</td>
     	<td>Commercial Vehicle Model</td>
@@ -1712,7 +1713,7 @@ The table below contains brief descriptions of the input files required to execu
             5 = Ramp Meter with HOV lane meter<br>
             6 = Light Rail Crossing<br>
             7 = Toll Booth<br>
-            9 = Prevent Control
+            8 = Prevent Control
         </td>
     </tr>
 </table>
@@ -2588,7 +2589,7 @@ See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_f
         <td>IJUR</td>
         <td>
             Initial jurisdiction controlling arc, where:<br>
-            1 = State facility
+            1 = State facility<br>
             2 = Non-state Congestion Management Program (CMP) route<br>
             3 = Regional Arterial System<br>
             4 = Other Major roads<br>
@@ -5539,6 +5540,1098 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
     <tr>
         <td>taz</td>
         <td>Traffic Analysis Zone (TAZ), which is the representative TAZ of the LUZ where it is located for purpose to create the LUZ skim using the TAZ skims</td>
+    </tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Transit Access Points
+### `tapcov.dbf`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>AREA</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>PERIMETER</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>TAPCOV_</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>TAPCOV_ID</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>XNM1</td>
+		<td>Program assigned cross street name.</td>
+	</tr>
+	<tr>
+		<td>XNM2</td>
+		<td>Program assigned cross street name.</td>
+	</tr>
+	<tr>
+		<td>TEMP</td>
+		<td>Temporary variable.</td>
+	</tr>
+	<tr>
+		<td>X_COORD</td>
+		<td>X coordinate in California State Plane coordinate system (in feet).</td>
+	</tr>
+	<tr>
+		<td>Y_COORD</td>
+		<td>Y coordinate in California State Plane coordinate system (in feet).</td>
+	</tr>
+	<tr>
+		<td>Z_COORD</td>
+		<td>Z coordinate - evalation (in feet).</td>
+	</tr>
+	<tr>
+		<td>IUCNT</td>
+		<td>Program assigned initial/upgrade control for plotting.</td>
+	</tr>
+	<tr>
+		<td>SPHERE</td>
+		<td>
+			Jurisdiction sphere of influence, where:<br>
+			100 = Carlsbad<br>
+            200 = Chula Vista<br>
+            300 = Coronado<br>
+            400 = Del Mar<br>
+            500 = El Cajon<br>
+            600 = Encinitas<br>
+            700 = Escondido<br>
+            800 = Imperial Beach<br>
+            900 = La Mesa<br>
+            1000 = Lemon Grove<br>
+            1100 = National City<br>
+            1200 = Oceanside<br>
+            1300 = Poway<br>
+            1400-1499 = City of San Diego Planning Areas<br>
+            1500 = San Marcos<br>
+            1600 = Santee<br>
+            1700 = Solona Beach<br>
+            1800 = Vista<br>
+            1900-1999 = County of San Diego Planning Areas
+		</td>
+	</tr>
+	<tr>
+		<td>HNODE</td>
+		<td>Unique node number for Tranplan highway models.</td>
+	</tr>
+	<tr>
+		<td>IYR</td>
+		<td>Initial year that node first exists.</td>
+	</tr>
+	<tr>
+		<td>IJUR</td>
+		<td>
+			Initial intersection control jurisdiction where:<br>
+            1 = State facilities<br>
+            2 = Congestion Management Plan (CMP)<br>
+            3 = Regional Arterial System (RAS)<br>
+            4 = Regionally Significant Arterials<br>
+            5 = Local facilities
+		</td>
+	</tr>
+	<tr>
+		<td>ICNT</td>
+		<td>
+			Intersection control type where:<br>
+            0 = No Control<br>
+            1 = Traffic Control<br>
+            2 = All-Way Stop Sign<br>
+            3 = Two-Way Stop Sign<br>
+            4 = Ramp Meter<br>
+            5 = Ramp Meter with HOV lane meter<br>
+            6 = Light Rail Crossing<br>
+            7 = Toll Booth<br>
+            8 = Prevent Control
+		</td>
+	</tr>
+	<tr>
+		<td>TAP</td>
+		<td>
+			Transit Access Point, where:<br>
+			0 = Not a transit access point<br>
+			1-2500 = Transit access point
+		</td>
+	</tr>
+	<tr>
+		<td>TNODE</td>
+		<td>Unique node number for Tranplan transit models.</td>
+	</tr>
+	<tr>
+		<td>FZONE4</td>
+		<td>Fare zone for commuter rail.</td>
+	</tr>
+	<tr>
+		<td>FZONE6</td>
+		<td>Fare zone for limited bus.</td>
+	</tr>
+	<tr>
+		<td>FZONE7</td>
+		<td>Fare zone for express bus.</td>
+	</tr>
+	<tr>
+		<td>ISTOP</td>
+		<td>
+			Initial stop type, where:<br>
+            0,1 = No Stop<br>
+            4 = Commuter Rail<br>
+            5 = Light Rail<br>
+            6 = Yellow Car BRT<br>
+            7 = Red Car BRT<br>
+            8 = Limited Express<br>
+            9 = Express<br>
+            10 = Local
+		</td>
+	</tr>
+	<tr>
+		<td>IPARK</td>
+		<td>NO LONGER VALID</td>
+	</tr>
+	<tr>
+		<td>ITT</td>
+		<td>
+			Initial timed-transfer conditions, where:<br>
+            0 = Route not timed<br>
+            1 = Routes timed<br>
+            7 = San Ysidro Border
+		</td>
+	</tr>
+	<tr>
+		<td>USTOP</td>
+		<td>Upgrade stope type.</td>
+	</tr>
+	<tr>
+		<td>UPARK</td>
+		<td>NO LONGER VALID.</td>
+	</tr>
+	<tr>
+		<td>WVOL</td>
+		<td>Walk Access On/Offs; not used in input.</td>
+	</tr>
+	<tr>
+		<td>AVOL</td>
+		<td>Auto Access On/Offs; not used in input.</td>
+	</tr>
+	<tr>
+		<td>XVOL</td>
+		<td>Transfer Access On/Offs; not used in input.</td>
+	</tr>
+	<tr>
+		<td>TVOL</td>
+		<td>Total Access On/Offs; not used in input.</td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Transit Mode Parameters
+### `MODE5TOD.dbf`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>MODE_NAME</td>
+		<td>
+			Line haul mode name:<br>
+            Transfer<br>
+            Center City Walk<br>
+            Walk Access<br>
+            Commuter Rail<br>
+            Light Rail<br>
+            Regional BRT (Yellow)<br>
+            Regional BRT (Red)<br>
+            Limited Express<br>
+            Express<br>
+            Local
+		</td>
+	</tr>
+	<tr>
+		<td>MODE_ID</td>
+		<td>
+			Mode ID<br>
+            1 = Transfer<br>
+            2 = Center City Walk<br>
+            3 = Walk Access<br>
+            4 = Commuter Rail<br>
+            5 = Light Rail<br>
+            6 = Regional BRT (Yellow)<br>
+            7 = Regional BRT (Red)<br>
+            8 = Limited Express<br>
+            9 = Express<br>
+            10 = Local
+		</td>
+	</tr>
+	<tr>
+		<td>PREMODE</td>
+		<td>
+			Premium Transit mode?<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>EXPBSMODE</td>
+		<td>
+			Express bus mode?<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+		<td>LOCMODE</td>
+		<td>
+			Local bus mode?<br>
+			0 = No<br>
+			1 = Yes
+		</td>
+	</tr>
+	<tr>
+        <td>OP_TRNTIME</td>
+        <td>
+            Off peak transcad matrix used by mode:<br>
+            *oploctime<br>
+            *oppretime
+        </td>
+    </tr>
+    <tr>
+        <td>AM_TRNTIME</td>
+        <td>
+            AM peak transcad matrix used by mode:<br>
+            *amloctime<br>
+            *ampretime
+        </td>
+    </tr>
+    <tr>
+        <td>PM_TRNTIME</td>
+        <td>
+            PM peak transcad matrix used by mode:<br>
+            *pmloctime<br>
+            *pmpretime
+        </td>
+    </tr>
+    <tr>
+        <td>MODE_ACCES</td>
+        <td>Mode of access (1)</td>
+    </tr>
+    <tr>
+        <td>MODE_EGRES</td>
+        <td>Mode of egress (1)</td>
+    </tr>
+    <tr>
+        <td>WT_IVTPK</td>
+        <td>Weight for peak in-vehicle time: 1, 1.5, or 1.8</td>
+    </tr>
+    <tr>
+        <td>WT_FWTPK</td>
+        <td>Weight for peak first wait time: 1, 1.5</td>
+    </tr>
+    <tr>
+        <td>WT_XWTPK</td>
+        <td>Weight for peak transfer wait time: 1, 3</td>
+    </tr>
+    <tr>
+        <td>WT_FAREPK</td>
+        <td>Weight for peak fare: 0.46, 0.60, 0.63, 0.67, 1</td>
+    </tr>
+    <tr>
+        <td>WT_IVTOP</td>
+        <td>Weight for off-peak in-vehicle time: 1, 1.5, or 1.6</td>
+    </tr>
+    <tr>
+        <td>WT_FWTOP</td>
+        <td>Weight for off-peak first wait time: 1, 1.5</td>
+    </tr>
+    <tr>
+        <td>WT_XWTOP</td>
+        <td>Weight for off-peak transfer wait time: 1, 3</td>
+    </tr>
+    <tr>
+        <td>WT_FAREOP</td>
+        <td>Weight for off-peak fare: 0.23, 0.51, 0.52, 0.54, 0.58, 1</td>
+    </tr>
+    <tr>
+        <td>FARE</td>
+        <td>Transit fare: $0, $1.25, $1.50, $2.50, $3.00, $3.50</td>
+    </tr>
+    <tr>
+        <td>DWELLTIME</td>
+        <td>Dwell time: 0, 0.3, 0.5</td>
+    </tr>
+    <tr>
+        <td>FARETYPE</td>
+        <td>
+            Fare Type:<br>
+            1 = Bus<br>
+            2 = Rail
+        </td>
+    </tr>
+    <tr>
+        <td>FAREFIELD</td>
+        <td>
+            Fare Field:<br>
+            coaster fare<br>
+            lightrail fare
+        </td>
+    </tr>
+    <tr>
+        <td>CRMODE</td>
+        <td>Boolean if Commuter rail available</td>
+    </tr>
+    <tr>
+        <td>LRMODE</td>
+        <td>Boolean if light rail available</td>
+    </tr>
+    <tr>
+        <td>XFERPENTM</td>
+        <td>Transfer Penalty time: 5 minutes</td>
+    </tr>
+    <tr>
+        <td>WTXFERTM</td>
+        <td>Transfer Wait time: 1 minute</td>
+    </tr>
+    <tr>
+        <td>TRNTIME_EA</td>
+        <td>Early AM transit time impedance</td>
+    </tr>
+    <tr>
+        <td>TRNTIME_AM</td>
+        <td>AM transit time impedance</td>
+    </tr>
+    <tr>
+        <td>TRNTIME_MD</td>
+        <td>Midday transit time impedance</td>
+    </tr>
+    <tr>
+        <td>TRNTIME_PM</td>
+        <td>PM transit time impedance</td>
+    </tr>
+    <tr>
+        <td>TRNTIME_EV</td>
+        <td>Evening transit time impedance</td>
+    </tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Fares to Coaster
+### `special_fares.txt`
+
+```
+boarding_cost:
+   base: 
+       - {line: "398104", cost: 3.63}
+       - {line: "398204", cost: 3.63}
+   stop_increment:
+       - {line: "398104", stop: "SORRENTO VALLEY", cost: 0.46}
+       - {line: "398204", stop: "SORRENTO VALLEY", cost: 0.46}
+in_vehicle_cost: 
+   - {line: "398104", from: "SOLANA BEACH", cost: 0.45}
+   - {line: "398104", from: "SORRENTO VALLEY", cost: 0.45}
+   - {line: "398204", from: "OLD TOWN",  cost: 0.45}
+   - {line: "398204", from: "SORRENTO VALLEY", cost: 0.45}
+day_pass: 4.54
+regional_pass: 10.90
+```
+
+<a href="#top">Go To Top</a>
+
+### Transit Pass Cost
+### `PASSES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>pass_type</td>
+		<td>Pass category</td>
+	</tr>
+	<tr>
+		<td>cost</td>
+		<td>Cost of pass</td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Cross Border Model Tour Purpose Distribution
+### `CROSSBORDER_TOURPURPOSE_CONTROL.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Purpose</td>
+		<td>
+			Cross border tour purpose, where:<br>
+			0 = Work<br>
+			1 = School<br>
+			2 = Cargo<br>
+			3 = Shop<br>
+			4 = Visit<br>
+			5 = Other
+		</td>
+	</tr>
+	<tr>
+		<td>Description</td>
+		<td>Description of cross border tour purpose.</td>
+	</tr>
+	<tr>
+		<td>0</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>1</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>2</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>3</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>4</td>
+		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Zone Centroid Coordinates
+### TAZCENTROIDS_CVM.CSV
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>taz</td>
+		<td>TAZ ID for Centroids</td>
+	</tr>
+	<tr>
+		<td>x_coord_spft</td>
+		<td>X coordinate for centroid in state plane feet.</td>
+	</tr>
+	<tr>
+		<td>y_coord_spft</td>
+		<td>Y coordinate for centroid in state plane feet.</td>
+	</tr>
+	<tr>
+		<td>x_coord_albers</td>
+		<td>X coordinate for centroid in albers.</td>
+	</tr>
+	<tr>
+		<td>y_coord_albers</td>
+		<td>Y coordinate for centroid in albers.</td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Commercial Vehicle Model Parameters
+*Typical structure for Commercial Vehicle Model Parameters file*
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Model</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Alternative</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Matrix</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Index1</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Index2</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Value</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Comment</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Comment2</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Comment3</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Comment4</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Comment5</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>End</td>
+		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Parameters by Scenario Years
+### `PARAMETERSBYYEARS.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>year</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>aoc.fuel</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>aoc.maintenance</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>airport.SAN.enplanements</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>airport.SAN.connecting</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>airport.SAN.airportMgra</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>airport.CBX.enplanements</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>airport.CBX.connecting</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>airport.CBX.airportMgra</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>crossBorder.tours</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>crossBorders.sentriShare</td>
+		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Arrival and Departure Distribution by Non-Mandatory Tour Purpose
+### `NON_MAND_TOURS_ARRDEP_DISTBN.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Purpose</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>OutboundPeriod</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ReturnPeriod</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Percent</td>
+		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Accessibility Input for Transponder Model
+### `TRANSPONDERMODELACCESSIBILITIES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>TAZ</td>
+		<td>TAZ ID</td>
+	</tr>
+	<tr>
+		<td>AVGTTS</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>DIST</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>PCTDETOUR</td>
+		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Zonal Data for Commercial Vehicle Model
+### `ZONAL PROPERTIES CVM.CSV`
+
+<table>
+	<tr>
+		<td>TAZ</td>
+		<td>TAZ ID</td>
+	</tr>
+	<tr>
+		<td>Pop</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Income</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Area_SqMi</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>x-meters</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>y-meters</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>EmpDens</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>PopDens</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>TotEmp</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Military</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>CVM_IN</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>CVM_RE</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>CVM_SV</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>CVM_TH</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>CVM_WH</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>CVM_GO</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>CVM_LU_Type</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>SqrtArea</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>CVM_LU_Low</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>CVM_LU_Res</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>CVM_LU_Ret</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>CVM_LU_Ind</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>CVM_LU_Emp</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Emp_LU_Lo</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Emp_LU_Re</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Emp_LU_RC</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Emp_LU_In</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Emp_LU_EN</td>
+		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Tour Access Data for Commercial Vehicle Model
+### `CVMTOURSACCESS.CSV`
+
+<table>
+    <tr>
+        <td>Taz</td>
+        <td>TAZ ID</td>
+    </tr>
+    <tr>
+        <td>Acc_HE</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Acc_HP</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Acc_LE</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Acc_LP</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Acc_ME</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Acc_MP</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>EmpDensCap</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>FA_AM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>FA_MD</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>FA_OE</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>FA_OL</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>FA_PM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>FA_Ship</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>FA_ToursEmp</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>GO_AM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>GO_MD</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>GO_OE</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>GO_OL</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>GO_PM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>GO_Ship</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>GO_ToursEmp</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>IN_AM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>IN_MD</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>IN_OE</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>IN_OL</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>IN_PM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>IN_Ship</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>IN_ToursEmp</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>LnJobs30</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Over3K_GO</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Over3K_IN</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Over3K_RE</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Over3K_SV</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Over3K_TH</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Over3K_WH</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>PctGO</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>PctIN</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>PctRE</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>PctSV</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>PctTH</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>PctWH</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>PopDensCap</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>REZone</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>RE_AM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>RE_MD</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>RE_OE</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>RE_OL</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>RE_PM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>RE_Ship</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>RE_ToursEmp</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>SV_AM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>SV_MD</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>SV_OE</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>SV_OL</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>SV_PM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>SV_Ship</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>SV_ToursEmp</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>TH_AM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>TH_MD</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>TH_OE</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>TH_OL</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>TH_PM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>TH_Ship</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>TH_ToursEmp</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>WH_AM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>WH_MD</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>WH_OE</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>WH_OL</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>WH_PM</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>WH_Ship</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>WH_ToursEmp</td>
+        <td> </td>
     </tr>
 </table>
 
