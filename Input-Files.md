@@ -654,7 +654,7 @@ The table below contains brief descriptions of the input files required to execu
 	<td colspan="5"><a id="Other"><b>Other</b></a></td>
     </tr>
     <tr>
-    	<td><a href="#parameters-by-years">parametersByYears.csv</a></td>
+    	<td><a href="#parameters-by-scenario-years">parametersByYears.csv</a></td>
     	<td>Parameters by scenario years. Includes AOC, aiport enplanements, cross-border tours, cross-border sentri share.</td>
     	<td>CSV</td>
     	<td></td>
