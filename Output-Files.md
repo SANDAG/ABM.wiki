@@ -134,17 +134,17 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td>Gen and trip sum.csv</td>
+		<td><a href="#commercial-vehicle-trips">Gen and trip sum.csv</a></td>
 		<td>Commercial vehicle trips</td>
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td>bikeMgraLogsum.csv</td>
+		<td><a href="#bicycle-mgra-logsum-calculations">bikeMgraLogsum.csv</a></td>
 		<td></td>
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td>bikeTazLogsum.csv</td>
+		<td><a href="#bicycle-taz-logsum-calculations">bikeTazLogsum.csv</a></td>
 		<td></td>
 		<td>CSV</td>
 	</tr>
@@ -310,12 +310,12 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>SHP</td>
 	</tr>
 	<tr>
-		<td>tapLines.csv</td>
+		<td><a href="#transit-lines-per-tap">tapLines.csv</a></td>
 		<td></td>
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td>Temp_tazdata_cvm.csv</td>
+		<td><a href="#commercial-vehicle-model-taz-data">Temp_tazdata_cvm.csv</a></td>
 		<td></td>
 		<td>CSV</td>
 	</tr>
@@ -350,12 +350,12 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td>walkMgraEquivMinutes.csv</td>
+		<td><a href="#mgra-equivalent-walk-time-minutes">walkMgraEquivMinutes.csv</a></td>
 		<td></td>
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td>walkMgraTapEquivMinutes.csv</td>
+		<td><a href="#mgra-and-tap-equivalent-walk-minutes">walkMgraTapEquivMinutes.csv</a></td>
 		<td></td>
 		<td>CSV</td>
 	</tr>
@@ -3124,7 +3124,7 @@ VOT = LOW, MED, HIGH*
 
 <a href="#top">Go To Top</a>
 
-<i = id="household_av_trip"></i>
+<a id="household_av_trip"></i>
 ### Household Autonomous Vehicle Trip Data
 ### `HOUSEHOLDAVTRIPS.CSV`
 
@@ -4213,6 +4213,492 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 	</tr>
 	<tr>
 		<td>Fuel DSL (1000 gal)</td>
+		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Commercial Vehicle Trips
+### `GEN AND TRIPS SUM.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Industry</td>
+		<td>
+			Industrial sector:<br>
+			FA = Fleet Allocator<br>
+			GO = Government Office<br>
+			IN = Industry<br>
+			RE = Retail<br>
+			SV = Service<br>
+			TH = Transport<br>
+			WH = Wholesale
+		</td>
+	</tr>
+	<tr>
+		<td>Mode</td>
+		<td>
+			Trip mode:<br>
+			L = Light Vehicle<br>
+			I = Intermediate Truck<br>
+			M = Medium Truck<br>
+			H = Heavy Truck
+		</td>
+	</tr>
+	<tr>
+		<td>Purpose</td>
+		<td>
+			Trip purpose:<br>
+			G = Goods<br>
+			S = Service<br>
+			O = Other
+		</td>
+	</tr>
+	<tr>
+		<td>Toll</td>
+		<td>
+			Toll or non-toll<br>
+			NT = Non-Toll
+		</td>
+	</tr>
+	<tr>
+		<td>TollAv</td>
+		<td>Boolean of toll availability</td>
+	</tr>
+	<tr>
+		<td>Time</td>
+		<td>
+			<table>
+				<tr>
+					<th>Time Period</th>
+					<th>Description</th>
+				</tr>
+				<tr>
+					<td>CVM_&lt;&lt;time_period&gt;&gt;:LT</td>
+					<td>Light trucks toll eligible</td>
+				</tr>
+				<tr>
+					<td>CVM_&lt;&lt;time_period&gt;&gt;:IT</td>
+					<td>Intermediate trucks toll eligible</td>
+				</tr>
+				<tr>
+					<td>CVM_&lt;&lt;time_period&gt;&gt;:MT</td>
+					<td>Medium trucks toll eligible</td>
+				</tr>
+				<tr>
+					<td>CVM_&lt;&lt;time_period&gt;&gt;:HT</td>
+					<td>Heavy trucks toll eligible</td>
+				</tr>
+				<tr>
+					<td>CVM_&lt;&lt;time_period&gt;&gt;:LNT</td>
+					<td>Light trucks not toll eligible</td>
+				</tr>
+				<tr>
+					<td>CVM_&lt;&lt;time_period&gt;&gt;:INT</td>
+					<td>Intermediate trucks not toll eligible</td>
+				</tr>
+				<tr>
+					<td>CVM_&lt;&lt;time_period&gt;&gt;:MNT</td>
+					<td>Medium trucks not toll eligible</td>
+				</tr>
+				<tr>
+					<td>CVM_&lt;&lt;time_period&gt;&gt;:HNT</td>
+					<td>Heavy trucks not toll eligible</td>
+				</tr>
+				<tr>
+					<td colspan="2">
+						<i>
+							where time_period = EA, AM, MD, PM, EV
+						</i>
+					</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+	<tr>
+		<td>TAZ</td>
+		<td>TAZ ID</td>
+	</tr>
+	<tr>
+		<td>Tours</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Trips</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Dist</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Intra</td>
+		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Bicycle MGRA Logsum Calculations
+### `BIKEMGRALOGSUM.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>i</td>
+		<td>Origin MGRA</td>
+	</tr>
+	<tr>
+		<td>j</td>
+		<td>Destination MGRA</td>
+	</tr>
+	<tr>
+		<td>logsum</td>
+		<td>Bicycle Logsum for MGRA</td>
+	</tr>
+	<tr>
+		<td>time</td>
+		<td>Travel time between MGRAs</td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Bicycle TAZ Logsum Calculations
+### `BIKETAZLOGSUM.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>i</td>
+		<td>Origin TAZ</td>
+	</tr>
+	<tr>
+		<td>j</td>
+		<td>Destination TAZ</td>
+	</tr>
+	<tr>
+		<td>logsum</td>
+		<td>Bicycle Logsum for TAZ</td>
+	</tr>
+	<tr>
+		<td>time</td>
+		<td>Travel time between TAZs</td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Transit Lines per TAP
+### `TAPLINES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>TAP</td>
+		<td>Origin TAZ</td>
+	</tr>
+	<tr>
+		<td>LINES</td>
+		<td>Transit lines serving TAP</td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Commercial Vehicle Model TAZ Data
+### `TEMP_TAZDATA_CVM.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<table cellspacing=0 border=1>
+	<tr>
+		<td>taz</td>
+		<td>TAZ ID</td>
+	</tr>
+	<tr>
+		<td>pop</td>
+		<td>Total population</td>
+	</tr>
+	<tr>
+		<td>hh</td>
+		<td>Total number of households</td>
+	</tr>
+	<tr>
+        <td>i1</td>
+        <td>Number of households with income less than $15,000 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i2</td>
+        <td>Number of households with income $15,000-$29,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i3</td>
+        <td>Number of households with income $30,000-$44,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i4</td>
+        <td>Number of households with income $45,000-$59,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i5</td>
+        <td>Number of households with income $60,000-$74,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i6</td>
+        <td>Number of households with income $75,000-$99,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i7</td>
+        <td>Number of households with income $100,000-$124,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i8</td>
+        <td>Number of households with income $125,000-$149,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i9</td>
+        <td>Number of households with income $150,000-$199,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i10</td>
+        <td>Number of households with income $200,000 or more ($2007)</td>
+    </tr>
+	<tr>
+		<td>emp_total</td>
+		<td>Total Employment</td>
+	</tr>
+	<tr>
+		<td>emp_fed_mil</td>
+		<td>Federal Military Activity</td>
+	</tr>
+	<tr>
+		<td>sqmile</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>land_sqmile</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Emp_IN</td>
+		<td>Industrial Employment</td>
+	</tr>
+	<tr>
+		<td>Emp_RE</td>
+		<td>Retail Employment</td>
+	</tr>
+	<tr>
+		<td>Emp_SV</td>
+		<td>Service Employment</td>
+	</tr>
+	<tr>
+		<td>Emp_TU</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Emp_WH</td>
+		<td>Wholesale Employment</td>
+	</tr>
+	<tr>
+		<td>Emp_OFF</td>
+		<td>Office Employment</td>
+	</tr>
+	<tr>
+		<td>HHIncome</td>
+		<td>Household Income</td>
+	</tr>
+	<tr>
+		<td>EmpDens</td>
+		<td>Employment Density</td>
+	</tr>
+	<tr>
+		<td>PopDens</td>
+		<td>Population Density</td>
+	</tr>
+	<tr>
+		<td>Per/Emp</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Emp_ServRet_Pct</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Ret_ServRet</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Emp_Office</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Low Density</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Residential</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Commercial</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Industrial</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Employment Node</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Industrial_pct</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>TU_pct</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Wholesale_pct</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Retail_pct</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Service_pct</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>Office_pct</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>E500_Industrial</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>E500_TU</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>E500_Wholesale</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>E500_Retail</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>E500_Service</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>E500_Office</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>RetailZone</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>ZoneType</td>
+		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### MGRA Equivalent Walk Time Minutes
+### `WALKMGRAEQUIVMINUTES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>I</td>
+		<td>Origin MGRA</td>
+	</tr>
+	<tr>
+		<td>J</td>
+		<td>Destination MGRA</td>
+	</tr>
+	<tr>
+		<td>Perceived</td>
+		<td>Perceived walk time</td>
+	</tr>
+	<tr>
+		<td>Actual</td>
+		<td>Actual walk time</td>
+	</tr>
+	<tr>
+		<td>Gain</td>
+		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### MGRA and TAP Equivalent Walk Minutes
+### `WALKMGRATAPEQUIVMINUTES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>MGRA</td>
+		<td>MGRA ID</td>
+	</tr>
+	<tr>
+		<td>TAP</td>
+		<td>TAP ID</td>
+	</tr>
+	<tr>
+		<td>boardingPerceived</td>
+		<td>Perceived boarding time</td>
+	</tr>
+	<tr>
+		<td>boardingActual</td>
+		<td>Actual boarding time</td>
+	</tr>
+	<tr>
+		<td>alightingPerceived</td>
+		<td>Perceived alighting time</td>
+	</tr>
+	<tr>
+		<td>alightingActual</td>
+		<td>Actual alighting time</td>
+	</tr>
+	<tr>
+		<td>boardingGain</td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>alightingGain</td>
 		<td></td>
 	</tr>
 </table>
