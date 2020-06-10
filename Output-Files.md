@@ -4428,7 +4428,6 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 		<th>Column Name</th>
 		<th>Description</th>
 	</tr>
-	<table cellspacing=0 border=1>
 	<tr>
 		<td>taz</td>
 		<td>TAZ ID</td>
