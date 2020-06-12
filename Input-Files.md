@@ -713,7 +713,6 @@ The table below contains brief descriptions of the input files required to execu
         <td></td>
     </tr>
     <tr>
-    	Tour Access Data for Commercial Vehicle Model
     	<td><a href="#tour-access-data-for-commercial-vehicle-model">CVMToursAccess.csv</a></td>
     	<td></td>
     	<td>CSV</td>
@@ -1376,7 +1375,10 @@ The table below contains brief descriptions of the input files required to execu
     </tr>
     <tr>
         <td>unittype</td>
-        <td>Household unit type. Prsently set to 0.</td>
+        <td>Household unit type:<br>
+            0 = Non-GQ Household<br>
+            1 = GQ Household
+        </td>
     </tr>
     <tr>
         <td>version</td>
@@ -1421,11 +1423,16 @@ The table below contains brief descriptions of the input files required to execu
     </tr>
     <tr>
         <td>sex</td>
-        <td>Gender of person 1 = Male, 2 = Female</td>
+        <td>
+            Gender of person<br>
+            1 = Male<br>
+            2 = Female
+        </td>
     </tr>
     <tr>
         <td>military</td>
         <td>
+            Military status of person:<br>
             0 = N/A Less than 17 Years Old<br>
             1 = Yes, Now on Active Duty<br>
             2 = Yes, on Active Duty in Past, but Not Now<br>
@@ -1436,6 +1443,7 @@ The table below contains brief descriptions of the input files required to execu
     <tr>
         <td>pemploy</td>
         <td>
+            Employment status of person:<br>
             1 = Employed Full-Time<br>
             2 = Employed Part-Time<br>
             3 = Unemployed or Not in Labor Force<br>
@@ -1445,6 +1453,7 @@ The table below contains brief descriptions of the input files required to execu
     <tr>
         <td>pstudent</td>
         <td>
+            Student status of person:<br>
             1 = Pre K-12<br>
             2 = College Undergrad+Grad and Prof. School<br>
             3 = Not Attending School
@@ -1453,6 +1462,7 @@ The table below contains brief descriptions of the input files required to execu
     <tr>
         <td>ptype</td>
         <td>
+            Person type:
             <table>
                 <tr>
                     <th>ptype_desc</th>
@@ -1503,14 +1513,12 @@ The table below contains brief descriptions of the input files required to execu
                     </td>
                 </tr>
             </table>
-
-<a href="#top">Go To Top</a>
         </td>
     </tr>
     <tr>
         <td>educ</td>
         <td>
-            Educational Attainment:<br>
+            Educational attainment:<br>
             0 = N/A (Under 3 years)<br>
             1 = No schooling completed<br>
             2 = Nursery school to 4th grade<br>
@@ -1533,6 +1541,7 @@ The table below contains brief descriptions of the input files required to execu
     <tr>
         <td>grade</td>
         <td>
+            School grade of person:<br>
             0 = N/A (not attending school)<br>
             1 = Nursery school/preschool<br>
             2 = Kindergarten<br>
@@ -1562,6 +1571,7 @@ The table below contains brief descriptions of the input files required to execu
     <tr>
         <td>weeks</td>
         <td>
+            Weeks worked in 2010:<br>
             0 = N/A (less than 16 years old/did not work in past 12 months)<br>
             1 = 50 to 52 weeks<br>
             2 = 48 to 49 weeks<br>
@@ -1584,6 +1594,7 @@ The table below contains brief descriptions of the input files required to execu
     <tr>
         <td>race1p</td>
         <td>
+            Race of person:<br>
             1 = White Alone<br>
             2 = Black or African American Alone<br>
             3 = American Indian Alone<br>
@@ -1611,19 +1622,11 @@ The table below contains brief descriptions of the input files required to execu
     </tr>
     <tr>
         <td>timeFactorWork</td>
-        <td></td>
+        <td>Mode chocie factor for the in-vehicle time coefficient; drawn from a lognormal distribution. If value does not exist, it is calculated in the CT-RAMP Java software and appended to the person CSV file.</td>
     </tr>
     <tr>
         <td>timeFactorNonWork</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>activity_pattern_id</td>
-        <td>
-            0 = Home<br>
-            1 = Non-Mandatory<br>
-            2 = Mandatory
-        </td>
+        <td>Mode choice factor for the in-vehicle time coefficient; drawn from a lognormal distribution. If value does not exist, it is calculated in the CT-RAMP Java software and appended to the person CSV file.</td>
     </tr>
 </table>
 

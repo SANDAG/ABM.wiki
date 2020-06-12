@@ -667,24 +667,29 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			Student category:<br>
 			1 = Preschool and K-12<br>
 			2 = University/College<br>
-			3 = Non-student (Workers/Non-workers)
+			3 = Non-Student (Workers/Non-Workers)
 		</td>
 	</tr>
 	<tr>
 		<td>WorkSegment</td>
 		<td>
-			Work segment = work district:<br>
+			Work segment = Work Occupation Category:<br>
 			-1 = non-worker<br>
-			0 – 5 = work district<br>
-			99999 = work-at-home
+			0 = Management Business Science and Arts Labor<br>
+			1 = Services Labor<br>
+			2 = Sales and Office Labor<br>
+			3 = Natural Resources Construction and Maintenance Labor<br>
+			4 = Production Transportation and Material Moving Labor<br>
+			5 = Military Labor<br>
+			99999 = Work-at-Home
 		</td>
 	</tr>
 	<tr>
 		<td>SchoolSegment</td>
 		<td>
-			School Segment = school district:<br>
-			-1 = non-student<br>
-			0 – 56 = school district<br>
+			School Segment = School District:<br>
+			-1 = Non-Student<br>
+			0 – 56 = School District<br>
 			88888 = home schooling
 		</td>
 	</tr>
@@ -692,8 +697,8 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>WorkLocation</td>
 		<td>
 			Work location MGRA<br>
-			-1 = non-worker<br>
-			99999 = work-at-home
+			-1 = Non-Worker<br>
+			99999 = Work-at-Home
 		</td>
 	</tr>
 	<tr>
@@ -4362,11 +4367,11 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 	</tr>
 	<tr>
 		<td>logsum</td>
-		<td>Bicycle Logsum for MGRA</td>
+		<td>Logsum - a measure of the closeness of the origin and the destination of the trip</td>
 	</tr>
 	<tr>
 		<td>time</td>
-		<td>Travel time between MGRAs</td>
+		<td>Time (in minutes)</td>
 	</tr>
 </table>
 
@@ -4390,11 +4395,11 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 	</tr>
 	<tr>
 		<td>logsum</td>
-		<td>Bicycle Logsum for TAZ</td>
+		<td>Logsum - a measure of the closeness of the origin and the destination of the trip</td>
 	</tr>
 	<tr>
 		<td>time</td>
-		<td>Travel time between TAZs</td>
+		<td>Time (In minutes)</td>
 	</tr>
 </table>
 
