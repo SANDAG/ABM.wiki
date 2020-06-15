@@ -92,4 +92,4 @@ Prior to executing the CT-RAMP model, the user must call these **DOS** commands 
 
 <a href="#top">Go To Top</a>
 
-[Next Section: Properties File](properties-file)
+[Next Section: Input Checker](input-checker)

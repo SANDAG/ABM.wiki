@@ -6,7 +6,7 @@ Activity-based travel models rely on data from a variety of sources (zonal data,
 
 The Input Checker Tool (input checker) was implemented in Python and makes heavy use of the [pandas](http://pandas.pydata.org) and [numpy](http://www.numpy.org) packages. The input checker was integrated into the overall SANDAG AB model as an Emme tool. Specifically, the [input_checker.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/toolbox/import/input_checker.py) Python script itself is called by the [master_run.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/toolbox/master_run.py) Python script. The main inputs to input checker are a list of ABM inputs, a list of QA/QC checks to be performed on these inputs and the actual AB Model inputs. All inputs are read and loaded to memory as pandas DataFrames (2-dimensional data tables). The input checks are specified by the user as pandas expressions which are solved by input checker on the input pandas DataFrames. Input checker generates a LOG file summarizing the results of all of the input checks. 
 
-After having [[created a scenario folder | setup-and-configuration#create-a-scenario-folder]], an input checker (**input_checker**) directory is created within the scenario folder. The **input_checker** directory initially only contains a **config** directory with 2 configuration files: a [list of inputs](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/input_checker/config/inputs_list.csv) and a [list of checks](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/input_checker/config/inputs_checks.csv). After a first successful input checker run, a **logs** directory is created where the LOG and summary text files are stored.
+When [[creating a scenario folder | setup-and-configuration#create-a-scenario-folder]], an input checker (**input_checker**) directory is created within the scenario folder. The **input_checker** directory initially only contains a **config** directory with 2 configuration files: a [list of inputs](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/input_checker/config/inputs_list.csv) and a [list of checks](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/input_checker/config/inputs_checks.csv). After a first successful input checker run, a **logs** directory is created where the LOG and summary text files are stored.
 
 ## Process Overview
 
@@ -219,7 +219,7 @@ Given the input checker was integrated as an Emme tool, users may decide to run 
 
 ![](wiki_images/input_checker_tool.png)
 
-## Analyzing input checker Log
+## Analyzing Input Checker Log
 
 The final output from input checker is a log file which is output to the `input checker/logs` directory. The log file is named as `input checkerLog[RUN_DATE].LOG`. The log file can be opened using any text editor. The results of all checks are summarized in this log file. The following sections describe the organization and details of the log file.
 
@@ -298,3 +298,7 @@ A standard check log is generated for each check. The table below shows the elem
 ### Summary File
 
 In addition to the log file, input checker also produces a text file (`input checkerSummary.txt`) containing a summary of number of input checker fails by their severity levels. 
+
+<a href="#top">Go To Top</a>
+
+[Next Section: Properties File](properties-file)
