@@ -54,7 +54,7 @@ Inputs on which QA/QC checks are to be performed are specified in the `config/in
 	</tr>
 	<tr>
 		<td>Fields</td>
-		<td>The list of attributes to be exported from the Emme network object. Refer to the <a href="../Network-Object-Attributes">Network Object Attributes</a> page for a complete list of attributes per Emme network object. If all Emme network object attributes are desired, the user must specify 'All' for this field. All fields are read for CSV and DBF inputs.</td>
+		<td>The list of attributes to be exported from the Emme network object. Refer to the <a href="Network-Object-Attributes">Network Object Attributes</a> page for a complete list of attributes per Emme network object. If all Emme network object attributes are desired, the user must specify 'All' for this field. All fields are read for CSV and DBF inputs.</td>
 	</tr>
 	<tr>
 		<td>Column_Map</td>
