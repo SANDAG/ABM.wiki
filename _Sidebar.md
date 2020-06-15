@@ -12,6 +12,7 @@
 				<li><a href="scenario-directory">Scenario Directory</li>
 			</ul>
 		<li><a href="run-the-model">Run the Model</a></li>
+		<li><a href="input-checker">Input Checker</a></li>
 		<li>Data Dictionary</li>
 			<ul>
 				<li><a href="properties-file">Main Properties File</a></li>
