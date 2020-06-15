@@ -1386,7 +1386,7 @@ The table below contains brief descriptions of the input files required to execu
     </tr>
     <tr>
         <td>poverty</td>
-        <td></td>
+        <td>Poverty indicator utilized for social equity reports. Percentage value where value &lt;= 2 (200% of the <a href="https://aspe.hhs.gov/2020-poverty-guidelines">Federal Poverty Level</a>) indicates household is classified under poverty.</td>
     </tr>
 </table>
 

@@ -1,9 +1,9 @@
-The table below lists all available attributes for each of the following Emme Network Objects:
+The tables below list all available attributes for each of the following Emme Network Objects:
 
  * <a href="#node-network-object">NODE</a>
  * <a href="#link-network-object">LINK</a>
- * <a href="#transit-line-network-object">TRANSIT_LINE</a>
- * <a href="#transit-segment-network-object">TRANSIT_SEGMENT</a>
+ * <a href="#transit_line-network-object">TRANSIT_LINE</a>
+ * <a href="#transit_segment-network-object">TRANSIT_SEGMENT</a>
 
 ### NODE Network Object
 
