@@ -2,23 +2,23 @@
 
 Activity-based travel models rely on data from a variety of sources (zonal data, highway networks, transit networks, synthetic population, etc). A problem in any of these inputs can affect the accuracy of model outputs and/or can result in run time error(s) during the model run. It is very important that the analyst carefully prepare and review all inputs prior to running the model. However, even with the best of efforts, sometimes errors in input data remain undetected. In order to aid the analyst in the input checking process, an automated Input Checker Tool was developed for use with the AB Model. The following sections describe the setup and application of this tool.
 
-### Input Checker Implementation
+### Input Checker Tool Implementation
 
-The Input Checker Tool (input checker) was implemented in Python and makes heavy use of the [pandas](http://pandas.pydata.org) and [numpy](http://www.numpy.org) packages. The input checker was integrated into the overall SANDAG AB model as an Emme tool. Specifically, the [input_checker.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/toolbox/import/input_checker.py) Python script itself is called by the [master_run.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/toolbox/master_run.py) Python script. The main inputs to input checker are a list of ABM inputs, a list of QA/QC checks to be performed on these inputs and the actual AB Model inputs. All inputs are read and loaded to memory as pandas DataFrames (2-dimensional data tables). The input checks are specified by the user as pandas expressions which are solved by input checker on the input pandas DataFrames. Input checker generates a LOG file summarizing the results of all of the input checks. 
+The Input Checker Tool was implemented in Python and makes heavy use of the [pandas](http://pandas.pydata.org) and [numpy](http://www.numpy.org) packages. The input checker was integrated into the overall SANDAG AB model as an Emme tool. Specifically, the [input_checker.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/toolbox/import/input_checker.py) Python script itself is called by the [master_run.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/toolbox/master_run.py) Python script. The main inputs to the input checker are a list of ABM inputs, a list of QA/QC checks to be performed on these inputs and the actual AB Model inputs. All inputs are read and loaded to memory as pandas DataFrames (2-dimensional data tables). The input checks are specified by the user as pandas expressions which are solved by the input checker on the input pandas DataFrames. The input checker generates a LOG file summarizing the results of all of the input checks. 
 
 When [[creating a scenario folder | setup-and-configuration#create-a-scenario-folder]], an input checker (**input_checker**) directory is created within the scenario folder. The **input_checker** directory initially only contains a **config** directory with 2 configuration files: a [list of inputs](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/input_checker/config/inputs_list.csv) and a [list of checks](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/input_checker/config/inputs_checks.csv). After a first successful input checker run, a **logs** directory is created where the LOG and summary text files are stored.
 
 ## Process Overview
 
-Input checker executes the following steps:
+The input checker executes the following steps:
 
 #### 1. Read Inputs:
 
-First, input checker reads all the inputs specified in the list of inputs and loads them to memory as pandas DataFrames. 
+First, the input checker reads all the inputs specified in the list of inputs and loads them to memory as pandas DataFrames. 
 
 #### 2. Run Checks:
 
-Then, the list of input checks is read. input checker loops through the list of input checks and evaluates the checks as either True (passed) or False (failed). The result of each check is sent to the logging module. The user must specify the severity level of each check as - Fatal, Logical or Warning. 
+Then, the list of input checks is read. The input checker loops through the list of input checks and evaluates the checks as either True (passed) or False (failed). The result of each check is sent to the logging module. The user must specify the severity level of each check as - Fatal, Logical or Warning. 
 
 #### 3. Generate LOG File:
 
@@ -26,11 +26,11 @@ Next, an input checker log file is generated. The input checker log includes res
 
 #### 4. Check for Fatal Errors:
 
-The final step is to check for any fatal errors. When generating the log files, input checker keeps track of the number of failed checks per severity level. If there is a single failed check, with a severity level of fatal, the model run is terminated and the user is notified that input checker has failed. 
+The final step is to check for any fatal errors. When generating the log files, the input checker keeps track of the number of failed checks per severity level. If there is a single failed check, with a severity level of fatal, the model run is terminated and the user is notified that input checker has failed. 
 
 ## Configuring Input Checker
 
-Configuring input checker involves specifying both the inputs and and the checks to be performed on them. This section describes the configuration details of the two settings file - `config/inputs_list.csv` and `config/inputs_checks.csv`.
+Configuring the input checker involves specifying both the inputs and and the checks to be performed on them. This section describes the configuration details of the two settings file - `config/inputs_list.csv` and `config/inputs_checks.csv`.
 
 ### Specifying Inputs
 
@@ -43,11 +43,11 @@ Inputs on which QA/QC checks are to be performed are specified in the `config/in
 	</tr>
 	<tr>
 		<td>Input_Table</td>
-		<td>The name of the input table. The inputs are loaded into input checker memory as data-frames under this name.</td>
+		<td>The name of the input table. The inputs are loaded into the input checker's memory as data-frames under this name.</td>
 	</tr>
 	<tr>
 		<td>Property_Token</td>
-		<td>For each input, its corresponding property token as listed in the <a href="https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/sandag_abm.properties">SANDAG ABM Properties</a> file. For each input's property token, input checker looks up the corresponding file path within the properties file. For Emme objects, this field should be specified as 'NA'.</td>
+		<td>For each input, its corresponding property token as listed in the <a href="https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/sandag_abm.properties">SANDAG ABM Properties</a> file. For each input's property token, the input checker looks up the corresponding file path within the properties file. For Emme objects, this field should be specified as 'NA'.</td>
 	<tr>
 		<td>Emme_Object</td>
 		<td>The name of the Emme network object whose attributes must be exported. Must be specified as 'NA' for non Emme network objects (i.e. CSV or DBF). The input checker is currently capable of reading the following Emme network objects: <b>NODE</b>, <b>LINK</b>, <b>TRANSIT_LINE</b>, and <b>TRANSIT_SEGMENT</b></td>
@@ -66,13 +66,13 @@ Inputs on which QA/QC checks are to be performed are specified in the `config/in
 	</tr>
 </table>
 
-All non Emme network object inputs must be in either CSV or DBF format. For the Emme-based SANDAG ABM network inputs, an Emme database (i.e. Emmebank) contains the combined traffic and transit networks along with their associated attributes (Refer to the [Setup and Configuration](setup-and-configuration) page for more information on the Emme database). Given input checker is called from an opened Emme Modeller instance, the input checker tool has full access to the Emme database, scenarios and network. The input checker loads the Emme database, base scenario and network and then obtains attributes of the specified Emme network objects. The user must specify each input as an Emme object (e.g. LINK) or either a CSV or DBF file in the `inputs` or `uec` sub-directories. The CSV inputs are read into memory from the specified sub-directory. If defined, columns are renamed as per user specifications in the **Column_Map** column. 
+All non Emme network object inputs must be in either CSV or DBF format. For the Emme-based SANDAG ABM network inputs, an Emme database (i.e. Emmebank) contains the combined traffic and transit networks along with their associated attributes (Refer to the [Setup and Configuration](setup-and-configuration) page for more information on the Emme database). Given the input checker is called from an opened Emme Modeller instance, the input checker tool has full access to the Emme database, scenarios and network. The input checker loads the Emme database, base scenario and network and then obtains attributes of the specified Emme network objects. The user must specify each input as an Emme object (e.g. LINK) or either a CSV or DBF file in the `inputs` or `uec` sub-directories. The CSV inputs are read into memory from the specified sub-directory. If defined, columns are renamed as per user specifications in the **Column_Map** column. 
 
-*The user has an option to comment out inputs that should not to be loaded. To comment out a line in* `inputs_list.csv`*, add a "#" in front of the table name. All inputs whose table name starts with a "#" are ignored by input checker*
+*The user has an option to comment out inputs that should not to be loaded. To comment out a line in* `inputs_list.csv`*, add a "#" in front of the table name. All inputs whose table name starts with a "#" are ignored by the input checker*
 
 ### Specifying Checks
 
-The QA/QC checks to be performed on the ABM inputs are specified in the `config/checks_list.csv` file. Each row in `checks_list.csv` represents a specific operation to be performed on a specific input listed in `inputs_list.csv`. The listed operations are evaluated from top to bottom. Each operation can be classified as a `Test` or `Calculation`. For `Test` operations, the pandas expression is evaluated and the result is sent to the logging module of input checker for logging. For `Calculation` operations, the pandas expression is evaluated and the result is stored as a Python object to be referenced by subsequent operations. The table below describes the various tokens that users must specify for each `Test` or `Calculation` operation:
+The QA/QC checks to be performed on the ABM inputs are specified in the `config/checks_list.csv` file. Each row in `checks_list.csv` represents a specific operation to be performed on a specific input listed in `inputs_list.csv`. The listed operations are evaluated from top to bottom. Each operation can be classified as a `Test` or `Calculation`. For `Test` operations, the pandas expression is evaluated and the result is sent to the logging module of the input checker for logging. For `Calculation` operations, the pandas expression is evaluated and the result is stored as a Python object to be referenced by subsequent operations. The table below describes the various tokens that users must specify for each `Test` or `Calculation` operation:
 
 <table>
 	<tr>
@@ -119,11 +119,11 @@ The QA/QC checks to be performed on the ABM inputs are specified in the `config/
 
 ### Severity Levels
 
-An important step in specifying checks is assigning a severity level to each check. Input checker allows the user to specify three severity levels for each QA/QC check - Fatal, Logical, Warning. Careful thought must be given while assigning severity level to each check. Some general principles to help decide the severity level of a check are described below:
+An important step in specifying checks is assigning a severity level to each check. The input checker allows the user to specify three severity levels for each QA/QC check - Fatal, Logical, Warning. Careful thought must be given while assigning severity level to each check. Some general principles to help decide the severity level of a check are described below:
 
 ##### Fatal
 
-If input checker fails a fatal check, it returns an exit code of 2 to the main ABM procedure, causing the ABM run to halt. Therefore, the analyst should only set the severity level of Fatal for checks that must pass in order to proceed with a model run.
+If the input checker fails a fatal check, it returns an exit code of 2 to the main ABM procedure, causing the ABM run to halt. Therefore, the analyst should only set the severity level of Fatal for checks that must pass in order to proceed with a model run.
 
 ##### Logical
 
@@ -141,7 +141,7 @@ The success or failure of a check is decided based on the test result. In case o
 
 #### Conventions for Writing Expressions
 
-Rules and conventions for writing input checker expressions are summarized below:
+Rules and conventions for writing the input checker expressions are summarized below:
 
 * Expressions must be a valid Python/pandas expression
 * Expressions must be designed to evaluate to `FALSE` to indicate any errors in data
@@ -151,7 +151,7 @@ Rules and conventions for writing input checker expressions are summarized below
 * Expressions must use the same field names as specified in `inputs_list.csv`. If a column map was specified, then the new names must be used
 * Expressions can be looped over a list of `Test_Vals` to reduce number of expressions
 * The *Report_Statistic* must also be a valid Python/pandas expression and must evaluate to a single numeric value
-* Expressions can be commented by adding a "#" in front of the `Test` name. All checks whose test name starts with a "#" are ignored by input checker
+* Expressions can be commented by adding a "#" in front of the `Test` name. All checks whose test name starts with a "#" are ignored by the input checker
 
 #### Example Expressions
 
@@ -213,19 +213,19 @@ While most of the above checks apply to link and node level attributes, some che
 
 The design of network level checks will depend on the transportation modeling software being used.
 
-## Running Input Checker
+## Running the Input Checker
 
-Given the input checker was integrated as an Emme tool, users may decide to run or skip input checker prior to running the SANDAG AB model via the **Master run** interface (as described in [Run the Model](run-the-model)). Alternatively, users may launch input checker independently by running it via its stand-alone Emme tool (*SANDAG toolbox > Import > Input checker*). To commence the tool, users simply need to click on *Run* on the input checker GUI, as is shown in the figure below.
+Given the input checker was integrated as an Emme tool, users may decide to run or skip the input checker prior to running the SANDAG AB model via the **Master run** interface (as described in [Run the Model](run-the-model)). Alternatively, users may launch the input checker independently by running it via its stand-alone Emme tool (*SANDAG toolbox > Import > Input checker*). To commence the tool, users simply need to click on *Run* on the input checker GUI, as is shown in the figure below.
 
 ![](wiki_images/input_checker_tool.png)
 
-## Analyzing Input Checker Log
+## Analyzing the Input Checker Log
 
-The final output from input checker is a log file which is output to the `input checker/logs` directory. The log file is named as `input checkerLog[RUN_DATE].LOG`. The log file can be opened using any text editor. The results of all checks are summarized in this log file. The following sections describe the organization and details of the log file.
+The final output from the input checker is a log file which is output to the `input checker/logs` directory. The log file is named as `input checkerLog[RUN_DATE].LOG`. The log file can be opened using any text editor. The results of all checks are summarized in this log file. The following sections describe the organization and details of the log file.
 
 ### Organization
 
-The log file summarizes results from all checks. However, the order in which they are presented depends upon the severity level and the output of the check. input checker organizes the check results under the following headings:
+The log file summarizes results from all checks. However, the order in which they are presented depends upon the severity level and the output of the check. The input checker organizes the check results under the following headings:
 
 * IMMEDIATE ACTION REQUIRED: All failed *FATAL* checks are logged under this heading
 * ACTION REQUIRED: All failed *LOGICAL* checks are logged under this heading
@@ -297,7 +297,7 @@ A standard check log is generated for each check. The table below shows the elem
 
 ### Summary File
 
-In addition to the log file, input checker also produces a text file (`input checkerSummary.txt`) containing a summary of number of input checker fails by their severity levels. 
+In addition to the log file, the input checker also produces a text file (`input checkerSummary.txt`) containing a summary on the number of failed checks by severity level. 
 
 <a href="#top">Go To Top</a>
 
