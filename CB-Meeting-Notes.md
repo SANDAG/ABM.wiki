@@ -49,93 +49,93 @@
     - New regional plan is highly focused at cross-border interactions
   - SR11, Data, and Modeling (Rick)
     - Current traffic and revenue studies
-    - Tier 2 traffic and revenue studies recently completed by WSP
-    - Include border model, forecasts, and data
-    - Investment Grade
-    - Will begin July or August of 2020
-    - Heavy coordination will be required between RSG and this consultant
+        - Tier 2 traffic and revenue studies recently completed by WSP
+            - Include border model, forecasts, and data
+        - Investment Grade
+            - Will begin July or August of 2020
+            - Heavy coordination will be required between RSG and this consultant
     - Project Overview
-    - Sr-11 will be constructed toward the POE with construction to begin in 2020
-    - Within POE, the site is designed that multiple configurations can be built
-    - Interchangeable lanes
-    - Way it’s being built allows for multiple configurations of regular vehicle and commercial vehicles
+        - Sr-11 will be constructed toward the POE with construction to begin in 2020
+        - Within POE, the site is designed that multiple configurations can be built
+            - Interchangeable lanes
+            - Way it’s being built allows for multiple configurations of regular vehicle and commercial vehicles
     - Data
-    - Value of Time info
-    - Forecast and border crossing volumes
-    - PoV and CV
-    - Cross border surveys
-    - TJ network congestion
-    - Wait times
-    - Throughput volumes
-    - Hours of operation
-    - Processing rates
-    - Traveler / lane type forecast
-    - Future Tijuana facilities
-    - Max/min lane configurations
-    - More data to come
+        - Value of Time info
+        - Forecast and border crossing volumes
+        - PoV and CV
+        - Cross border surveys
+        - TJ network congestion
+        - Wait times
+        - Throughput volumes
+        - Hours of operation
+        - Processing rates
+        - Traveler / lane type forecast
+        - Future Tijuana facilities
+        - Max/min lane configurations
+        - More data to come
     - Physical Innovations
-    - Otay Mesa can operate at different configurations
+        - Otay Mesa can operate at different configurations
     - T&R Model
-    - Tier 2 traffic and revenue model version 2.1
-    - POE choice model added
-    - Model available on Github
+        - Tier 2 traffic and revenue model version 2.1
+            - POE choice model added
+        - Model available on Github
     - Model Requirements
-    - Runs on TransCAD
-    - Also utilizes R
+        - Runs on TransCAD
+        - Also utilizes R
     - Model Overview
-    - POEs are modeled
-    - Hourly time periods
-    - Demand for passenger vehicles 
-    - Trucks
+        - POEs are modeled
+        - Hourly time periods
+        - Demand for passenger vehicles 
+        - Trucks
     - Model Flow Chart
-    - 5 outer feedback loops
+        - 5 outer feedback loops
     - Models Inputs and Outputs
-    - Inputs
-    - Passenger and freight forecasts
-    - Networks
-    - Processing rates
-    - Number of open lanes and hours of operations
-    - Value of time
-    - Outputs
-    - Wait times
-    - Lane configs
-    - Queue lengths
+        - Inputs
+            - Passenger and freight forecasts
+            - Networks
+            - Processing rates
+            - Number of open lanes and hours of operations
+            - Value of time
+        - Outputs
+            - Wait times
+            - Lane configs
+            - Queue lengths
     - Results
-    - On Tableau, MS Power BI, and Excel
+        - On Tableau, MS Power BI, and Excel
     - Model Overview
-    - Strictly a vehicle-based model
-    - How does toll of sr-11 impact POE demand?
-    - ABM can help identify this
-    - Overlap	
-    - Border data
-    - Tj network
-    - Zone system
-    - Demand projections
-    - Socio-economic data
-    - Survey analysis
-    - DES
-    - POE choice model
-    - Issues
-    - Timing and Velocity
-    - Projects are well aligned but velocity of projects are very different
-    - Firm will continue to use WSP model with minor enhancements (e.g. looking at weekends)
+        - Strictly a vehicle-based model
+        - How does toll of sr-11 impact POE demand?
+            - ABM can help identify this
+        - Overlap	
+            - Border data
+            - Tj network
+            - Zone system
+            - Demand projections
+            - Socio-economic data
+            - Survey analysis
+            - DES
+            - POE choice model
+        - Issues
+            - Timing and Velocity
+                - Projects are well aligned but velocity of projects are very different
+                - Firm will continue to use WSP model with minor enhancements (e.g. looking at weekends)
     - Questions/Comments
-    - RSG would like to use all data used thus far
-    - Need to verify if data is shareable 
-    - There is a plan to have the data ready to share
-    - Develop meta-model of disaggregate model?
-    - Could reduce run time
-    - This was something that had been proposed to reduce wait time portion of model
-    - Is there a database of different runs with different scenarios?
-    - Yes, but still building it out further
-    - More scenarios will be run in the coming weeks
-    - Why does it take a long time to run?
-    - Largest problem is that with every little change to toll or adding a lane, really influences POE choice. Such changes really changes demand profile of model.
-    - What other data will be purchased?
-    - Data from INRIX on travel time and speed information in Tijuana
-    - Street light data and OD information
-    - All this will become clearer in the next week or so. Need to talk to consultant
-    - Will probably be purchased up until January of 2021
+        - RSG would like to use all data used thus far
+            - Need to verify if data is shareable 
+            - There is a plan to have the data ready to share
+        - Develop meta-model of disaggregate model?
+            - Could reduce run time
+            - This was something that had been proposed to reduce wait time portion of model
+        - Is there a database of different runs with different scenarios?
+            - Yes, but still building it out further
+            - More scenarios will be run in the coming weeks
+        - Why does it take a long time to run?
+            - Largest problem is that with every little change to toll or adding a lane, really influences POE choice. Such changes really changes demand profile of model.
+        - What other data will be purchased?
+            - Data from INRIX on travel time and speed information in Tijuana
+            - Street light data and OD information
+            - All this will become clearer in the next week or so. Need to talk to consultant
+            - Will probably be purchased up until January of 2021
   - Other border related data (Darlanne)
     - Border Data Acquisition Plan
     - Work in progress
