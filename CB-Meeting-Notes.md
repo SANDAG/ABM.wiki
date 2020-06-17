@@ -22,17 +22,16 @@
     - @Grace will setup a meeting with Tim (and Rick?) to discuss the survey
     - Data file have been provided in SPSS but can have True North convert them to CSV
     - @Grace share data with RSG 
--  Border Policies, Projects, and Data
-    - Border Policies in Regional Plans (Hector)
-      - Borders programs coordinates 2 groups that have bi-national coordination and participation
-      - Common areas:
-      - Housing balance
-      - Transportation infrastructure
-      - Energy supply
-      - Freight
-      - Currently working with Caltrans on Border Master Plan
-      - California’s number 1 export market is Mexico
-      - Currently working on covid-19 report, which unfortunately did not make any references to cross-border interactions
+-  Border Policies in Regional Plans (Hector)
+    - Borders programs coordinates 2 groups that have bi-national coordination and participation
+    - Common areas:
+    - Housing balance
+    - Transportation infrastructure
+    - Energy supply
+    - Freight
+    - Currently working with Caltrans on Border Master Plan
+    - California’s number 1 export market is Mexico
+    - Currently working on covid-19 report, which unfortunately did not make any references to cross-border interactions
   - Border Policies in Regional Plans (Jennifer)
     - Most regional plans thus far have been focused on trolley line expansions and rapid bus services
     - New regional plans:
