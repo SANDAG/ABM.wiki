@@ -57,7 +57,7 @@
 -  ActivitySim (Ben)
     - [Presentation](https://github.com/SANDAG/ABM/wiki/cb-files/ActivitySim_SANDAG_CB_June_2020.pptx)
 - Scope of Work and Schedule (Ben/Joel)
-  - [Presentation](SANDAG_CB_June_2020.pptx)
+  - [Presentation](https://github.com/SANDAG/ABM/wiki/cb-files/SANDAG_CB_June_2020.pptx)
   - Need Data as soon as possible
   - Scheduled completion by end of 2021
   - Rather than use SANDAG’s Confluence for meeting minutes, use the Wiki so other partners have access 
