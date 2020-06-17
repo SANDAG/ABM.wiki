@@ -28,3 +28,6 @@
 * [Build SANDAG Jar File](Build-SANDAG-Jar)
 * [SANDAG Server Specifications](sandag-server-specifications)
 * [Reports and Documents](Reports-and-Documents)
+
+## Cross Border Model Update
+* [Meeting notes](CB-Meeting-Notes)
