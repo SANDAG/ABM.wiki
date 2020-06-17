@@ -55,7 +55,7 @@
     - @RSG to let Darlanne know what data has the most priority, @Darlanne share inventory table
     - Base year of the model still not certain
 -  ActivitySim (Ben)
-  - [Presentation](https://github.com/SANDAG/ABM/wiki/cb-files/ActivitySim_SANDAG_CB_June_2020.pptx)
+    - [Presentation](https://github.com/SANDAG/ABM/wiki/cb-files/ActivitySim_SANDAG_CB_June_2020.pptx)
 - Scope of Work and Schedule (Ben/Joel)
   - [Presentation](SANDAG_CB_June_2020.pptx)
   - Need Data as soon as possible
