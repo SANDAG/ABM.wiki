@@ -1,5 +1,5 @@
 <details>
-    <summary><strong>Meeting Notes 06/10/20</strong></summary><br>
+    <summary><strong>Meeting Notes 06/17/20</strong></summary><br>
 
 1. Project Page Setup on GitHub Wiki
     - Cross Border Model (CBM) meeting notes will be hosted here in the SANDAG ABM GitHub Wiki repository
@@ -104,6 +104,13 @@
                 - Queue left over at the end of the day
             - Toll
                 - At Otay Mesa East
+9. To-Do
+    - @RSG to upload Scope of Work to project page
+    - @RSG to look over data Grace sent
+    - @Darlanne's team to work and provide border related data by the end of the month
+    - @Ben to create project management plan draft, which includes updating scope of work and schedule
+    - @Cundo and @Binny to set up meeting with Joel to go over data
+    - @RSG to check [calibration](https://github.com/SANDAG/sr11_ome_v2/tree/master/calibration) SR-11 repository data and make updates corresponding to CBM needs
 
 </details>
 
