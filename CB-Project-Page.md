@@ -11,6 +11,8 @@
     - To reduce software development and maintenance costs in the long run.  
     - Integrated into the existing model system for ease-of-use.
   - The model will be sensitivity tested to ensure reasonable sensitivity to typical policy, land use, and network scenarios.
+  - CT-RAMP code: [code](https://github.com/SANDAG/ABM/tree/ABM2_TRUNK/src/main/java/org/sandag/abm/crossborder), [uecs](https://github.com/SANDAG/ABM/tree/ABM2_TRUNK/uec), [properties file](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/sandag_abm.properties), [inputs](https://github.com/SANDAG/ABM/tree/ABM2_TRUNK/input/xborder), [parameters](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/model/parametersByYears.csv)
+  - Underdevelopment ActivitySim code: [code](https://github.com/SANDAG/ABM/tree/asim-cross-border/src/asim_cross_border)
 
 ### Tasks
   - Task 1: Project Management
