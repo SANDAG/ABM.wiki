@@ -1,13 +1,27 @@
-### Meeting Notes 06/10/20
-- Introductions (All)
-- Background & Objectives (Wu)
+<details>
+    <summary>Meeting Notes 06/10/20</summary>
+
+1. Project Page Setup on GitHub Wiki
+    - Cross Border Model (CBM) meeting notes will be hosted here in the SANDAG ABM GitHub repository
+        -  Is there a need to make a separate wiki repository for the CBM?
+            - Probably not given the CBM will eventually be merged into ABM3. We should leave it as is for now.
+    - There is now an `asim-cross-border` branch available for the CBM
+    
+
+</details>
+
+<details>
+    <summary><strong>Meeting Notes 06/10/20</strong></summary>
+
+1. Introductions (All)
+2. Background & Objectives (Wu)
     - Cross border model created from a 2010 cross border survey
         - There was an update in 2019 to the cross-border survey
         - One of the tasks include updating the model based on this survey
     - Will be one of the first model components that will transfer over to ActivitySim
         - Goal is to make the model perform better (e.g. run time) than the java model
         - Hopefully, it will make debugging easier than the java-based model
-- 2019 Crossborder Survey (Grace)
+3. 2019 Crossborder Survey (Grace)
     - Caltrans grant funded
         - True North applied and won the RFP for the cross-border survey
     - 1900 travel diaries collected
@@ -22,7 +36,7 @@
     - @Grace will setup a meeting with Tim (and Rick?) to discuss the survey
     - Data file have been provided in SPSS but can have True North convert them to CSV
     - @Grace share data with RSG 
--  Border Policies in Regional Plans (Hector)
+4.  Border Policies in Regional Plans (Hector)
     - Borders programs coordinates 2 groups that have bi-national coordination and participation
         - Common areas:
             - Housing balance
@@ -142,19 +156,21 @@
         - Items in yellow are items that could be most useful to RSG; items with ‘*’ are readily available
     - @RSG to let Darlanne know what data has the most priority, @Darlanne share inventory table
     - Base year of the model still not certain
--  ActivitySim (Ben)
+5.  ActivitySim (Ben)
     - [Presentation](https://github.com/SANDAG/ABM/wiki/cb-files/ActivitySim_SANDAG_CB_June_2020.pptx)
-- Scope of Work and Schedule (Ben/Joel)
-  - [Presentation](https://github.com/SANDAG/ABM/wiki/cb-files/SANDAG_CB_June_2020.pptx)
-  - Need Data as soon as possible
-  - Scheduled completion by end of 2021
-  - Rather than use SANDAG’s Confluence for meeting minutes, use the Wiki so other partners have access 
-  - This model will not be ready for 2021 regional plan given the plan will be done by the end of year 2020 and this model will be done by end of 2021
-  - After RSG proposes structure, SANDAG needs to review with planners to get go-ahead
-- Next Steps (All)
-  - @Create these meeting notes and a [project page](https://github.com/SANDAG/ABM/wiki/CB-Project-Page) to start managing project notes
-  - @Grace to send data and data dictionary to RSG
-  - @Wu to check where data is from sr-11
-  - @Need to check on data sharing agreement
-  - @Set up meeting with Tim from True North
-  - @RSG will start looking at things to develop design
+6. Scope of Work and Schedule (Ben/Joel)
+    - [Presentation](https://github.com/SANDAG/ABM/wiki/cb-files/SANDAG_CB_June_2020.pptx)
+    - Need Data as soon as possible
+    - Scheduled completion by end of 2021
+    - Rather than use SANDAG’s Confluence for meeting minutes, use the Wiki so other partners have access 
+    - This model will not be ready for 2021 regional plan given the plan will be done by the end of year 2020 and this model will be done by end of 2021
+    - After RSG proposes structure, SANDAG needs to review with planners to get go-ahead
+7. Next Steps (All)
+    - Create these meeting notes and a [project page](https://github.com/SANDAG/ABM/wiki/CB-Project-Page) to start managing project notes
+    - @Grace to send data and data dictionary to RSG
+    - @Wu to check where data is from sr-11
+    - @Need to check on data sharing agreement
+    - @Set up meeting with Tim from True North
+    - @RSG will start looking at things to develop design
+
+</details>

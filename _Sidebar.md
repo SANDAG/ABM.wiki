@@ -31,4 +31,4 @@
 
 ## Cross Border Model Update
 * [Project Page](CB-Project-Page)
-* [Meeting notes](CB-Meeting-Notes)
+* [Meeting Notes](CB-Meeting-Notes)
