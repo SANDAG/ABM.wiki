@@ -1,17 +1,114 @@
 <details>
-    <summary>Meeting Notes 06/10/20</summary>
+    <summary><strong>Meeting Notes 06/10/20</strong></summary><br>
 
 1. Project Page Setup on GitHub Wiki
-    - Cross Border Model (CBM) meeting notes will be hosted here in the SANDAG ABM GitHub repository
+    - Cross Border Model (CBM) meeting notes will be hosted here in the SANDAG ABM GitHub Wiki repository
         -  Is there a need to make a separate wiki repository for the CBM?
             - Probably not given the CBM will eventually be merged into ABM3. We should leave it as is for now.
     - There is now an `asim-cross-border` branch available for the CBM
-    
+    - @RSG to upload Scope of Work to the Project Page
+2. Progress on Kick-Off Meeting 'To-Do' Items 
+    - Project page setup has been implemented on SANDAG ABM GitHub Wiki
+    - Grace has sent data
+        - @RSG to look at data
+    - @Wu has to check on progress of data from SR-11
+        - @Rick will help with this
+        - Data is spread across different locations. What data does RSG need and when?
+            - Tijuana Network (TransCAD network for current and future)
+                - This can be found in the GitHub site. @Rick to send to Ben
+            - Wait time component information
+                - Methodology and code
+        - Rick will go over SR-11 GitHub page to go over structure and data (*see item 8 below*)
+    - @Darlanne's team to work and provide border related data by the end of this month
+    - Grace to set up meeting with Tim from True North. 
+        - Meeting has been set for Thursday July 2nd. 
+3. Model Design
+    - Some key components:
+        - Border transportation infrastructure at POEs such as: managed lanes, pedestrian facilities, highways, and border crossing schematics and configurations
+        - Mobility Hubs:
+            - Land-Use will increase population density near mobility hubs. The model should reflect this densification.
+            - Planners envision emerging technology implementation at mobility hubs. The model should consider emerging technology.
+    - Unsure about incorporation of the following two components:
+        - CBX. Will this be incorporated into the CBM?
+            - Probably not given the scope of work does not forecast demand for the airport, rather it forecasts Mexican travel to San Diego County
+            - Therefore, the CBX model will remain a separate model. Its travel demand is for a different group and purpose of travelers than typical travelers to POEs. 
+            - The data collected thus far does show a segregation of people crossing POEs and people accessing the CBX
+                - Need to confirm this: For Tijuana airport access, 2/3 of travelers are using CBX will a 1/3 are crossing the border and then navigating to Tijuana airport.
+        - Freight. Will this be incorporated into the CBM?
+            - It seems this does not have the same level of complexity as the air travel component.
+            - What does POE validation consist of?
+4. POE Validation
+    - Validation considers the following data/information:
+        - Time-of-Day
+        - Vehicle type
+            - Extends to serve mode e.g. walking, bus, personal vehicles, Commercial vehicles
+        - Wait time
+            - Influenced by traveler type and their respective documentation type (i.e. ready lane, sentri, medical lane)
+        - Lane type
+        - Traveler type
+            - General
+            - SENTRI 
+        - Trip/Travel purpose
+5. Travel Survey Data
+    - There was an item in the travel survey related to purpose. Could that information help identify information on the Mexican commercial vehicle market?
+        - No, did not ask about cargo
+6. Project Management Plan
+    - @Ben to prepare this, create draft and send to team
+    - Will update the Scope of Work
+    - Will update schedule
+7. Data
+    - @Cundo and @Binny to set up a time to go over data with Joel
+        - Afterwards speak with Ben
+8. SR-11 GitHub Review (Rick Curry)
+    - The SR-11 GitHub Repository is called [sr11_ome_v2](https://github.com/SANDAG/sr11_ome_v2)
+    - Under [docs](https://github.com/SANDAG/sr11_ome_v2/tree/master/docs)
+        - Typical user guide items: model components, how-to set up and run model, inputs, outputs, etc.
+        - POE rate file
+        - Bit of information on meta data
+            - Lanes
+            - Processing rates
+            - Direction of travel (NB, SB)
+    - Under [scenario_inputs](https://github.com/SANDAG/sr11_ome_v2/tree/master/scenario_inputs)
+        - Network
+        - POE rate files for both no build and build scenarios (different POE schematics/configurations)
+    - Under [data_in](https://github.com/SANDAG/sr11_ome_v2/tree/master/data_in)
+        - The [port_configurations.csv](https://github.com/SANDAG/sr11_ome_v2/blob/master/data_in/port_configurations.csv) file
+            - For each POE, will show:
+                - Port number
+                - Vehicle type
+                - Traveler type
+                - Direction (NB, SB)
+                - Default toll
+                - Initial queue
+                    - POEs are never empty, so initial queue is added at the beginning of the day
+                - Max wait time
+    - Under [calibration](https://github.com/SANDAG/sr11_ome_v2/tree/master/calibration)
+        - @RSG to look go over data here and update to make sure it corresponds to what is needed for the model
+    - Under [powerbi](https://github.com/SANDAG/sr11_ome_v2/tree/master/powerbi) and [tableau](https://github.com/SANDAG/sr11_ome_v2/tree/master/tableau)
+        - Scripts used to create outputs in both powerbi and tableu
+    - Under [model](https://github.com/SANDAG/sr11_ome_v2/tree/master/model)
+        - Run scripts
+        - POE choice model
+    - Outputs
+        - @Rick directed RSG to a directory with model runs to look through model setups and model outputs. Inputs can be found in the repository
+        - What are the dimensions of POE wait time output files?
+            - Hour
+            - POE name
+            - Traveler type
+            - Direction
+            - Sim volume
+            - Sim wait time
+            - Process volume
+                - Volume that was processed is differentiated with the volume that arrived (i.e. sim volume)
+            - Queue
+                - Queue left over at the end of the day
+            - Toll
+                - At Otay Mesa East
 
 </details>
 
 <details>
-    <summary><strong>Meeting Notes 06/10/20</strong></summary>
+    <summary><strong>Meeting Notes 06/10/20</strong></summary><br>
 
 1. Introductions (All)
 2. Background & Objectives (Wu)
