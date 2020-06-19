@@ -4,9 +4,9 @@ Activity-based travel models rely on data from a variety of sources (zonal data,
 
 ### Input Checker Tool Implementation
 
-The Input Checker Tool was implemented in Python and makes heavy use of the [pandas](http://pandas.pydata.org) and [numpy](http://www.numpy.org) packages. The input checker was integrated into the overall SANDAG AB model as an Emme tool. Specifically, the [input_checker.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/toolbox/import/input_checker.py) Python script itself is called by the [master_run.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/toolbox/master_run.py) Python script. The main inputs to the input checker are a list of ABM inputs, a list of QA/QC checks to be performed on these inputs and the actual AB Model inputs. All inputs are read and loaded to memory as pandas DataFrames (2-dimensional data tables). The input checks are specified by the user as pandas expressions which are solved by the input checker on the input pandas DataFrames. The input checker generates a LOG file summarizing the results of all of the input checks. 
+The Input Checker Tool was implemented in Python and makes heavy use of the [pandas](http://pandas.pydata.org) and [numpy](http://www.numpy.org) packages. The input checker was integrated into the overall SANDAG AB model as an Emme tool. Specifically, the [input_checker.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/toolbox/import/input_checker.py) Python script itself is called by the [master_run.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/toolbox/master_run.py) Python script. The main inputs to the input checker are a list of ABM inputs, a list of QA/QC checks to be performed on these inputs and the actual AB Model inputs. All inputs are read and loaded to memory as pandas DataFrames (2-dimensional data tables). The input checks are specified by the user as pandas expressions which are solved by the input checker on the input pandas DataFrames. The input checker generates a summary of checks file summarizing the results of all of the input checks. 
 
-When [[creating a scenario folder | setup-and-configuration#create-a-scenario-folder]], an input checker (**input_checker**) directory is created within the scenario folder. The **input_checker** directory initially only contains a **config** directory with 2 configuration files: a [list of inputs](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/input_checker/config/inputs_list.csv) and a [list of checks](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/input_checker/config/inputs_checks.csv). After a first successful input checker run, a **logs** directory is created where the LOG and summary text files are stored.
+When [[creating a scenario folder | setup-and-configuration#create-a-scenario-folder]], an input checker (**input_checker**) directory is created within the scenario folder. The **input_checker** directory initially only contains a **config** directory with 2 configuration files: a [list of inputs](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/input_checker/config/inputs_list.csv) and a [list of checks](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/input_checker/config/inputs_checks.csv). After a first successful input checker run, a summary of checks text file is created within the **input_checker** directory.
 
 ## Process Overview
 
@@ -18,15 +18,15 @@ First, the input checker reads all the inputs specified in the list of inputs an
 
 #### 2. Run Checks:
 
-Then, the list of input checks is read. The input checker loops through the list of input checks and evaluates the checks as either True (passed) or False (failed). The result of each check is sent to the logging module. The user must specify the severity level of each check as - Fatal, Logical or Warning. 
+Then, the list of input checks is read. The input checker loops through the list of input checks and evaluates the checks as either True (passed) or False (failed). The result of each check is sent to the summary module. The user must specify the severity level of each check as - Fatal, Logical or Warning. 
 
-#### 3. Generate LOG File:
+#### 3. Generate Summary of Checks File:
 
-Next, an input checker log file is generated. The input checker log includes results of all checks. The checks that failed are moved up in order of the severity-level specified for the test. A summary of input checker results is also generated that lists the number of passed and failed (per severity level) checks. 
+Next, a summary of checks file is generated. The input checker summary file provides the number failed checks per severity level and a summary of each check's result. The checks that failed are moved up in order of the severity level specified for the test. 
 
 #### 4. Check for Fatal Errors:
 
-The final step is to check for any fatal errors. When generating the log files, the input checker keeps track of the number of failed checks per severity level. If there is a single failed check, with a severity level of fatal, the model run is terminated and the user is notified that input checker has failed. 
+The final step is to check for any fatal errors. When generating the summary file, the input checker keeps track of the number of failed checks per severity level. If there is a single failed check, with a severity level of fatal, the model run is terminated and the user is directed to the summary file for further details. 
 
 ## Configuring Input Checker
 
@@ -72,7 +72,7 @@ All non Emme network object inputs must be in either CSV or DBF format. For the 
 
 ### Specifying Checks
 
-The QA/QC checks to be performed on the ABM inputs are specified in the `config/checks_list.csv` file. Each row in `checks_list.csv` represents a specific operation to be performed on a specific input listed in `inputs_list.csv`. The listed operations are evaluated from top to bottom. Each operation can be classified as a `Test` or `Calculation`. For `Test` operations, the pandas expression is evaluated and the result is sent to the logging module of the input checker for logging. For `Calculation` operations, the pandas expression is evaluated and the result is stored as a Python object to be referenced by subsequent operations. The table below describes the various tokens that users must specify for each `Test` or `Calculation` operation:
+The QA/QC checks to be performed on the ABM inputs are specified in the `config/checks_list.csv` file. Each row in `checks_list.csv` represents a specific operation to be performed on a specific input listed in `inputs_list.csv`. The listed operations are evaluated from top to bottom. Each operation can be classified as a `Test` or `Calculation`. For `Test` operations, the pandas expression is evaluated and the result is sent to the summary module of the input checker. For `Calculation` operations, the pandas expression is evaluated and the result is stored as a Python object to be referenced by subsequent operations. The table below describes the various tokens that users must specify for each `Test` or `Calculation` operation:
 
 <table>
 	<tr>
@@ -81,7 +81,7 @@ The QA/QC checks to be performed on the ABM inputs are specified in the `config/
 	</tr>
 	<tr>
 		<td>Test</td>
-		<td>The name of the QA/QC check. The check results are referenced using this name in the log file. For calculation operations, this becomes the name of the resulting object.</td>
+		<td>The name of the QA/QC check. The check results are referenced using this name in the summary file. For calculation operations, this becomes the name of the resulting object.</td>
 	</tr>
 	<tr>
 		<td>Input_Table</td>
@@ -105,11 +105,11 @@ The QA/QC checks to be performed on the ABM inputs are specified in the `config/
 	</tr>
 	<tr>
 		<td>Test_Vals</td>
-		<td>A list of values on which the test needs to be repeated. List must be comma separated. Test for each value is logged separately.</td>
+		<td>A list of values on which the test needs to be repeated. List must be comma separated. Test for each value is summarized separately.</td>
 	</tr>
 	<tr>
 		<td>Report_Statistics</td>
-		<td>Any additional statistics from the test that must be reported to the log file.</td>
+		<td>Any additional statistics from the test that must be reported to the summary file.</td>
 	</tr>
 	<tr>
 		<td>Test_Description</td>
@@ -215,26 +215,29 @@ The design of network level checks will depend on the transportation modeling so
 
 ## Running the Input Checker
 
-Given the input checker was integrated as an Emme tool, users may decide to run or skip the input checker prior to running the SANDAG AB model via the **Master run** interface (as described in [Run the Model](run-the-model)). Alternatively, users may launch the input checker independently by running it via its stand-alone Emme tool (*SANDAG toolbox > Import > Input checker*). To commence the tool, users simply need to click on *Run* on the input checker GUI, as is shown in the figure below.
+Given the input checker was integrated as an Emme tool, users may decide to run or skip the input checker prior to running the core SANDAG AB model via the **Master run** interface (as described in [Run the Model](run-the-model)). Alternatively, users may launch the input checker independently by running it via its stand-alone Emme tool (*SANDAG toolbox > Import > Input checker*). To commence the tool, users simply need to click on *Run* on the input checker GUI, as is shown in the figure below. 
 
 ![](wiki_images/input_checker_tool.png)
 
-## Analyzing the Input Checker Log
+It should be noted that if users wish to run network related checks, the [import_network.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/toolbox/import/import_network.py) AB model step must be run first. Under the **Master run** interface, this model step corresponds to the *Skip build of highway and transit network* check. 
 
-The final output from the input checker is a log file which is output to the `input checker/logs` directory. The log file is named as `input checkerLog[RUN_DATE].LOG`. The log file can be opened using any text editor. The results of all checks are summarized in this log file. The following sections describe the organization and details of the log file.
+## Analyzing the Input Checker Summary
+
+The final output from the input checker is a summary file which is output directly to the input checker directory. The summary file is named as `inputCheckerSummary[RUN-DATE].txt`. The summary file can be opened using any text editor. The results of all checks are summarized in this summary file. The following sections describe the organization and details of the summary file.
 
 ### Organization
 
-The log file summarizes results from all checks. However, the order in which they are presented depends upon the severity level and the output of the check. The input checker organizes the check results under the following headings:
+The summary file summarizes results from all checks. However, the order in which they are presented depends upon the severity level and the output of the check. The input checker organizes the check results under the following headings:
 
-* IMMEDIATE ACTION REQUIRED: All failed *FATAL* checks are logged under this heading
-* ACTION REQUIRED: All failed *LOGICAL* checks are logged under this heading
-* WARNINGS: All failed *WARNING* checks are logged under this heading
-* LOG OF ALL PASSED CHECKS: A complete LOG of all passed checks
+* TALLY OF FAILED CHECKS: A tally of all failed checks per severity level
+* IMMEDIATE ACTION REQUIRED: All failed *FATAL* checks are summarized under this heading
+* ACTION REQUIRED: All failed *LOGICAL* checks are summarized under this heading
+* WARNINGS: All failed *WARNING* checks are summarized under this heading
+* SUMMARY OF ALL PASSED CHECKS: A complete summary of all passed checks
 
-### Check LOG
+### Check Summary
 
-A standard check log is generated for each check. The table below shows the elements of a check LOG:
+A check summary generated for each check. The table below shows the elements of a check summary:
 
 <table>
 	<tr>
@@ -294,10 +297,6 @@ A standard check log is generated for each check. The table below shows the elem
 		<td>Total number of failures in case of vector result</td>
 	</tr>
 </table>
-
-### Summary File
-
-In addition to the log file, the input checker also produces a text file (`input checkerSummary.txt`) containing a summary on the number of failed checks by severity level. 
 
 <a href="#top">Go To Top</a>
 
