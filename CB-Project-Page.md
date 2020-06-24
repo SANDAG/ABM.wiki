@@ -26,14 +26,14 @@ RSG ensures quality in its technical products through a combination of involving
   - Task 2: Review Existing Cbtm And Propose Update Plan
 
 RSG will develop a CBTM update plan that pivots off the existing design and makes use of new insights gleaned from the 2019 Cross Border Survey.  Proposed Principal Joel Freedman developed the existing CBTM and will provide valuable direction on this task, along with input from SANDAG.  Below we provide some initial thoughts on the model review and draft update plan:
-    - Some of the strengths of the existing model are its well-structured model steps - tour generation, time-of-day, station and destination choice, mode choice, and stop frequency, followed by trip purpose, time-of-day, destination choice, and mode choice- and its threaded implementation.  
-    - Some of the weaknesses of the existing model are the lack of border wait time sensitivity to demand, lack of job competition for work travel, lack of network and zonal detail in Mexico, difficulty in maintaining the software, runtimes, error handling, and uncontrolled simulation variance.
-    - The existing SANDAG border studies are good resources to understand the cross-border traffic situation.
-    - The 2019 Cross Border Survey is a key resource in updating the CBTM.  The survey will provide updated observed travel patterns of Mexican residents travelling in San Diego across all dimensions of travel – generation, distribution, mode, and time-of-day by market.
-    - The border wait time models for cars and pedestrians will take advantage of key characteristics such as operating lanes, cost, time-of-day, and demand.  POE operations data will therefore be vital for estimating and validating the models.
-    - The current ActivitySim consortium software development plan includes support for model estimation mode, three zone systems (such as SANDAG’s Master Geographical Reference Areas (MGRAs), Traffic Analysis Zones (TAZs), and Transit Access Points (TAPs)), and transit virtual path building for calculating transit level of service between MGRAs via nearby TAPs.  These functionalities will be incorporated into the CBTM update.
-    - A performant implementation of the model is one of the project requirements and it will be incorporated into the model update plan, as well as the Task 5 Model Implementation and Integration report.  Based on prior RSG work for SANDAG to prototype multiple zone systems in the Activitysim framework, shorter runtimes are expected.
-    - RSG will refresh the existing model calibration with updated data and sensitivity tests for the model under different land use, POE service, and network scenarios.  The prioritization of updates will be defined in cooperation with SANDAG.
+  - Some of the strengths of the existing model are its well-structured model steps - tour generation, time-of-day, station and destination choice, mode choice, and stop frequency, followed by trip purpose, time-of-day, destination choice, and mode choice- and its threaded implementation.  
+  - Some of the weaknesses of the existing model are the lack of border wait time sensitivity to demand, lack of job competition for work travel, lack of network and zonal detail in Mexico, difficulty in maintaining the software, runtimes, error handling, and uncontrolled simulation variance.
+  - The existing SANDAG border studies are good resources to understand the cross-border traffic situation.
+  - The 2019 Cross Border Survey is a key resource in updating the CBTM.  The survey will provide updated observed travel patterns of Mexican residents travelling in San Diego across all dimensions of travel – generation, distribution, mode, and time-of-day by market.
+  - The border wait time models for cars and pedestrians will take advantage of key characteristics such as operating lanes, cost, time-of-day, and demand.  POE operations data will therefore be vital for estimating and validating the models.
+  - The current ActivitySim consortium software development plan includes support for model estimation mode, three zone systems (such as SANDAG’s Master Geographical Reference Areas (MGRAs), Traffic Analysis Zones (TAZs), and Transit Access Points (TAPs)), and transit virtual path building for calculating transit level of service between MGRAs via nearby TAPs.  These functionalities will be incorporated into the CBTM update.
+  - A performant implementation of the model is one of the project requirements and it will be incorporated into the model update plan, as well as the Task 5 Model Implementation and Integration report.  Based on prior RSG work for SANDAG to prototype multiple zone systems in the Activitysim framework, shorter runtimes are expected.
+  - RSG will refresh the existing model calibration with updated data and sensitivity tests for the model under different land use, POE service, and network scenarios.  The prioritization of updates will be defined in cooperation with SANDAG.
 A draft model update plan will be shared with SANDAG and then finalized based on SANDAG comments before beginning additional tasks.
 
   - Task 3: Data Processing
@@ -58,11 +58,11 @@ We will manage the project backlog with SANDAG JIRA Issue Tracker and deliver th
 
 RSG will calibrate the model to observed data. The goal of this process is to have a reasonably well-calibrated and validated travel model, suitable for sensitivity testing. RSG suggests that the following calibration summaries be performed, subject to refinement in Task 2. Note that certain model components (tour generation, tour and stop time of day, stop frequency, stop purpose) are simulated from probability distributions; therefore calibration is not necessary. However these model components will be summarized to ensure that the models are implemented correctly.
 
-    - Border crossing station and mode choice - Tours by border crossing mode, station, and market segment (including Sentri\non-sentri). 
-    - Tour destination choice - Station to primary destination average distance and tour length frequency distribution and tours by origin and primary destination district
-    - Tour mode choice - Tours by tour purpose and mode
+  - Border crossing station and mode choice - Tours by border crossing mode, station, and market segment (including Sentri\non-sentri). 
+  - Tour destination choice - Station to primary destination average distance and tour length frequency distribution and tours by origin and primary destination district
+  - Tour mode choice - Tours by tour purpose and mode
 Trip destination choice - Average out-of-direction distance and trip length frequency distribution and trips by origin and primary destination district
-    - Trip mode choice - Trips by trip purpose and trip mode, transit technology
+  - Trip mode choice - Trips by trip purpose and trip mode, transit technology
 
 RSG will validate the CBTM network assignments using SANDAG provided validation templates that make use of traffic counts and transit boardings. Model validation is an iterative task with model calibration; often the network assignment process reveals issues with underlying travel model calibration or specification that must be addressed in order to improve assignment results.  A final technical report will conclude this task.
 
