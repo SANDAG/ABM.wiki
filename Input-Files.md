@@ -1128,6 +1128,18 @@ The table below contains brief descriptions of the input files required to execu
         <td>Micro-mobility access time (mins)</td>
     </tr>
     <tr>
+        <td>remoteAVParking</td>
+        <td>
+            Remote AV parking available at MGRA:<br>
+            0 = Not available<br>
+            1 = Available
+        </td>
+    </tr>
+    <tr>
+        <td>refueling_stations</td>
+        <td>Number of refueling stations at MGRA</td>
+    </tr>
+    <tr>
         <td>totInt</td>
         <td>Total intersections</td>
     </tr>
