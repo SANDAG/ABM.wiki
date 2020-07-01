@@ -1,6 +1,45 @@
 <details>
     <summary><strong>Meeting Notes 06/17/20</strong></summary><br>
 
+1. Data
+    - SANDAG had internal discussion on what data (presented by Darlanne) is available. Need to discuss further to determine what data is most importand and whether there is missing data for collection
+    - RSG internally discussed and reviewed previous model design
+        - Some questions about the border survey data came up and will be discussed with Tom from True North in tomorrow's meeting
+        - US resident data is missing. Is this coming?
+            - More data was expected to come in this month, however that data collection was halted due to COVID. If there is a window of opportunity between now and June 2021 where conditions are back to normal, then the pending data collection can be conducted
+        - About 40% of income question was not answered. Planning to develop some machine learning imputation algorithm for this
+        - Other data processing is being planned as well such as creating trips file, place file and linking trips
+        - Likely that data requests will be made to collecte new data and update some old data
+        - Need to determine base year for new model. Once that is determined, data collection could be needed
+            - SANDAG leaning on using 2019 as base year given survey data was collected in 2019
+            - Will need to create 2019 network
+    - Two other sources of data: SR-11 and Border Data Plan
+2. SR-11
+    - RSG reviewed GitHub
+    - Is there a model design or report for this model?
+        - No model design documentation, however there is an innovation document
+        - Nico to send innovation documents to RSG. Includes chapters on model discussion and assumptions. 
+3. Border Data Plan
+    - There is an internal wiki available listing all data. There could be some overlap with SR-11.
+    - Any data that RSG needs will, for the time being, require SANDAG staff to access and send
+        - Wu to check with Darlanne if access to wiki and database is possible
+    - Wu will meet with Darlanne to determine where Border related data is available
+4. Model Estimation
+    - What will be used for model estimation? Auto or more traditional method of estimation?
+        - Data needs to be processed and organized first. Then, need to decide on model design (sub-models), and finally, models need to be programmed to write out data for estimation.
+        - Model design will likely be similar to previous model
+5. To-Do
+    - SANDAG to determine model base year
+    - Nico to send SR-11 innovation documents to RSG
+    - Wu to check with Darlanne if Border Data Plan wiki and database can be shared with RSG
+    - RSG will meet with Tim from True North to discuss survey data
+    - RSG to process survey data
+
+</details>
+
+<details>
+    <summary><strong>Meeting Notes 06/17/20</strong></summary><br>
+
 1. Project Page Setup on GitHub Wiki
     - Cross Border Model (CBM) meeting notes will be hosted here in the SANDAG ABM GitHub Wiki repository
         -  Is there a need to make a separate wiki repository for the CBM?
