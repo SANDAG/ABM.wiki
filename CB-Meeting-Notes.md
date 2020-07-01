@@ -1,5 +1,5 @@
 <details>
-    <summary><strong>Meeting Notes 06/17/20</strong></summary><br>
+    <summary><strong>Meeting Notes 07/01/20</strong></summary><br>
 
 1. Data
     - SANDAG had internal discussion on what data (presented by Darlanne) is available. Need to discuss further to determine what data is most importand and whether there is missing data for collection
