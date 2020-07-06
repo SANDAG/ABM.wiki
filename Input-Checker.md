@@ -1,6 +1,11 @@
 ## Background
 
-Activity-based travel models rely on data from a variety of sources (zonal data, highway networks, transit networks, synthetic population, etc). A problem in any of these inputs can affect the accuracy of model outputs and/or can result in run time error(s) during the model run. It is very important that the analyst carefully prepare and review all inputs prior to running the model. However, even with the best of efforts, sometimes errors in input data remain undetected. In order to aid the analyst in the input checking process, an automated Input Checker Tool was developed for use with the AB Model. The following sections describe the setup and application of this tool.
+Activity-based travel models rely on data from a variety of sources (zonal data, highway networks, transit networks, synthetic population, etc). A problem in any of these inputs can affect the accuracy of model outputs and/or can result in run time error(s) during the model run. It is very important that the analyst carefully prepare and review all inputs prior to running the model. However, even with the best of efforts, sometimes errors in input data remain undetected. In order to aid the analyst in the input checking process, an automated Input Checker Tool was developed for use with the AB Model. The following sections describe the setup and application of this tool:
+
+ * <a href="#process-overview">Process Overview</a>
+ * <a href="#configuring-the-input-checker">Configuring the Input Checker</a>
+ * <a href="#running-the-input-checker">Running the Input Checker</a>
+ * <a href="#analyzing-the-input-checker-summary">Analyzing the Input Checker Summary</a>
 
 ### Input Checker Tool Implementation
 
@@ -28,7 +33,7 @@ Next, a summary of checks file is generated. The input checker summary file prov
 
 The final step is to check for any fatal errors. When generating the summary file, the input checker keeps track of the number of failed checks per severity level. If there is a single failed check, with a severity level of fatal, the model run is terminated and the user is directed to the summary file for further details. 
 
-## Configuring Input Checker
+## Configuring the Input Checker
 
 Configuring the input checker involves specifying both the inputs and and the checks to be performed on them. This section describes the configuration details of the two settings file - `config/inputs_list.csv` and `config/inputs_checks.csv`.
 

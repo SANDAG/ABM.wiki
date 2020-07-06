@@ -8,11 +8,12 @@ A travel model scenario consists of both application and data files organized in
 * The <a href="#emme-project-directory"><strong>emme_project</strong></a> directory contains the Emme-related data and settings, as well as the scripts to run the model, including highway, transit skims, and assignment, as well as commercial vehicle model, the external model, and the truck model.  
 * The <a href="#uec-directory"><strong>uec</strong></a> directory contains the [Utility Expression Calculator](utility-expression-calculator) (UEC) files that specify the choice models.  
 * The <a href="#input-directory"><strong>input</strong></a> directory contains the input files required to run the specific scenario. 
+* The **input_checker** directory contains the configuration files used by the [Input Checker](input-checker) and the output summary file.
 * The **input_truck** directory contains all truck model input files. 
 * The **logFiles** contains all logging files created during a model run, including logging from the client, logging for each computing node, and logging for specific ABM modules.  These files will contain debugging information in case of an error; the same information is also logged in the Modeller Logbook.
 * The **output** directory contains all ABM outputs, including both intermediate and final outputs, such as trip lists, trip tables by mode, highway, transit and bike assignment results, highway and transit skimming results, and EMFAC summaries. 
 * The **sql** directory contains all SQL scripts for creating ABM database structure and data loading.  At the end of each model run, results in the output directory are loaded into a SQL database, which serves as the foundation for system performance summary and statistical analysis. 
-* The **python** directory contains all Python scripts for creating EMFAC2011 and EMFAC2014 input files. 
+* The **python** directory contains all Python scripts used for running the Emme components of the model along with scripts for other model features. 
 * The **report** directory contains the network and matrix results at the end of the model run for processing by the data loader. 
 
 ### Emme Project Directory

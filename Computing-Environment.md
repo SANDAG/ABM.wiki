@@ -1,6 +1,6 @@
-This section describes the hardware and software SANDAG uses to execute the model and its sub-sections are divided up as such:
-* <a href="hardware">Hardware</a>
-* <a href="software">Software</a>
+This section describes the hardware and software SANDAG uses to execute the model:
+* <a href="#hardware">Hardware</a>
+* <a href="#software">Software</a>
 
 It is important to note that both the software and model structure are highly configurable and flexible; depending on the analysis needs, the required computing power could vary dramatically. SANDAG currently has the model configured to run on a single machine. The hardware and software are described below.
 

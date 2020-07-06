@@ -1,7 +1,7 @@
 This section provides details on setting up a scenario folder. Due to privacy concerns (mgra land-use file) and large file sizes (networks) not all model inputs are available on the GitHub repository. In addition, a scenario folder structure is different than the folder structure on the repository. To automate the process, SANDAG built a tool that creates a scenario folder with necessary directory structure by assembling files from a locally cloned GitHub repository and in-house input database. Note that scenario tool can be used only on a SANDAG machine.
 
 * <a href="#create-a-scenario-folder">Create a Scenario Folder</a>
-* <a href="#create-networks">Create Networks (SANDAG Staff)</a>
+* <a href="#create-networks-sandag-staff">Create Networks (SANDAG Staff)</a>
 * <a href="#configure-the-ct-ramp-and-jppf-services">Configure the CT-RAMP and JPPF Services</a>
 
 ### Create a Scenario Folder
@@ -20,7 +20,7 @@ Follow the steps below to create a model scenario folder using SANDAG’s tool:
 7. A DOS window will open and necessary files will be copied. If you have a server with a valid license, it will pause for about 30-45 seconds on *init emme folder*. You will get a pop-up window that says you have successfully created the scenario. Click *Quit*. Exit the GUI by clicking on *Quit*.
 8. Go to your newly created **abm_run** folder and double check on input files/date stamps to verify they match expected date stamps. Make any modifications to input files (ie `parametersByYears.csv` for adjusting auto operating costs, or `mgra_based_inputXXX.csv` file for adjusting parking costs). Refer to [confluence page](confluence-page) to know how and where to make changes.
 
-### Create Networks (SANDAG staff)
+### Create Networks (SANDAG Staff)
 
 Follow the steps below to create a new network:
 
