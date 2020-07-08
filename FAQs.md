@@ -1,8 +1,10 @@
 ## Overview Activity-Based Model:
 20 Frequently Asked Questions
 1.	How many ABM versions does SANDAG maintain?
+
 There are two released ABM versions, ABM1 and ABM2. ABM1 was released in January 2013. An updated version of ABM1 was used in “San Diego Forward: The Regional Plan,” adopted by the SANDAG Board of Directors in October 2015. ABM2 was released in June 2019 and was used in the SANDAG 2019 Federal Regional Transportation Plan adopted by SANDAG Board of Directors in October 2019. SANDAG is currently working on updating ABM2 to ABM2+ for applications in the San Diego Forward: The 2021 Regional Plan (2021 Regional Plan).
-2.	What is ABM2+ for? What’s the difference between ABM2 and ABM2+?
+
+*2.	What is ABM2+ for? What’s the difference between ABM2 and ABM2+?
 The ABM2+ is designed for application in the 2021 Regional Plan, a bold new vision for the San Diego region that provides compelling alternatives to driving. The ABM2+ is built on top of ABM2 with enhancements to consider emerging technologies, including autonomous vehicles, shared mobility, ridehailing, transformative modes, and micromobility.
 3.	Who uses the SANDAG ABM and what for?
 The SANDAG ABM is used by SANDAG and many other public and private entities in the San Diego region. These entities include the City of San Diego and other local jurisdictions, Caltrans District 11, San Diego Metropolitan Transit System, North County Transit District, and private developers. Typical ABM applications include analysis for regional planning, air quality conformity, corridor studies, and land use development impact studies.
