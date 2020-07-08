@@ -20,7 +20,7 @@
 				<li><a href="output-files">Output Files</a></li>
 				<li><a href="report-files">Report Files</a></li>
 			</ul>
-                <li><a href="FAQs">20 Frequently Asked Questions</a></li>
+                <li><a href="FAQs">20 FAQs</a></li>
 	</ul>
 </details>
 
