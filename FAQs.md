@@ -1,8 +1,8 @@
 ## 20 Frequently Asked Questions
 
-**1.	How many ABM versions does SANDAG maintain?**
+**1.	How many ABM versions does SANDAG maintain?** 
 
-There are two released ABM versions, ABM1 and ABM2. ABM1 was released in January 2013. An updated version of ABM1 was used in “San Diego Forward: The Regional Plan,” adopted by the SANDAG Board of Directors in October 2015. ABM2 was released in June 2019 and was used in <a href="https://www.sdforward.com/2019-federal-rtp">the SANDAG 2019 Federal Regional Transportation Plan</a> adopted by SANDAG Board of Directors in October 2019. SANDAG is currently working on updating ABM2 to ABM2+ for applications in <a href="https://www.sdforward.com/about-san-diego-forward/developing-the-2021-regional-plan">the San Diego Forward:  The 2021 Regional Plan (2021 Regional Plan).</a>
+There are two released ABM versions, ABM1 and ABM2. ABM1 was released in January 2013. An updated version of ABM1 was used in <a href="https://www.sdforward.com/2019-federal-rtp/2015-regional-plan">“San Diego Forward: The Regional Plan,”</a> adopted by the SANDAG Board of Directors in October 2015. ABM2 was released in June 2019 and was used in <a href="https://www.sdforward.com/2019-federal-rtp">the SANDAG 2019 Federal Regional Transportation Plan</a> adopted by SANDAG Board of Directors in October 2019. SANDAG is currently working on updating ABM2 to ABM2+ for applications in <a href="https://www.sdforward.com/about-san-diego-forward/developing-the-2021-regional-plan">the San Diego Forward:  The 2021 Regional Plan (2021 Regional Plan).</a>
 
 **2.	What is ABM2+ for? What’s the difference between ABM2 and ABM2+?**
 
