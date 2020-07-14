@@ -906,7 +906,8 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			0 = No telecommute<br>
 			1 = 1 day a week<br>
 			2 = 2-3 days a week<br>
-			3 = 4 days a week
+			3 = 4 days a week<br>
+			9 = Permanent work from home
 		</td>
 	</tr>
 	<tr>
