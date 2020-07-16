@@ -19,9 +19,9 @@
     - In the future, it's believed there will be an increase in SENTRI pass holders, however income will likely decrease as an indicator of SENTRI pass ownership
     - There is a need to create summaries to better understand income distribution
         - SENTRI vs Non-SENTRI distributions by POE
-        - Income per POE
-        - Distribution by POE
-        - Tour purpose
+        - Income distribution by POE
+        - Crossing volume distribution by POE
+        - Tour purpose distribution by POE
 3. Additional Data
     - There are 2 main sources for additional data: SR-11 and Darlanne's database/list
         - Likely there will be more data available and gathered from Darlanne's list
