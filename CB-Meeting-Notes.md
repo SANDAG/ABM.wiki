@@ -1,4 +1,55 @@
 <details>
+    <summary><strong>Meeting Notes 07/15/20</strong></summary><br>
+
+1. Data Processing
+    - Planning on using Survey Processing Automation (SPA) Python tool to create data files required for the model
+        -  Tool reads-in a place file and generates tours, stops and trips files
+    - Survey has been formatted into person, household and place file
+        - Place file still requires further formatting to be compatible with SPA tool
+    - Regarding trip/tour data for model
+        - Border crossing location (i.e. port of entry(POE)) should be an attribute of the tour
+        - A tour origin will always be one of the port of entries
+        - Travel patterns in Mexico should be eliminated as they are not required/considered by the model
+2. Income
+    - Imputing income data may no longer be necessary given previous model did not use income
+        - Previous border survey also had a similar amount of missing income information
+    - If income were to be included, it would have a limited amount of impact as it relates to value of time (VOT) calculation
+    - Nevertheless, the model should be sensitive to tolling (especially for Otay East)
+        - Otay East (tolled POE) will likely have users with higher reliability and VOT given they have opted to pay extra to use that POE
+    - In the future, it's believed there will be an increase in SENTRI pass holders, however income will likely decrease as an indicator of SENTRI pass ownership
+    - There is a need to create summaries to better understand income distribution
+        - SENTRI vs Non-SENTRI distributions by POE
+        - Income per POE
+        - Distribution by POE
+        - Tour purpose
+3. Additional Data
+    - There are 2 main sources for additional data: SR-11 and Darlanne's database/list
+        - Likely there will be more data available and gathered from Darlanne's list
+        - Need to determine what data is available and/or how to obtain
+    - Thus far, planning on gathering the following data
+        - Colonia data
+            - Population, employment, and other demographic socio-economic data
+        - Colonia to POE skims
+            - Each POE is a zone, so there are travel times from colonias to POE zone and also travel times from POE zone to San Diego (USA) TAZs
+            - Need this data for the most current year given the border crossing survey was conducted in 2019
+                - There is 2017 data available
+                - There are also forecasted volumes for different years (for both build and no build scenarios)
+        - Wait times by POE by lane type
+        - Existing and future lane configurations
+        - Crossing volumes (observed and forecasted) by mode, lane type and purpose
+    - Wu to send data is becomes available
+4. POE MGRA Issues
+    - POEs are tied to an MGRA in San Diego and has caused issues before
+        - There may be a need to separate MAZs for external stations
+        - The current problem is tied to allocating travel activity to large MAZs at border which causes e.g. issue for pedestrian crossers trying to access transit station (inaccurate/excessive walk access times)
+            - Would be better to have separate MAZs for external stations (i.e. POEs) and place centroid at exact location of pedestrian crossing for increased accuracy
+5. Mobility Hubs
+    - The model should consider micromobility, microtransit and/or bikes given there will be mobility hubs at the port of entries
+        - Discussion tabled for next meeting
+
+</details>
+
+<details>
     <summary><strong>Meeting Notes 07/01/20</strong></summary><br>
 
 1. Data
