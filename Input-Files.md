@@ -2347,7 +2347,7 @@ The toll values for each class on each link are calculated by multiplying the in
 
 The network links are matched to a record in this file based on the NM, FXNM or TXNM values (in that order). A simple substring matching is used, so the record with Facility_name "I-15" matches any link with name "I-15 SB", "I-15 NB", "I-15/DEL LAGO DAR NB" etc. The records should not be overlapping: if there are two records which match a given link it will be an arbitrary choice as to which one is used.
 
-Note that every link must match to a record in this file (a fatal error will occur on import otherwise). It is OK if there are records for which there are no link tolls.
+Note that if a link does not match to a record in this file, the default factors (specified in the table below) will be applied to said link. It is OK if there are records for which there are no link tolls.
 
 <table>
     <tr>
@@ -2376,27 +2376,27 @@ Note that every link must match to a record in this file (a fatal error will occ
     </tr>
     <tr>
         <td>DA_Factor</td>
-        <td>Positive toll factor for Drive Alone (SOV) vehicle classes</td>
+        <td>Positive toll factor for Drive Alone (SOV) vehicle classes. The default value is 1.0</td>
     </tr>
     <tr>
         <td>S2_Factor</td>
-        <td>Positive toll factor for Shared 2 person (HOV2) vehicle classes</td>
+        <td>Positive toll factor for Shared 2 person (HOV2) vehicle classes. The default value is 1.0</td>
     </tr>
     <tr>
         <td>S3_Factor</td>
-        <td>Positive toll factor for Shared 3+ person (HOV23) vehicle classes</td>
+        <td>Positive toll factor for Shared 3+ person (HOV3) vehicle classes. The default value is 1.0</td>
     </tr>
     <tr>
         <td>TRK_L_Factor</td>
-        <td>Positive toll factor for Light Truck (TRKL) vehicle classes</td>
+        <td>Positive toll factor for Light Truck (TRKL) vehicle classes. The default value is 1.0</td>
     </tr>
     <tr>
         <td>TRK_M_Factor</td>
-        <td>Positive toll factor for Medium Truck (TRKM) vehicle classes</td>
+        <td>Positive toll factor for Medium Truck (TRKM) vehicle classes. The default value is 1.03</td>
     </tr>
     <tr>
         <td>TRK_H_Factor</td>
-        <td>Positive toll factor for Heavy Truck (TRKH) vehicle classes</td>
+        <td>Positive toll factor for Heavy Truck (TRKH) vehicle classes. The default value is 2.03</td>
     </tr>
 </table>
 
