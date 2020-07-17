@@ -2365,12 +2365,13 @@ Note that every link must match to a record in this file (a fatal error will occ
     <tr>
         <td>Time_of_Day</td>
         <td>
-            Time of day:<br>
+            Time of day period:<br>
             EA = Early morning<br>
             AM = AM peak<br>
             MD = Mid-day<br>
             PM = PM peak<br>
-            EV = Evening
+            EV = Evening<br>
+            ALL = All time of day periods
         </td>
     </tr>
     <tr>
