@@ -2333,15 +2333,14 @@ The table below contains brief descriptions of the input files required to execu
 ### Highway Network Vehicle Class Toll Factors File
 ### `vehicle_class_toll_factors.csv`
 
-Required file. Used to specify the relative toll values by six vehicle classes by Facility name. 
-Can be used, for example, to identify "free for HOV" type managed lane facilties. 
-Used by the Import network Modeller tool.
+Required file. Used to specify the relative toll values by six vehicle classes by Facility name, scenario year and time of day. Can be used, for example, to identify "free for HOV" type managed lane facilties. Used by the Import network Modeller tool.
 
 Example:
 ```
-Facility_name, DA_Factor, S2_Factor, S3_Factor, TRK_L_Factor, TRK_M_Factor, TRK_H_Factor
-I-15,                1.0,       0.0,       0.0,          1.0,         1.03,         2.03
-SR-125,              1.0,       1.0,       1.0,          1.0,         1.03,         2.03
+Facility_name, Year, Time_of_Day, DA_Factor, S2_Factor, S3_Factor, TRK_L_Factor, TRK_M_Factor, TRK_H_Factor
+I-15,          2016,          EA,       1.0,       0.0,       0.0,          1.0,         1.03,         2.33
+SR-125,        2016,         ALL,       1.0,       1.0,       1.0,          1.0,         1.03,         2.33
+I-5,           2035,         ALL,       1.0,       1.0,       0.0,          1.0,         1.03,         2.33
 ```
 
 The toll values for each class on each link are calculated by multiplying the input toll value from hwycov.e00 (ITOLLA, ITOLLP, ITOLLO) by this factor, matched by the Facility name (together with the toll factors from <a href="#hwy_link_off_peak_toll_factors">off_peak_toll_factors.csv</a> in converting ITOLLO to the off-peak times-of-day). 
@@ -2358,6 +2357,21 @@ Note that every link must match to a record in this file (a fatal error will occ
     <tr>
         <td>Facility_name</td>
         <td>Name of the facility, used in the substring matching with links by NM, FXNM or TXNM fields</td>
+    </tr>
+    <tr>
+        <td>Year</td>
+        <td>Scenario year</td>
+    </tr>
+    <tr>
+        <td>Time_of_Day</td>
+        <td>
+            Time of day:<br>
+            EA = Early morning<br>
+            AM = AM peak<br>
+            MD = Mid-day<br>
+            PM = PM peak<br>
+            EV = Evening
+        </td>
     </tr>
     <tr>
         <td>DA_Factor</td>
