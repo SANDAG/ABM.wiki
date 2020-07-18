@@ -305,6 +305,11 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td colspan="3"><a id="other"><b>Other</b></a></td>
 	</tr>
 	<tr>
+		<td><a href="transponder">transponderModelAccessibilities.csv</a></td>
+		<td>Accessibility input file for transponder ownership model</td>
+		<td>CSV</td>
+	</tr>
+	<tr>
 		<td>Hwyload_sid1.shp</td>
 		<td></td>
 		<td>SHP</td>
@@ -4401,6 +4406,34 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 	<tr>
 		<td>time</td>
 		<td>Time (In minutes)</td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Accessibility Input for Transponder Model
+### `TRANSPONDERMODELACCESSIBILITIES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>TAZ</td>
+		<td>TAZ ID</td>
+	</tr>
+	<tr>
+		<td>DIST</td>
+		<td>Distance (in miles) to the nearest managed lane facility (nearest link with a ML cost) calculated as a straight line</td>
+	</tr>
+	<tr>
+		<td>AVGTTS</td>
+		<td>Average travel time savings for all households in each zone across all possible destinations</td>
+	</tr>
+	<tr>
+		<td>PCTDETOUR</td>
+		<td>Percent detour is the percent difference between the AM transponder travel time and the AM non-transponder travel time to sample zones when the general purpose lanes parallel to all toll lanes using transponders are unavailable</td>
 	</tr>
 </table>
 

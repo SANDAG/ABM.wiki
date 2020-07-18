@@ -692,13 +692,6 @@ The table below contains brief descriptions of the input files required to execu
 	<td colspan="5"><a id="Intermediate Files"><b>Intermediate Files</b></a></td>
     </tr>
     <tr>
-    	<td><a href="#accessibility-input-for-transponder-model">transponderModelAccessibilities.csv</a></td>
-    	<td>Accessibility input file for transponder model</td>
-    	<td>CSV</td>
-    	<td>Transponder Model</td>
-        <td></td>
-    </tr>
-    <tr>
         <td><a href="#accessibilities">accessibilities.csv</a></td>
         <td>Origin-based accessibilities</td>
         <td>CSV</td>
@@ -6217,34 +6210,6 @@ regional_pass: 10.90
 	</tr>
 	<tr>
 		<td>Percent</td>
-		<td></td>
-	</tr>
-</table>
-
-<a href="#top">Go To Top</a>
-
-### Accessibility Input for Transponder Model
-### `TRANSPONDERMODELACCESSIBILITIES.CSV`
-
-<table>
-	<tr>
-		<th>Column Name</th>
-		<th>Description</th>
-	</tr>
-	<tr>
-		<td>TAZ</td>
-		<td>TAZ ID</td>
-	</tr>
-	<tr>
-		<td>AVGTTS</td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>DIST</td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>PCTDETOUR</td>
 		<td></td>
 	</tr>
 </table>
