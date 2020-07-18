@@ -306,7 +306,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 	</tr>
 	<tr>
 		<td><a href="#transponder">transponderModelAccessibilities.csv</a></td>
-		<td>Accessibility input file for transponder ownership model</td>
+		<td>Accessibility output file from transponder ownership model</td>
 		<td>CSV</td>
 	</tr>
 	<tr>
@@ -4412,7 +4412,7 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 <a href="#top">Go To Top</a>
 
 <a id="transponder"></a>
-### Accessibility Input for Transponder Model
+### Accessibility Output from Transponder Ownership Model
 ### `TRANSPONDERMODELACCESSIBILITIES.CSV`
 
 <table>
