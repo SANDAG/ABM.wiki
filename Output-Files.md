@@ -124,7 +124,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td><a href="#tnc-vehicle-trip-data">TNCVehicleTrips.csv</a></td>
+		<td><a href="#tnc-vehicle-trip-data">TNCTrips.csv</a></td>
 		<td>TNC trips with routing information</td>
 		<td>CSV</td>
 	</tr>
@@ -3026,7 +3026,7 @@ VOT = LOW, MED, HIGH*
 
 <a id="tnc_vehicle_trips"></a>
 ### TNC Vehicle Trip Data
-### `TNCVEHICLETRIPS.CSV`
+### `TNCTRIPS.CSV`
 
 <table>
 	<tr>
@@ -3214,10 +3214,9 @@ VOT = LOW, MED, HIGH*
 		<td>parkingChoiceAtDestination</td>
 		<td>
 			Parking choice at destination:<br>
-			0<br>
-			1<br>
-			2<br>
-			3
+			1 = Park at destination<br>
+			2 = Remote parking<br>
+			3 = Park at home
 		</td>
 	</tr>
 	<tr>
