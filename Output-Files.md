@@ -3214,6 +3214,7 @@ VOT = LOW, MED, HIGH*
 		<td>parkingChoiceAtDestination</td>
 		<td>
 			Parking choice at destination:<br>
+			0 = Not constrained to remote parking
 			1 = Park at destination<br>
 			2 = Remote parking<br>
 			3 = Park at home
