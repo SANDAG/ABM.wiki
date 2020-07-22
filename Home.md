@@ -2,7 +2,7 @@
 
 ![](wiki_images/intro_2.png)
 
-This wiki is intended to serve as a user guide to describe the overall structure of the modeling system, how to set up and run the model system, and the model system inputs and outputs. Additionally, this wiki discusses the reporting system developed for the model.
+This wiki is intended to serve as a user guide to describe the overall structure of the modeling system, the model set up and running procedures, and the model system inputs and outputs. Additionally, this wiki discusses the reporting system developed for the model.
 
 ## Overview
 The SANDAG resident travel model is based on the CT-RAMP (Coordinated Travel Regional Activity-Based Modeling Platform) family of activity-based models. The model has been developed to ensure that the regional transportation planning process can rely on forecasting tools that will be adequate for new socioeconomic environments and emerging planning challenges. It is also equally suitable for conventional highway projects, transit projects, and various policy studies such as highway pricing and HOV analysis. 
