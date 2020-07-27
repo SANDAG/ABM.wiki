@@ -207,13 +207,6 @@ The table below contains brief descriptions of the input files required to execu
         <td></td>
     </tr>
     <tr>
-        <td><a href="#transit-drive-access-taps-for-am-period">accessam.csv</a></td>
-        <td>Specifies TAPs within drive distance from TAZS for AM period.</td>
-        <td>Space Delimited Text File</td>
-        <td>Transportation Modelers</td>
-        <td>Yes</td>
-    </tr>
-    <tr>
         <td><a href="#transit-tap-ptype">tap.ptype</a></td>
         <td>TAP Parking type file</td>
         <td>Space Delimited Text File</td>
@@ -692,6 +685,13 @@ The table below contains brief descriptions of the input files required to execu
 	<td colspan="5"><a id="Intermediate Files"><b>Intermediate Files</b></a></td>
     </tr>
     <tr>
+        <td><a href="#transit-drive-access-taps-for-am-period">accessam.csv</a></td>
+        <td>Specifies TAPs within drive distance from TAZS for AM period.</td>
+        <td>Space Delimited Text File</td>
+        <td>Transportation Modelers</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
         <td><a href="#accessibilities">accessibilities.csv</a></td>
         <td>Origin-based accessibilities</td>
         <td>CSV</td>
@@ -711,6 +711,20 @@ The table below contains brief descriptions of the input files required to execu
     	<td>CSV</td>
     	<td>Commercial Vehicle Model</td>
         <td></td>
+    </tr>
+    <tr>
+        <td><a href="mohub_mgra">mobilityHubMGRA.csv</a></td>
+        <td></td>
+        <td>CSV</td>
+        <td>Transportation Modelers</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td><a href="mohub_tap">mobilityHubTAP.csv</a></td>
+        <td></td>
+        <td>CSV</td>
+        <td>Transportation Modelers</td>
+        <td>Yes</td>
     </tr>
 </table>
 
@@ -3335,7 +3349,7 @@ See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_f
 
 <a id="transit_transfer_btwn"></a>
 ### Transit Timed Transfers Between Routes
-### `TIMEXFER.BIN`
+### `TIMEXFER_XX.CSV`
 
 <table>
     <tr>
@@ -3351,12 +3365,8 @@ See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_f
         <td>To Route Number</td>
     </tr>
     <tr>
-        <td>BOARD_STOP</td>
-        <td>The stop where the transfer happen from line to line.</td>
-    </tr>
-    <tr>
         <td>WAIT_TIME</td>
-        <td>Wait time</td>
+        <td>Wait time in minutes</td>
     </tr>
 </table>
 
@@ -6220,6 +6230,10 @@ regional_pass: 10.90
 ### `ZONAL PROPERTIES CVM.CSV`
 
 <table>
+    <tr>
+        <th>Column Name</th>
+        <th>Description</th>
+    </tr>
 	<tr>
 		<td>TAZ</td>
 		<td>TAZ ID</td>
@@ -6340,6 +6354,10 @@ regional_pass: 10.90
 ### `CVMTOURSACCESS.CSV`
 
 <table>
+    <tr>
+        <th>Column Name</th>
+        <th>Description</th>
+    </tr>
     <tr>
         <td>Taz</td>
         <td>TAZ ID</td>
@@ -6627,6 +6645,90 @@ regional_pass: 10.90
     <tr>
         <td>WH_ToursEmp</td>
         <td> </td>
+    </tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+<a href="#mohub_tap"></a>
+### TAPs at Mobility Hubs
+### `MOBILITYHUBTAPS.CSV`
+
+<table>
+    <tr>
+        <th>Column Name</th>
+        <td>Decription</td>
+    </tr>
+    <tr>
+        <td>TAP</td>
+        <td>TAP ID</td>
+    </tr>
+    <tr>
+        <td>XNM1</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>XNM2</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNODE</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>ISTOP</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>FID_MoHubs</td>
+        <td>Mobility Hub field ID</td>
+    </tr>
+    <tr>
+        <td>MoHubName</td>
+        <td>Mobility Hub name</td>
+    </tr>
+    <tr>
+        <td>MoHubType</td>
+        <td>
+            Mobility Hub type:<br>
+            Suburban<br>
+            Coastal<br>
+            Gateway<br>
+            Major Employment Center<br>
+            Urban
+        </td>
+    </tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+<a href="#mohub_mgra"></a>
+### MGRAs at Mobility Hubs
+### `MOBILITYHUBMGRA.CSV`
+
+<table>
+    <tr>
+        <th>Column Name</th>
+        <td>Decription</td>
+    </tr>
+    <tr>
+        <td>MGRA</td>
+        <td>MGRA ID</td>
+    </tr>
+    <tr>
+        <td>MoHubName</td>
+        <td>Mobility Hub name</td>
+    </tr>
+    <tr>
+        <td>MoHubType</td>
+        <td>
+            Mobility Hub type:<br>
+            Suburban<br>
+            Coastal<br>
+            Gateway<br>
+            Major Employment Center<br>
+            Urban
+        </td>
     </tr>
 </table>
 

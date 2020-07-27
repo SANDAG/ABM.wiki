@@ -364,6 +364,15 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td></td>
 		<td>CSV</td>
 	</tr>
+	<tr>
+		<td><a href="#micro_mgra_equiv">microMgraEquivMinutes.csv</a></td>
+		<td>Output file from the micro-mobility/transit generalized cost calculator</td>
+		<td>CSV</td>
+	</tr>
+	<tr>
+		<td><a href="#micro_mgra_tap_equiv">microMgraTapEquivMinutes.csv</a></td>
+		<td>Output file from the micro-mobility/transit generalized cost calculator</td>
+	</tr>
 </table>
 
 <a href="#top">Go To Top</a>
@@ -4739,6 +4748,120 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 	<tr>
 		<td>alightingGain</td>
 		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+<a id="micro_mgra_equiv"></a>
+### Micro-Mobility/Transit Equivalent MGRA Travel Time Minutes
+### `MICROMGRAEQUIVMINUTES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>i</td>
+		<td>Origin MGRA</td>
+	</tr>
+	<tr>
+		<td>j</td>
+		<td>Destination MGRA</td>
+	</tr>
+	<tr>
+		<td>walkTime</td>
+		<td>Walk time between origin and destination MGRA</td>
+	</tr>
+	<tr>
+		<td>dist</td>
+		<td>Distance between origin and destination MGRA</td>
+	</tr>
+	<tr>
+		<td>mmTime</td>
+		<td>Micromobility time, in minutes, between origin and destination MGRA (does not include constant)</td>
+	</tr>
+	<tr>
+		<td>mmCost</td>
+		<td>Micromobility cost ($) to travel between origin and destination MGRA</td>
+	</tr>
+	<tr>
+		<td>mtTime</td>
+		<td>Microtransit time, in minutes, between origin and destination MGRA (does not include constant)</td>
+	</tr>
+	<tr>
+		<td>mtCost</td>
+		<td>Microtransit cost ($) to travel between origin and destination MGRA</td>
+	</tr>
+	<tr>
+		<td>mmGenTime</td>
+		<td>Micromobility generalized time to travel between origin and destination MGRA</td>
+	</tr>
+	<tr>
+		<td>mtGenTime</td>
+		<td>Microtransit generalized time to travel between origin and destination MGRA</td>
+	</tr>
+	<tr>
+		<td>minTime</td>
+		<td>Minimum time between walk, micromobility and microtransit travel times</td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+<a id="micro_mgra_tap_equiv"></a>
+### Micro-Mobility/Transit Equivalent MGRA/TAP Travel Time Minutes
+### `MICROMGRATAPEQUIVMINUTES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>mgra</td>
+		<td>Origin or destination MGRA</td>
+	</tr>
+	<tr>
+		<td>tap</td>
+		<td>Bording or alighting TAP</td>
+	</tr>
+	<tr>
+		<td>walkTime</td>
+		<td>Walk time between MGRA and TAP</td>
+	</tr>
+	<tr>
+		<td>dist</td>
+		<td>Distance between MGRA and TAP</td>
+	</tr>
+	<tr>
+		<td>mmTime</td>
+		<td>Micromobility time, in minutes, between MGRA and TAP (does not include constant)</td>
+	</tr>
+	<tr>
+		<td>mmCost</td>
+		<td>Micromobility cost ($) to travel between MGRA and TAP</td>
+	</tr>
+	<tr>
+		<td>mtTime</td>
+		<td>Microtransit time, in minutes, between MGRA and TAP (does not include constant)</td>
+	</tr>
+	<tr>
+		<td>mtCost</td>
+		<td>Microtransit cost ($) to travel between MGRA and TAP</td>
+	</tr>
+	<tr>
+		<td>mmGenTime</td>
+		<td>Micromobility generalized time to travel between MGRA and TAP</td>
+	</tr>
+	<tr>
+		<td>mtGenTime</td>
+		<td>Microtransit generalized time to travel between MGRA and TAP</td>
+	</tr>
+	<tr>
+		<td>minTime</td>
+		<td>Minimum time between walk, micromobility and microtransit</td>
 	</tr>
 </table>
 
