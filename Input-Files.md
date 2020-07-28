@@ -49,6 +49,20 @@ The table below contains brief descriptions of the input files required to execu
         <td></td>
     </tr>
     <tr>
+        <td><a href="mohub_mgra">mobilityHubMGRA.csv</a></td>
+        <td></td>
+        <td>CSV</td>
+        <td>Transportation Modelers</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td><a href="mohub_tap">mobilityHubTAP.csv</a></td>
+        <td></td>
+        <td>CSV</td>
+        <td>Transportation Modelers</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
 	<td colspan="5"><a id="Synthetic Population"><b>Synthetic Population</b></a></td>
     </tr>
     <tr>
@@ -187,7 +201,7 @@ The table below contains brief descriptions of the input files required to execu
     </tr>
     <tr>
         <td><a href="#transit-timed-transfers-between-routes">timexfer_XX.csv</a></td>
-        <td>Transit timed transfers between routes table; XX is the TOD (EA, AM, MD, PM, and EV)</td>
+        <td>Transit timed transfers table between COASTER and feeder buses; XX is the TOD (EA, AM, MD, PM, and EV)</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
         <td>Yes</td>
@@ -711,20 +725,6 @@ The table below contains brief descriptions of the input files required to execu
     	<td>CSV</td>
     	<td>Commercial Vehicle Model</td>
         <td></td>
-    </tr>
-    <tr>
-        <td><a href="mohub_mgra">mobilityHubMGRA.csv</a></td>
-        <td></td>
-        <td>CSV</td>
-        <td>Transportation Modelers</td>
-        <td>Yes</td>
-    </tr>
-    <tr>
-        <td><a href="mohub_tap">mobilityHubTAP.csv</a></td>
-        <td></td>
-        <td>CSV</td>
-        <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
 </table>
 
@@ -3347,8 +3347,8 @@ See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_f
 
 <a href="#top">Go To Top</a>
 
-<a id="transit_transfer_btwn"></a>
-### Transit Timed Transfers Between Routes
+<a id="transit_transfer_between_routes"></a>
+### Transit Timed Transfers Between COASTER and Feeder Buses
 ### `TIMEXFER_XX.CSV`
 
 <table>
