@@ -523,6 +523,14 @@ The tables below list all available attributes for each of the following Emme Ne
 		<td>volume_delay_func</td>
 		<td>The number of the function of type 'VOLUME_DELAY' used on this link.</td>
 	</tr>
+	<tr>
+		<td>isTransit</td>
+		<td>True if the link allows transit travel modes</td>
+	</tr>
+	<tr>
+		<td>mode_str</td>
+		<td>Allowed travel modes on link</td>
+	</tr>
 </table>
 
 <a href="#top">Go To Top</a>
@@ -696,6 +704,14 @@ The tables below list all available attributes for each of the following Emme Ne
 	<tr>
 		<td>transit_time_func</td>
 		<td>The number of the function of type transit travel time used on this link</td>
+	</tr>
+	<tr>
+		<td>isFirst</td>
+		<td>True if the transit segment is the first segment of its corresponding transit line</td>
+	</tr>
+	<tr>
+		<td>isLast</td>
+		<td>True if the transit segment is the last segment of its corresponding transit line</td>
 	</tr>
 </table>
 
