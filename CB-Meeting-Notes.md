@@ -1,4 +1,78 @@
 <details>
+    <summary><strong>Meeting Notes 07/29/20</strong></summary>
+
+1. Data Processing
+    - After taking a closer look at the crossborder survey data, it was decided it is no longer necessary to use the SPA tool to process the data given each respondent was noted to only have 1 tour. The tour file (and others) can/will be created with scripting.
+        - Person, Household, Place and Trips files have been created. Tour file is pending.
+    - In addition to the above files, summaries were created for:
+        - SENTRI vs Non-SENTRI distributions by POE
+        - Income distribution by POE
+        - Crossing volume distribution by POE
+        - Tour purpose distribution by POE
+    - The above summaries should be weighted by observed POE observed crossings (where applicable)
+    - If any issues arise with the data, RSG should notify Grace and Grace will reach out to True North
+    - Auto estimation:
+        - Has the data processing work been generating data in ActivitySim format?
+            - Not yet, has mainly been a summarization task
+            - Once model design is determined, can begin formatting for ActivitySim
+        - Would be good to take a look at recently updated ActivitySim estimation documentation to start thinking about how to format the data into ActivitySim format.
+    - For created summaries, would be good to compare them to the data from the old model. These can be found in the report. SANDAG to send to RSG
+2. Datasets (Lisbeth)
+    - Border Crossings Volumes by Mode
+        - Grace to send BTS data to RSG
+    - Border Crossings Volumes by Lane Type
+        - Pending
+    - Customs and Border Protection Data (sent by Grace in 7.29.20 e-mail)
+        - The data is from a 9-day period in November of 2019
+        - Grace will send this data once she receives it from True North
+        - Can we have similar 2017 data?
+            - Yes, Rick to send. Note that it does not contain citizenship information
+    - Border Wait Times
+        - Pat reached out to Wu's team and will coordinate with Enrique to summarize data
+    - Mexico Land Use
+        - Grace Chung currently compiling this dataset and will likely provide it soon
+    - Tijuana Land Use
+        - Grace Chung and Pat may be working on this dataset. Need to verify.
+        - Things to confirm about this dataset: 
+            - In what geographic format is this data needed? Colonia or Super Colonia?
+                - Colonia given it is more disaggregate and can determine data for the more aggregate Super Colonia geographic format
+            - How soon is this data needed?
+                - As soon as it becomes available. 
+                - Will likely not be able to provide data by this Friday. Lisbeth will keep Wu updated on whether it can be provided by next Friday.
+            - Are there any other attributes needed in addition to population per Colonia?
+                - Lisbeth to provide Wu with a list of available attributes and will work together to determine which attributes are desired.
+    - Mexico Population Forecast
+        - Requested colonia level, but is available in other geographic formats such as city and state
+            - Not sure if colonia level available given previous data was not in said format
+        - Zack will confirm what geographic format it is available in
+    - Transactional Vehicle by Vehicle Movement Across the Border
+        - This data comes from the lane sensor counters that counts every vehicle for every lane
+        - Grace Chung has already obtained this data
+        - There were questions about the meaning of certain fields
+            - There is a data dictionary file that may contain information on field values
+            - Rick to look for it and provide
+    - SR-11 Model Skim Data
+        - Enrique has already obtained this data
+        - Neeco produced skims and converted to CSV format
+        - The remaining task involves mapping data to colonias and then deriving time and distance from each colonia to each POE
+            - Neeco and Jielin are working on this task
+            - Data will likely be available by next Friday
+3. Action Items
+    - @RSG to finalize data processing and begin formatting data into ActivitySim format
+    - @SANDAG to send previous CBM report to pull summaries for comparison with 2019 survey data
+    - @Grace to send RSG Border Crossing Volumes by Mode BTS data
+    - @Rick to provide 2017 Customs and Border Protection (similar) data
+    - @Grace to provide 2019 Customs and Border Protection data once it is finalized by consultant
+    - @Enrique and Pat to coordinate on Border Wait Time data
+    - @Grace Chung to provide Mexico Land Use data once finalized
+    - @Lisbeth to provide Wu with a list of available attributes for Tijuana Land Use data
+    - @Zack to confirm geographic format for Mexico Population Forecast data
+    - @Rick to look for and provide data dictionary for Transactional Vehicle by Vehicle Movement Across the Border data
+    - @Neeco and Jielin to provide SR-11 Model Skim data
+
+</details>
+
+<details>
     <summary><strong>Meeting Notes 07/15/20</strong></summary><br>
 
 1. Data Processing
@@ -79,12 +153,12 @@
     - What will be used for model estimation? Auto or more traditional method of estimation?
         - Data needs to be processed and organized first. Then, need to decide on model design (sub-models), and finally, models need to be programmed to write out data for estimation.
         - Model design will likely be similar to previous model
-5. To-Do
-    - SANDAG to determine model base year
-    - Nico to send SR-11 innovation documents to RSG
-    - Wu to check with Darlanne if Border Data Plan wiki and database can be shared with RSG
-    - RSG will meet with Tim from True North to discuss survey data
-    - RSG to process survey data
+5. Action Items
+    - @SANDAG to determine model base year
+    - @Neeco to send SR-11 innovation documents to RSG
+    - @Wu to check with Darlanne if Border Data Plan wiki and database can be shared with RSG
+    - @RSG will meet with Tim from True North to discuss survey data
+    - @RSG to process survey data
 
 </details>
 
@@ -194,7 +268,7 @@
                 - Queue left over at the end of the day
             - Toll
                 - At Otay Mesa East
-9. To-Do
+9. Action Items
     - @RSG to upload Scope of Work to project page
     - @RSG to look over data Grace sent
     - @Darlanne's team to work and provide border related data by the end of the month
@@ -359,7 +433,7 @@
     - Rather than use SANDAG’s Confluence for meeting minutes, use the Wiki so other partners have access 
     - This model will not be ready for 2021 regional plan given the plan will be done by the end of year 2020 and this model will be done by end of 2021
     - After RSG proposes structure, SANDAG needs to review with planners to get go-ahead
-7. Next Steps (All)
+7. Action Items (All)
     - Create these meeting notes and a [project page](https://github.com/SANDAG/ABM/wiki/CB-Project-Page) to start managing project notes
     - @Grace to send data and data dictionary to RSG
     - @Wu to check where data is from sr-11
