@@ -9,7 +9,7 @@
         - Income distribution by POE
         - Crossing volume distribution by POE
         - Tour purpose distribution by POE
-    - The above summaries should be weighted by observed POE observed crossings (where applicable)
+    - The above summaries will be weighted by observed POE observed crossings (where applicable)
     - If any issues arise with the data, RSG should notify Grace and Grace will reach out to True North
     - Auto estimation:
         - Has the data processing work been generating data in ActivitySim format?
