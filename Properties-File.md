@@ -1,5 +1,7 @@
 The SANDAG AB model system is controlled by a properties file, [sandag_abm.properties](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/sandag_abm.properties) (see [System Design](system-design) for an overview of the model components). The table below identifies, describes, and provides an example for each of the variables expected to be in the properties file. After initially configuring the travel model (see [Setup and Configuration](setup-and-configuration) for details), only a handful of these properties will be modified for a typical scenario analysis. The primary use for many of the properties is to facilitate software execution when calibrating the travel model and/or to locate and fix software bugs. Comments preceded with a pound (#) sign are ignored by the Java software. 
 
+When creating scenarios for different years, refer to the [Year Speciifc Properties](year-specific-properties) page for a complete list of model properties that vary across years. 
+
 ### Properties File Contents
 * <a href="#cluster_properties">Cluster Properties</a>
 * <a href="#run_properties">Run Properties: Model Component Switches</a>

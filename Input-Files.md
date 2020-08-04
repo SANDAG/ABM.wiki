@@ -1,5 +1,7 @@
 The table below contains brief descriptions of the input files required to execute the SANDAG travel model. Click on file names for more details on all variables in each input file. Navigate to <a href="#input-files-data-dictionary">Input Files Data Dictionary</a> to browse through all input files and their respective attribute details.
 
+When creating scenarios for different years, refer to the [Year Speciifc Inputs](year-specific-inputs) page for a complete list of model inputs that vary across years. 
+
 ### Input Files Contents
 * <a href="#Land Use">Land Use</a>
 * <a href="#Synthetic Population">Synthetic Population</a>
