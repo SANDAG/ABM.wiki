@@ -127,3 +127,5 @@ The table below lists all input files that vary across model scenario years. Use
 		<td></td>
 	</tr>
 </table>
+
+<a href="#top">Go To Top</a>
