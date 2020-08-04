@@ -22,7 +22,7 @@ The table below lists all input files that vary across model scenario years. Use
 	</tr>
 	<tr>
 		<td>mobilityHubTAPs.csv</td>
-		<td>Year specific mobility hub and transit network. Generated from transit network build tctr process.</td>
+		<td>Year specific mobility hub and transit network, which is generated from transit network build process.</td>
 	</tr>
 	<tr>
 		<td rowspan="2">Synthetic Population</td>
@@ -47,7 +47,7 @@ The table below lists all input files that vary across model scenario years. Use
 		<td>Include all years. Must add non-standard years as well. If toll or ML (managed lane) facilities or year values are missing, default values will be used.</td>
 	</tr>
 	<tr>
-		<td>custom tchc amls</td>
+		<td>Custom process to generate highway network</td>
 		<td>Needed for preliminary runs</td>
 	</tr>
 	<tr>

@@ -1391,7 +1391,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = all penalty
+			2 = local plus premium with a transfer
 		</td>
 	</tr>
 	<tr>
@@ -1624,7 +1624,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = all penalty
+			2 = local plus premium with a penalty
 		</td>
 	</tr>
 	<tr>
@@ -1949,7 +1949,7 @@ VOT = LOW, MED, HIGH*
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = all penalty
+			2 = local plus premium with a penalty
 		</td>
 	</tr>
 	<tr>
@@ -2324,7 +2324,7 @@ AIRPORT = SAN, CBX*
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = all penalty
+			2 = local plus premium with a penalty
 		</td>
 	</tr>
 	<tr>
@@ -2703,7 +2703,7 @@ VOT = LOW, MED, HIGH*
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = all penalty
+			2 = local plus premium with a penalty
 		</td>
 	</tr>
 	<tr>
@@ -2974,7 +2974,7 @@ VOT = LOW, MED, HIGH*
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = all penalty
+			2 = local plus premium with a penalty
 		</td>
 	</tr>
 	<tr>
