@@ -44,6 +44,18 @@ The tables below list all available attributes for each of the following Emme Ne
 		<td>y</td>
 		<td>The y-coordinate for the node</td>
 	</tr>
+	<tr>
+		<td>isCentroid</td>
+		<td>True if the node is a centroid</td>
+	</tr>
+	<tr>
+		<td>numInLinks</td>
+		<td>Number of incoming links to node</td>
+	</tr>
+	<tr>
+		<td>numOutLinks</td>
+		<td>Number of outgoing links from node</td>
+	</tr>
 </table>
 
 <a href="#top">Go To Top</a>
