@@ -1,4 +1,74 @@
 <details>
+    <summary><strong>Meeting Notes 08/12/20</strong></summary>
+
+1. Data Processing
+	- Finalized trips and tour files, which consisted of:
+		- Geocoding coordinates to MAZs and TAZs
+		- Converting survey trip modes and purposes to match with those of the CBM Specification Report
+		- Coded logic to determine tour purpose. Used logic explained in CBM Specification Report
+	- In finalizing tour and trips files, a few responses were flagged where the issue that stood out the most was negative duration at a stop/activity.
+		- RSG should send list of flagged records (and any other questions) to Grace so that they can be sent to True North
+			- A meeting could also be set up to speak with True North
+	- Summaries:
+		- Recreated the summaries from the CBM Specification Report, however no expansion factors/weights were provided. Created expansion factors utilizing the crossing volumes data (from 8-day period in November 2019), however there were issues related to significantly lower volumes. Still exploring this.
+		- Cundo and Binny to finalize summaries for next week
+	- ActivitySim format
+		- The data processing output files have thus far been formatted in a standard format. Once a more solid model design is establish, that format can easily be switched over to the ActivitySim format.
+	- Once summaries are finalized, can start determining some targets (e.g. by TOD, POE, Purpose, Lane Crossing Type) and those should be sent to SANDAG so they can use for policy design/implementation
+2. True North
+	- Report from survey is still pending, and is expected to be received this week
+	- Report will be useful in determining more information about the weights provided in the survey data
+3. SANDAG Data Collection
+	- SR-11
+		- Ran SR-11 model and produced some skims. There are 24 skims in total (1 for each hour of the day).
+		- They're large files. Neeco is still exploring the data
+	- Need clarification on what zones correspond to POEs
+		- They differ depending on whether it's the section of the POE that is for pedestrian crossings, vehicle crossings, or commercial vehicle crossings
+		- Jielin to confirm and notify Wu
+	- Mexican TAZ to Colonia conversion (Tijuana Land-Use dataset)
+		- Working on getting shapefile for Colonias
+		- Grace Chung provided a shapefile for Colonias (2015), AGEBS (2010), and Delegaciones (2013)
+			- Jeff to start looking over these files
+			- Asked for a newer (than 2015) shapefile for Colonias, but was told there is likely not significant change in geography
+	- Population (Mexico Population Forecast dataset)
+		- Zack has requested the data and list of other possible attributes. Hector followed up, but have not heard back from him likely because he hasn't heard back either
+		- There was a dataset that was found that is for 2017 population data by colonia. The dataset has forecasted data for the year 2030
+	- Border Crossings Volumes by Lane Type
+		- Grace sent it over to Wu and Enrique
+	- Broder Crossings Pedestrian and Bus Passengers by Visa and POE
+		- Is it possible to prase out passenger by bus passengers? Grace?
+	- Border Wait Times - Northbound
+		- Pat has not reached out to neither Neeco or Enrique
+		- Lisbeth to reach out to Pat and indicate data is needed within the next 2-week-timeframe
+	- Mexico Land-Use
+	 	- This is available now
+	 	- Jeff to start exploring data
+ 	- Transactional Vehicle by Vehicle Movements Across the Border
+ 		- Need to verify if any of this data is confidential
+ 			- Lisbeth to confirm with CBP
+		- There are some codes in the data that Lisbeth has not been able to determine what they mean
+			- Lisbeth to clarify with CBP
+4. Micromobility / Emerging Modes
+	- Would like to incorporate micromobility and emerging modes in the model
+	- Need to come back to how it is treated within ActivitySim given present Java code (i.e. CT-RAMP) limitations
+		- Limitations such as:
+			- No way to model microtransit
+			- No differentiation between kiss-and-ride and park-and-ride
+			- Cannot use e.g. car as egress from alighting transit station if car was used to access boarding transit station
+	- Walk has been used as a surrogate for walking, microtransit and micromobility 
+5. Action Items
+	- @RSG to finalize summaries by next week
+	- @RSG to send list of flagged survey records and any other questions that they may have for True North
+	- @Neeco to finalize going over SR-11 skim data
+	- @Jielin to clarify (to Wu) what zones correspond to what POE
+	- @Jeff to start looking over Mexican geography shapefiles
+	- @Jeff to start looking over Mexico land-use data
+	- @Lisbeth to confirm confidentiality of CBP data
+	- @Lisbeth to clarify unkown code meanings of CBP data
+
+</details>
+
+<details>
     <summary><strong>Meeting Notes 07/29/20</strong></summary>
 
 1. Data Processing
