@@ -1,6 +1,7 @@
 The tables below list all available attributes for each of the following Emme Network Objects:
 
  * <a href="#node-network-object">NODE</a>
+ * <a href="#centroid-network-object">CENTROID</a>
  * <a href="#link-network-object">LINK</a>
  * <a href="#transit_line-network-object">TRANSIT_LINE</a>
  * <a href="#transit_segment-network-object">TRANSIT_SEGMENT</a>
@@ -55,6 +56,71 @@ The tables below list all available attributes for each of the following Emme Ne
 	<tr>
 		<td>numOutLinks</td>
 		<td>Number of outgoing links from node</td>
+	</tr>
+	<tr>
+		<td>hasLocalConnection</td>
+		<td>True if node centroid is accessible via a non-toll connection</td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### CENTROID Network Object
+
+<i>Note: The centroid Emme network object is a subset of the node Emme network object and therefore contains the same attributes</i>
+
+<table>
+	<tr>
+		<th>Attribute</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>@interchange</td>
+		<td>is interchange node</td>
+	</tr>
+	<tr>
+		<td>@tap_id</td>
+		<td>Transit-access point ID</td>
+	</tr>
+	<tr>
+		<td>data1</td>
+		<td>Node user-defined data item 1</td>
+	</tr>
+	<tr>
+		<td>data2</td>
+		<td>Node user-defined data item 2</td>
+	</tr>
+	<tr>
+		<td>data3</td>
+		<td>Node user-defined data item 3</td>
+	</tr>
+	<tr>
+		<td>label</td>
+		<td>Four-character label for the node</td>
+	</tr>
+	<tr>
+		<td>x</td>
+		<td>The x-coordinate of the node</td>
+	</tr>
+	<tr>
+		<td>y</td>
+		<td>The y-coordinate for the node</td>
+	</tr>
+	<tr>
+		<td>isCentroid</td>
+		<td>True if the node is a centroid</td>
+	</tr>
+	<tr>
+		<td>numInLinks</td>
+		<td>Number of incoming links to node</td>
+	</tr>
+	<tr>
+		<td>numOutLinks</td>
+		<td>Number of outgoing links from node</td>
+	</tr>
+	<tr>
+		<td>hasLocalConnection</td>
+		<td>True if node centroid is accessible via a non-toll connection</td>
 	</tr>
 </table>
 
@@ -543,6 +609,10 @@ The tables below list all available attributes for each of the following Emme Ne
 		<td>mode_str</td>
 		<td>Allowed travel modes on link</td>
 	</tr>
+	<tr>
+		<td>linkNames</td>
+		<td>Comma-separated string concatenation of the link's '#name', '#name_from, and '#name_to' attributes</td>
+	</tr>
 </table>
 
 <a href="#top">Go To Top</a>
@@ -645,6 +715,10 @@ The tables below list all available attributes for each of the following Emme Ne
 	<tr>
 		<td>speed</td>
 		<td>The default average speed in length units per hour</td>
+	</tr>
+	<tr>
+		<td>hasTAP</td>
+		<td>True if transit line begins and ends at a TAP</td>
 	</tr>
 </table>
 
