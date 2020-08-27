@@ -1,4 +1,70 @@
 <details>
+    <summary><strong>Meeting Notes 08/26/20</strong></summary>
+
+1. Data Processing Summaries
+    - CBM Table 1
+        - There is no documentation on expansion weights for previous CBM 2011 nor do we have the Python scripts used
+            - Does SANDAG have those scripts? If so, please share with RSG
+        - Cargo
+            - Went down due to old survey including cargo as a trip purpose, while the new survey did not. Instead, the new survey only asks about cargo at the tour purpose level.
+            - Will probably group cargo with other
+        - Would be useful to create some documentation of how weights were created for 2019 border crossing data
+    - CBM Table 3
+        - Need to investigate further regarding transit increase. Do Mexican travelers leave their vehicles near the border and then walk across to transit?
+        - Need to investigate drive-alone increase as well
+    - TOD Tour Arrival and Departure
+        - Need to compare to observed volumes
+        - Early AM data is not showing up in survey. 
+            - This was expected given True North was concerned about safety during these times 
+            - May need to smooth this data out. 
+            - Alternatively, 3rd party data may be obtained to augment these uncaptured time segments. Such collected data could help with distribution 
+                - Wu will follow up with Grace to determine if there was 3rd party data collected
+    - Party Size
+        - Would be useful to see this broken up by trip mode
+2. SANDAG Datasets
+    - Border Crossing Volumes by Mode
+        - Data has been pulled using an API
+        - There is a lot of overlap in the data. The dataset may be useful for QA/QC checks.
+    - Border Crossings Volumes by Lane Type
+        - This datset was sent to RSG already
+    - Border Crossings Pedestrian and Bus Passengers by Visa and POE
+        - This dataset was sent to RSG already
+    - Borde Wait Times - Northbound
+        - There are 3 datasets that comprise this data
+        - This dataset was sent to RSG already
+    - Mexico Land-Use
+        - This is done. Baja California land-use was exported
+        - The dataset is in CSV and shapefile format
+        - The data is primarily land-use codes
+            - Would such data be useful for RSG?
+                - Potentially. Could inform POE entry
+    - Tijuana Land-Use
+        - SANDAG to provide colonia data with population estimates
+        - Is it possible to get both travel times and distances (to POEs)?
+            - Yes, should be possible
+    - Transactional Vehicle by Vehicle Movements Across the Border
+        - May not be useful; too much detail for model needs
+    - SR-11 Model Skim Data
+        - Skims are almost done that provide distances to POEs from different colonias in Tijuana
+        - Rosarito, Tecate and Ensenada not currently included, but can add
+3. Action Items
+    - @Cundo 
+        - to create documentation of how expansion weights were created for 2019 border crossing data
+        - to investigate transit and drive-alone increase for CBM Table 3 summary
+        - to compare TOD Tour Arrival/Departure numbers with observed volumes
+        - to reformat TOD Tour Arrival/Departure summaries to match model half-hour time bins
+        - will break up TOD Tour Arrival/Departure summaries by tour purpose
+        - will break up TOD Tour Arrival/Departure summaries by port of entry
+        - will break up Party Size summary by trip mode
+        - to create distributions that are actually used in model such as trip lengths
+        - to look into observed transit trips versus survey numbers
+    - @Ben to create memo guidelines/list to document summary and data processing
+    - @SANDAG to provide colonia, Tecate, Ensenada and Rosarito population, time and distance data to RSG by next Wednesday
+    - @Neeco to add Rosarito, Tecate and Ensenada to SR-11 Model Skims
+
+</details>
+
+<details>
     <summary><strong>Meeting Notes 08/12/20</strong></summary>
 
 1. Data Processing
