@@ -311,4 +311,4 @@ A check summary generated for each check. The table below shows the elements of 
 
 <a href="#top">Go To Top</a>
 
-[Next Section: Properties File](mode-choice-diagnostic-tool)
+[Next Section: Properties File](properties-file)
