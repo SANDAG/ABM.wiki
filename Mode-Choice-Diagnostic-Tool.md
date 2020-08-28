@@ -219,7 +219,7 @@ In addition to target market synthetic population attributes, users may specify 
 
 Users may launch the stand-alone mode choice diagnostic Emme tool via the **Emme Modeller** interface (as described in [Run the Model](run-the-model)). Within the **Emme Modeller**, the mode choice diagnostic GUI may be accessed via *SANDAG toolbox > Diagnostic > Mode choice diagnostic*. To commence the tool, users simply need to click on *Run*, as is shown in the figure below.
 
-![](wiki_images/mode_choice_diagnostic_tool.png)
+![](wiki_images/mode_choice_diagnostic_tool.PNG)
 
 ## Visualizing the Mode Choice Diagnostic Results
 
