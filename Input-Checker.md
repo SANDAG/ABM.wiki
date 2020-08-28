@@ -246,7 +246,6 @@ The input checker organizes the check results under the following headings:
 * WARNINGS: All failed *WARNING* checks are summarized under this heading
 * SUMMARY OF ALL PASSED CHECKS: A complete summary of all passed checks
 
-
 ### Check Summary
 
 A check summary generated for each check. The table below shows the elements of a check summary:
@@ -312,6 +311,4 @@ A check summary generated for each check. The table below shows the elements of 
 
 <a href="#top">Go To Top</a>
 
-
-
-[Next Section: Properties File](properties-file)
+[Next Section: Properties File](mode-choice-diagnostic-tool)
