@@ -4279,7 +4279,14 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
     </tr>
     <tr>
         <td>poe</td>
-        <td>Point of Entry number (0, 1, 2, 3, or 4)</td>
+        <td>
+            Point of Entry number:<br>
+            0 = San Ysidro<br>
+            1 = Otay Mesa<br>
+            2 = Tecate<br>
+            3 = Otay Mesa East<br>
+            4 = Jacumba
+        </td>
     </tr>
     <tr>
         <td>StartHour</td>
