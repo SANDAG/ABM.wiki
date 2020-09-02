@@ -1,5 +1,7 @@
 The table below contains brief descriptions of the input files required to execute the SANDAG travel model. Click on file names for more details on all variables in each input file. Navigate to <a href="#input-files-data-dictionary">Input Files Data Dictionary</a> to browse through all input files and their respective attribute details.
 
+When creating scenarios for different years, refer to the [Year Specifc Inputs](year-specific-inputs) page for a complete list of model inputs that vary across years. 
+
 ### Input Files Contents
 * <a href="#Land Use">Land Use</a>
 * <a href="#Synthetic Population">Synthetic Population</a>
@@ -22,7 +24,6 @@ The table below contains brief descriptions of the input files required to execu
         <th>Purpose</th>
         <th>File Type</th>
         <th>Prepared By</th>
-        <th>Vary Across Scenarios</th>
     </tr>
     <tr>
 	<td colspan="5"><a id="Land Use"><b>Land Use</b></a></td>
@@ -32,21 +33,30 @@ The table below contains brief descriptions of the input files required to execu
         <td>Land use forecast of the size and structure of the region’s economy and corresponding demographic forecast</td>
         <td>CSV</td>
         <td>Land Use Modelers, Transportation Modelers, and GIS</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#activity-mapping-to-industry-codes">activity_code_indcen_acs.csv</a></td>
         <td>PECAS activity code categories mapping to Census industry codes; This is used for military occupation mapping.</td>
         <td>CSV</td>
         <td>Land Use Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#pecas-soc-defined-occupational-codes">pecas_occ_occsoc_acs.csv</a></td>
     	<td>PECAS activity code categories mapping to Census industry codes</td>
     	<td>CSV</td>
     	<td>Lande Use Modelers</td>
+    </tr>
+    <tr>
+        <td><a href="mohub_mgra">mobilityHubMGRA.csv</a></td>
         <td></td>
+        <td>CSV</td>
+        <td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><a href="mohub_tap">mobilityHubTAP.csv</a></td>
+        <td></td>
+        <td>CSV</td>
+        <td>Transportation Modelers</td>
     </tr>
     <tr>
 	<td colspan="5"><a id="Synthetic Population"><b>Synthetic Population</b></a></td>
@@ -56,14 +66,12 @@ The table below contains brief descriptions of the input files required to execu
         <td>Synthetic households</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#population-synthesizer-person-data">persons.csv</a></td>
         <td>Synthetic persons</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
 	<td colspan="5"><a id="Network: Highway"><b>Network: Highway</b></a></td>
@@ -73,35 +81,30 @@ The table below contains brief descriptions of the input files required to execu
         <td>Highway network nodes from GIS</td>
         <td>ESRI input exchange</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#esri-highway-network-link-input">hwycov.e00</a></td>
         <td>Highway network links from GIS</td>
         <td>ESRI input exchange</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#esri-highway-network-turns-file">turns.csv</a></td>
         <td>Highway network turns file</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#highway-network-link-type-turns-table">LINKTYPETURNS.dbf</a></td>
         <td>Highway network link type turns table</td>
         <td>DBF</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#highway-network-link-type-turns-cost-table">LINKTYPETURNSCST.DBF</a></td>
     	<td></td>
     	<td>DBF</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#highway-network-vehicle-class-toll-factors-file">vehicle_class_toll_factors.csv</a></td>
@@ -109,7 +112,6 @@ The table below contains brief descriptions of the input files required to execu
             Used to identify "free for HOV" type managed lane facilties.</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#highway-network-off-peak-toll-factors-file">off_peak_toll_factors.csv</a></td>
@@ -117,14 +119,12 @@ The table below contains brief descriptions of the input files required to execu
             Multiplied together with the values from vehicle_class_toll_factors.csv to get the final toll.</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#highway-network-vehicle-class-toll-factors-file">vehicle_class_availability.csv</a></td>
         <td>The availability / unavailability of six vehicle classes for five times-of-day by facility name.</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
 	<td colspan="5"><a id="Network: Transit"><b>Network: Transit</b></a></td>
@@ -134,91 +134,72 @@ The table below contains brief descriptions of the input files required to execu
         <td>Transit network arc data from GIS</td>
         <td>ESRI input exchange</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#esri-transit-network-node-attributes-input">trcov.e00</a></td>
         <td>Transit network node data from GIS</td>
         <td>ESRI input exchange</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#transit-binary-link-file">trlink.csv</a></td>
         <td>Transit route with a list of links file</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#transit-binary-route-table">trrt.csv</a></td>
         <td>Transit route attribute file</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#transit-binary-stop-table">trstop.csv</a></td>
         <td>Transit stop attribute file</td>
         <td>TCSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
     	<td><a href=#transit-access-points>tapcov.dbf</a></td>
     	<td>Transit access points (TAP) in the network</td>
     	<td>DBF</td>
     	<td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#transit-mode-parameters">mode5tod.csv</a></td>
         <td>Transit mode parameters table</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#transit-mode-transfer-prohibitions">modexfer.dbf</a></td>
         <td>Transit mode transfer prohibition table</td>
         <td>DBF</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#transit-timed-transfers-between-routes">timexfer_XX.csv</a></td>
-        <td>Transit timed transfers between routes table; XX is the TOD (EA, AM, MD, PM, and EV)</td>
+        <td>Transit timed transfers table between COASTER and feeder buses; XX is the TOD (EA, AM, MD, PM, and EV)</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#fares-to-coaster">special_fares.txt</a></td>
         <td>Fares to coaster</td>
         <td>Text File</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#transit-pass-cost">passes.csv</a></td>
     	<td>Transit pass cost</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td><a href="#transit-drive-access-taps-for-am-period">accessam.csv</a></td>
-        <td>Specifies TAPs within drive distance from TAZS for AM period.</td>
-        <td>Space Delimited Text File</td>
-        <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#transit-tap-ptype">tap.ptype</a></td>
         <td>TAP Parking type file</td>
         <td>Space Delimited Text File</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
 	<td colspan="5"><a id="Network: Active Transportation"><b>Network: Active Transportation</b></a></td>
@@ -228,41 +209,35 @@ The table below contains brief descriptions of the input files required to execu
         <td>Bike network links</td>
         <td>DBF</td>
         <td>GIS</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#bike-network-node-field-list">SANDAG_Bike_Node.dbf</a></td>
         <td>Bike network nodes</td>
         <td>DBF</td>
         <td>GIS</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#bike-taz-logsum">bikeTazLogsum.csv</a></td>
         <td>Bike TAZ logsum</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#bike-mgra-logsum">bikeMgraLogsum.csv</a></td>
         <td>Bike MGRA logsum</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#walk-mgra-equivalent-minutes">walkMgraEquivMinutes.csv</a><br> (<i>not saved in inputs, instead, run at the beginning of a model run</i>)</td>
         <td>Walk, in minutes, between MGRAs</td>
         <td>CSV</td>
         <td></td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#walk-mgra-tap-equivalent-minutes">walkMgraTapEquivMinutes.csv</a><br> (<i>not saved in inputs, instead, run at the beginning of a model run</i>)</td>
         <td>Walk, in minutes, between MGRAs and TAPs</td>
         <td>CSV</td>
-        <td></td>
         <td></td>
     </tr>
     <tr>
@@ -273,70 +248,60 @@ The table below contains brief descriptions of the input files required to execu
         <td>Visitor model tour frequency distribution for business travelers</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#visitor-personal-frequency-distribution">visitor_personalFrequency.csv</a></td>
         <td>Visitor model tour frequency distribution for personal travelers</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#visitor-party-size-distribution">visitor_partySize.csv</a></td>
         <td>Visitor model party size distribution</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#visitor-auto-availability">visitor_autoAvailable.csv</a></td>
         <td>Visitor model auto availability distribution</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#visitor-income-distribution">visitor_income.csv</a></td>
         <td>Visitor model income distribution</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#visitor-tour-time-of-day-distribution">visitor_tourTOD.csv</a></td>
         <td>Visitor model tour time-of-day distribution</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#visitor-stop-frequency-distribution">visitor_stopFrequency.csv</a></td>
         <td>Visitor model stop frequency distribution</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#visitor-stop-purpose-distribution">visitor_stopPurpose.csv</a></td>
         <td>Visitor model stop purpose distribution</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#visitor-outbound-stop-duration-distribution">visitor_outboundStopDuration.csv</a></td>
         <td>Visitor model time-of-day offsets for outbound stops</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#visitor-inbound-stop-duration-distribution">visitor_inboundStopDuration.csv</a></td>
         <td>Visitor model time-of-day offsets for inbound stops</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
 	<td colspan="5"><a id="Airport Model"><b>Airport Model</b> (<i>Derived from airport survey</i>)</a></td>
@@ -346,42 +311,36 @@ The table below contains brief descriptions of the input files required to execu
         <td>Airport model tour purpose frequency table</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#airport-party-size-by-purpose-distribution">airport_party.csv</a></td>
         <td>Airport model party type frequency table</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#airport-number-of-nights-by-purpose-distribution">airport_nights.csv</a></td>
         <td>Airport model trip duration frequency table</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#airport-income-by-purpose-distribution">airport_income.csv</a></td>
         <td>Airport model trip income distribution table</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#airport-departure-time-by-purpose-distribution">airport_departure.csv</a></td>
         <td>Airport model time-of-day distribution for departing trips</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#airport-arrival-time-by-purpose-distribution">airport_arrival.csv</a></td>
         <td>Airport model time-of-day distribution for arriving trips</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
 	<td colspan="5"><a id="Cross-Border Model"><b>Cross-Border Model</b> (<i>Derived from cross-border survey</i>)</a></td>
@@ -391,70 +350,60 @@ The table below contains brief descriptions of the input files required to execu
     	<td></td>
     	<td>CSV</td>
     	<td></td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#cross-border-model-tour-purpose-distribution-for-non-sentri-users">crossBorder_tourPurpose_nonSENTRI.csv</a></td>
         <td>Cross Border Model tour purpose distribution for Non-SENTRI tours</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#cross-border-model-tour-purpose-distribution-for-sentri-users">crossBorder_tourPurpose_SENTRI.csv</a></td>
         <td>Cross Border Model tour purpose distribution for SENTRI tours</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#cross-border-model-tour-entry-and-return-distribution">crossBorder_tourEntryAndReturn.csv</a></td>
         <td>Cross Border Model tour entry and return time-of-day distribution</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#cross-border-model-supercolonia">crossBorder_supercolonia.csv</a></td>
         <td>Cross Border Model distance from Colonias to border crossing locations</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#cross-border-model-point-of-entry-wait-time">crossBorder_pointOfEntryWaitTime.csv</a></td>
         <td>Cross Border Model wait times at border crossing locations table</td>
         <td>CSV</td>
         <td>GIS - Pat L vtsql</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#cross-border-model-stop-frequency">crossBorder_stopFrequency.csv</a></td>
         <td>Cross Border Model stop frequency data</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#cross-border-model-stop-purpose-distribution">crossBorder_stopPurpose.csv</a></td>
         <td>Cross Border Model stop purpose distribution</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#cross-border-model-outbound-stop-duration-distribution">crossBorder_outboundStopDuration.csv</a></td>
         <td>Cross Border Model time-of-day offsets for outbound stops</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#cross-border-model-inbound-stop-duration-distribution">crossBorder_inboundStopDuration.csv</a></td>
         <td>Cross Border Model time-of-day offsets for inbound stops</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
 	<td colspan="5"><a id="External Models"><b>External Models</b> (<i>Derived from SCAG survey</i>)</a></td>
@@ -464,21 +413,18 @@ The table below contains brief descriptions of the input files required to execu
         <td>External origin-destination station trip matrix</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#external-internal-control-totals">externalInternalControlTotalsByYear.csv</a><br> (<i>raw inputs have these by year</i>)</td>
         <td>External Internal station control totals read by GISDK</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#internal-external-tours-time-of-day-distribution">internalExternal_tourTOD.csv</a></td>
         <td>Internal-External Model tour time-of-day frequency distribution</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
 	<td colspan="5"><a id="Special Event Model"><b>Special Event Model</b> (<i>Derived from special event survey</i>)</a></td>
@@ -488,21 +434,18 @@ The table below contains brief descriptions of the input files required to execu
         <td>Special events model event data</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#special-event-party-size-distribution">specialEvent_partySize.csv</a></td>
         <td>Special events model party size frequency distribution</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#special-events-model-income-distribution">specialEvent_income.csv</a></td>
         <td>Special events model income distribution</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
 	<td colspan="5"><a id="Commercial Vehicle Model"><b>Commercial Vehicle Model</b></a></td>
@@ -512,105 +455,90 @@ The table below contains brief descriptions of the input files required to execu
     	<td>Zone centroid coordinates in state plane feet and albers</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#commercial-vehicle-friction-factors-lookup-table">commVehFF.csv</a></td>
         <td>Commercial Vehicle Model friction factors</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">OE.csv</a></td>
     	<td>Commercial vehicle model parameters file for off-peak early (OE) period</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">AM.csv</a></td>
     	<td>Commercial vehicle model parameters file for AM period </td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">MD.csv</a></td>
     	<td>Commercial vehicle model parameters file for mid-day (MD) period</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">PM.csv</a></td>
     	<td>Commercial vehicle model parameters file for PM period</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">OL.csv</a></td>
     	<td>Commercial vehicle model parameters file for off-peak late (OL) period</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">FA.csv</a></td>
     	<td>Commercial vehicle model parameters file for fleet allocator (FA) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">GO.csv</a></td>
     	<td>Commercial vehicle model parameters file for government/ office (GO) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">IN.csv</a></td>
     	<td>Commercial vehicle model parameters file for industrial (IN) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">FA.csv</a></td>
     	<td>Commercial vehicle model parameters file for fleet allocator (FA) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">RE.csv</a></td>
     	<td>Commercial vehicle model parameters file for retail (RE) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modeler</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">SV.csv</a></td>
     	<td>Commercial vehicle model parameters file for service (SV) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">TH.csv</a></td>
     	<td>Commercial vehicle model parameters file transport and handling (TH) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#commercial-vehicle-model-parameters">WH.csv</a></td>
     	<td>Commercial vehicle model parameters file wholesale (WH) industry</td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
 	<td colspan="5"><a id="Truck Model"><b>Truck Model</b></a></td>
@@ -620,35 +548,30 @@ The table below contains brief descriptions of the input files required to execu
         <td>Truck model data: Truck trip rates</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#truck-model-regional-external-to-internal-trips-by-year">regionalEItrips&lt;year&gt;.csv</a></td>
         <td>Truck model data: Truck external to internal data</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#truck-model-regional-internal-to-external-trips-by-year">regionalIEtrips&lt;year&gt;.csv</a></td>
         <td>Truck model data: Truck internal to external data</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#truck-model-regional-external-to-external-trips-by-year">regionalEEtrips&lt;year&gt;.csv</a></td>
         <td>Truck model data: Truck external to external data</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td>Yes</td>
     </tr>
     <tr>
         <td><a href="#special-generator-data">specialGenerators.csv</a></td>
         <td>Truck model data: Truck special generator data</td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
 	<td colspan="5"><a id="Other"><b>Other</b></a></td>
@@ -658,66 +581,57 @@ The table below contains brief descriptions of the input files required to execu
     	<td>Parameters by scenario years. Includes AOC, aiport enplanements, cross-border tours, cross-border sentri share.</td>
     	<td>CSV</td>
     	<td></td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#arrival-and-departure-distribution-by-non-mandatory-tour-purpose">Non_Mand_Tours_ArrDep_Distbn.csv</a></td>
     	<td>Arrival and departure distribution by non-mandatory tour purpose. Used in time of day sampling instead of logsums. </td>
     	<td>CSV</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td>trip_XX.omx</td>
         <td>Warm start trip table; XX is the TOD (EA, AM, MD, PM, and EV)</td>
         <td>OMX</td>
         <td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
         <td><a href="#mapping-table-between-luz-and-taz">luzToTazSeries13.xls</a></td>
         <td>Mapping between LUZ to TAZ</td>
         <td>Excel File</td>
         <td>GIS</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#zone-terminal-time">zone.term</a></td>
     	<td>TAZ terminal times</td>
     	<td>Space Delimited Text File</td>
     	<td>Transportation Modelers</td>
-        <td></td>
     </tr>
     <tr>
 	<td colspan="5"><a id="Intermediate Files"><b>Intermediate Files</b></a></td>
     </tr>
     <tr>
-    	<td><a href="#accessibility-input-for-transponder-model">transponderModelAccessibilities.csv</a></td>
-    	<td>Accessibility input file for transponder model</td>
-    	<td>CSV</td>
-    	<td>Transponder Model</td>
-        <td></td>
+        <td><a href="#transit-drive-access-taps-for-am-period">accessam.csv</a></td>
+        <td>Specifies TAPs within drive distance from TAZS for AM period.</td>
+        <td>Space Delimited Text File</td>
+        <td>Transportation Modelers</td>
     </tr>
     <tr>
         <td><a href="#accessibilities">accessibilities.csv</a></td>
         <td>Origin-based accessibilities</td>
         <td>CSV</td>
         <td>CT-RAMP Resident Model</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#zonal-data-for-commercial-vehicle-model">Zonal Properties CVM.csv</a></td>
     	<td>Zonal data for commercial vehicle model</td>
     	<td>CSV</td>
     	<td>Commercial Vehicle Model</td>
-        <td></td>
     </tr>
     <tr>
     	<td><a href="#tour-access-data-for-commercial-vehicle-model">CVMToursAccess.csv</a></td>
     	<td></td>
     	<td>CSV</td>
     	<td>Commercial Vehicle Model</td>
-        <td></td>
     </tr>
 </table>
 
@@ -2333,22 +2247,21 @@ The table below contains brief descriptions of the input files required to execu
 ### Highway Network Vehicle Class Toll Factors File
 ### `vehicle_class_toll_factors.csv`
 
-Required file. Used to specify the relative toll values by six vehicle classes by Facility name. 
-Can be used, for example, to identify "free for HOV" type managed lane facilties. 
-Used by the Import network Modeller tool.
+Required file. Used to specify the relative toll values by six vehicle classes by Facility name, scenario year and time of day. Can be used, for example, to identify "free for HOV" type managed lane facilties. Used by the Import network Modeller tool.
 
 Example:
 ```
-Facility_name, DA_Factor, S2_Factor, S3_Factor, TRK_L_Factor, TRK_M_Factor, TRK_H_Factor
-I-15,                1.0,       0.0,       0.0,          1.0,         1.03,         2.03
-SR-125,              1.0,       1.0,       1.0,          1.0,         1.03,         2.03
+Facility_name, Year, Time_of_Day, DA_Factor, S2_Factor, S3_Factor, TRK_L_Factor, TRK_M_Factor, TRK_H_Factor
+I-15,          2016,          EA,       1.0,       0.0,       0.0,          1.0,         1.03,         2.33
+SR-125,        2016,         ALL,       1.0,       1.0,       1.0,          1.0,         1.03,         2.33
+I-5,           2035,         ALL,       1.0,       1.0,       0.0,          1.0,         1.03,         2.33
 ```
 
 The toll values for each class on each link are calculated by multiplying the input toll value from hwycov.e00 (ITOLLA, ITOLLP, ITOLLO) by this factor, matched by the Facility name (together with the toll factors from <a href="#hwy_link_off_peak_toll_factors">off_peak_toll_factors.csv</a> in converting ITOLLO to the off-peak times-of-day). 
 
 The network links are matched to a record in this file based on the NM, FXNM or TXNM values (in that order). A simple substring matching is used, so the record with Facility_name "I-15" matches any link with name "I-15 SB", "I-15 NB", "I-15/DEL LAGO DAR NB" etc. The records should not be overlapping: if there are two records which match a given link it will be an arbitrary choice as to which one is used.
 
-Note that every link must match to a record in this file (a fatal error will occur on import otherwise). It is OK if there are records for which there are no link tolls.
+Note that if a link does not match to a record in this file, the default factors (specified in the table below) will be applied to said link. It is OK if there are records for which there are no link tolls.
 
 <table>
     <tr>
@@ -2360,28 +2273,44 @@ Note that every link must match to a record in this file (a fatal error will occ
         <td>Name of the facility, used in the substring matching with links by NM, FXNM or TXNM fields</td>
     </tr>
     <tr>
+        <td>Year</td>
+        <td>Scenario year</td>
+    </tr>
+    <tr>
+        <td>Time_of_Day</td>
+        <td>
+            Time of day period:<br>
+            EA = Early morning<br>
+            AM = AM peak<br>
+            MD = Mid-day<br>
+            PM = PM peak<br>
+            EV = Evening<br>
+            ALL = All time of day periods
+        </td>
+    </tr>
+    <tr>
         <td>DA_Factor</td>
-        <td>Positive toll factor for Drive Alone (SOV) vehicle classes</td>
+        <td>Positive toll factor for Drive Alone (SOV) vehicle classes. The default value is 1.0</td>
     </tr>
     <tr>
         <td>S2_Factor</td>
-        <td>Positive toll factor for Shared 2 person (HOV2) vehicle classes</td>
+        <td>Positive toll factor for Shared 2 person (HOV2) vehicle classes. The default value is 1.0</td>
     </tr>
     <tr>
         <td>S3_Factor</td>
-        <td>Positive toll factor for Shared 3+ person (HOV23) vehicle classes</td>
+        <td>Positive toll factor for Shared 3+ person (HOV3) vehicle classes. The default value is 1.0</td>
     </tr>
     <tr>
         <td>TRK_L_Factor</td>
-        <td>Positive toll factor for Light Truck (TRKL) vehicle classes</td>
+        <td>Positive toll factor for Light Truck (TRKL) vehicle classes. The default value is 1.0</td>
     </tr>
     <tr>
         <td>TRK_M_Factor</td>
-        <td>Positive toll factor for Medium Truck (TRKM) vehicle classes</td>
+        <td>Positive toll factor for Medium Truck (TRKM) vehicle classes. The default value is 1.03</td>
     </tr>
     <tr>
         <td>TRK_H_Factor</td>
-        <td>Positive toll factor for Heavy Truck (TRKH) vehicle classes</td>
+        <td>Positive toll factor for Heavy Truck (TRKH) vehicle classes. The default value is 2.03</td>
     </tr>
 </table>
 
@@ -3325,9 +3254,9 @@ See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_f
 
 <a href="#top">Go To Top</a>
 
-<a id="transit_transfer_btwn"></a>
-### Transit Timed Transfers Between Routes
-### `TIMEXFER.BIN`
+<a id="transit_transfer_between_routes"></a>
+### Transit Timed Transfers Between COASTER and Feeder Buses
+### `TIMEXFER_XX.CSV`
 
 <table>
     <tr>
@@ -3343,12 +3272,8 @@ See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_f
         <td>To Route Number</td>
     </tr>
     <tr>
-        <td>BOARD_STOP</td>
-        <td>The stop where the transfer happen from line to line.</td>
-    </tr>
-    <tr>
         <td>WAIT_TIME</td>
-        <td>Wait time</td>
+        <td>Wait time in minutes</td>
     </tr>
 </table>
 
@@ -4354,7 +4279,14 @@ The file is organized into two sections for each TAZ. The first section is a TAZ
     </tr>
     <tr>
         <td>poe</td>
-        <td>Point of Entry number (0, 1, 2, 3, or 4)</td>
+        <td>
+            Point of Entry number:<br>
+            0 = San Ysidro<br>
+            1 = Otay Mesa<br>
+            2 = Tecate<br>
+            3 = Otay Mesa East<br>
+            4 = Jacumba
+        </td>
     </tr>
     <tr>
         <td>StartHour</td>
@@ -6208,38 +6140,14 @@ regional_pass: 10.90
 
 <a href="#top">Go To Top</a>
 
-### Accessibility Input for Transponder Model
-### `TRANSPONDERMODELACCESSIBILITIES.CSV`
-
-<table>
-	<tr>
-		<th>Column Name</th>
-		<th>Description</th>
-	</tr>
-	<tr>
-		<td>TAZ</td>
-		<td>TAZ ID</td>
-	</tr>
-	<tr>
-		<td>AVGTTS</td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>DIST</td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>PCTDETOUR</td>
-		<td></td>
-	</tr>
-</table>
-
-<a href="#top">Go To Top</a>
-
 ### Zonal Data for Commercial Vehicle Model
 ### `ZONAL PROPERTIES CVM.CSV`
 
 <table>
+    <tr>
+        <th>Column Name</th>
+        <th>Description</th>
+    </tr>
 	<tr>
 		<td>TAZ</td>
 		<td>TAZ ID</td>
@@ -6360,6 +6268,10 @@ regional_pass: 10.90
 ### `CVMTOURSACCESS.CSV`
 
 <table>
+    <tr>
+        <th>Column Name</th>
+        <th>Description</th>
+    </tr>
     <tr>
         <td>Taz</td>
         <td>TAZ ID</td>
@@ -6647,6 +6559,90 @@ regional_pass: 10.90
     <tr>
         <td>WH_ToursEmp</td>
         <td> </td>
+    </tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+<a href="#mohub_tap"></a>
+### TAPs at Mobility Hubs
+### `MOBILITYHUBTAPS.CSV`
+
+<table>
+    <tr>
+        <th>Column Name</th>
+        <td>Decription</td>
+    </tr>
+    <tr>
+        <td>TAP</td>
+        <td>TAP ID</td>
+    </tr>
+    <tr>
+        <td>XNM1</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>XNM2</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>TNODE</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>ISTOP</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>FID_MoHubs</td>
+        <td>Mobility Hub field ID</td>
+    </tr>
+    <tr>
+        <td>MoHubName</td>
+        <td>Mobility Hub name</td>
+    </tr>
+    <tr>
+        <td>MoHubType</td>
+        <td>
+            Mobility Hub type:<br>
+            Suburban<br>
+            Coastal<br>
+            Gateway<br>
+            Major Employment Center<br>
+            Urban
+        </td>
+    </tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+<a href="#mohub_mgra"></a>
+### MGRAs at Mobility Hubs
+### `MOBILITYHUBMGRA.CSV`
+
+<table>
+    <tr>
+        <th>Column Name</th>
+        <td>Decription</td>
+    </tr>
+    <tr>
+        <td>MGRA</td>
+        <td>MGRA ID</td>
+    </tr>
+    <tr>
+        <td>MoHubName</td>
+        <td>Mobility Hub name</td>
+    </tr>
+    <tr>
+        <td>MoHubType</td>
+        <td>
+            Mobility Hub type:<br>
+            Suburban<br>
+            Coastal<br>
+            Gateway<br>
+            Major Employment Center<br>
+            Urban
+        </td>
     </tr>
 </table>
 

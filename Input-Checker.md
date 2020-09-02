@@ -25,11 +25,15 @@ First, the input checker reads all the inputs specified in the list of inputs an
 
 Then, the list of input checks is read. The input checker loops through the list of input checks and evaluates the checks as either True (passed) or False (failed). The result of each check is sent to the summary module. The user must specify the severity level of each check as - Fatal, Logical or Warning. 
 
-#### 3. Generate Summary of Checks File:
+#### 3. Generate Summary of Checks File(s):
 
-Next, a summary of checks file is generated. The input checker summary file provides the number failed checks per severity level and a summary of each check's result. The checks that failed are moved up in order of the severity level specified for the test. 
+Next, a summary of checks file is generated. The input checker summary file provides the number failed checks per severity level and a summary of each check's result. The checks that failed are moved up in order of the severity level specified for the test. In addition to the general summary file, an additional summary file is created for failed checks, of severity level logical, that resulted in more than 25 failed records. The additional file contains a complete list of failed records and is output to the same input checker directory. If there are no logical failures or no logical failures with more than 25 records, the additional file will not be created.
 
-#### 4. Check for Fatal Errors:
+#### 4. Check for Logical Errors:
+
+The next step is to check for any logical errors. When generating the summary file, the input checker keeps track of the number of failed checks per severity level. If there is a single failed check, with a severity level of logical, a prompt window appears notifying users which logical check failed and that the summary file should be consulted for more details. Users must then decide if they would like to continue (by clicking *OK*) or terminate the input checker (by clicking *Cancel*). When choosing *OK*, the prompt window will appear however many times there are other logical check failures. When choosing *Cancel*, if the input checker is ran via the stand-alone tool, the input checker will terminate, and if the input checker is ran via the Master Run GUI, the entire model run will terminate. 
+
+#### 5. Check for Fatal Errors:
 
 The final step is to check for any fatal errors. When generating the summary file, the input checker keeps track of the number of failed checks per severity level. If there is a single failed check, with a severity level of fatal, the model run is terminated and the user is directed to the summary file for further details. 
 
@@ -77,7 +81,7 @@ All non Emme network object inputs must be in either CSV or DBF format. For the 
 
 ### Specifying Checks
 
-The QA/QC checks to be performed on the ABM inputs are specified in the `config/checks_list.csv` file. Each row in `checks_list.csv` represents a specific operation to be performed on a specific input listed in `inputs_list.csv`. The listed operations are evaluated from top to bottom. Each operation can be classified as a `Test` or `Calculation`. For `Test` operations, the pandas expression is evaluated and the result is sent to the summary module of the input checker. For `Calculation` operations, the pandas expression is evaluated and the result is stored as a Python object to be referenced by subsequent operations. The table below describes the various tokens that users must specify for each `Test` or `Calculation` operation:
+The QA/QC checks to be performed on the ABM inputs are specified in the `config/checks_list.csv` file. Each row in `checks_list.csv` represents a specific operation to be performed on a specific input listed in `inputs_list.csv`. The listed operations are evaluated from top to bottom. Each operation can be classified as a `Test` or `Calculation`. For `Test` operations, the pandas expression is evaluated and the result is sent to the summary module of the input checker. For `Calculation` operations, the pandas expression is evaluated and the result is stored as a Python object to be referenced by subsequent operations. Additionally, if a `Calculation` operation results in a new pandas dataframe object (e.g. a subset of an input dataframe), the new/modified dataframe will be stored to memory. Users may use this new dataframe to conduct input checks, however there is a limitation in that the new dataframe may not be further modified. The table below describes the various tokens that users must specify for each `Test` or `Calculation` operation:
 
 <table>
 	<tr>
@@ -226,13 +230,15 @@ Given the input checker was integrated as an Emme tool, users may decide to run 
 
 It should be noted that if users wish to run network related checks, the [import_network.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/emme/toolbox/import/import_network.py) AB model step must be run first. Under the **Master run** interface, this model step corresponds to the *Skip build of highway and transit network* check. 
 
-## Analyzing the Input Checker Summary
+## Analyzing the Input Checker Summary File(s)
 
-The final output from the input checker is a summary file which is output directly to the input checker directory. The summary file is named as `inputCheckerSummary[RUN-DATE].txt`. The summary file can be opened using any text editor. The results of all checks are summarized in this summary file. The following sections describe the organization and details of the summary file.
+The final output from the input checker is a summary file and potentially a logical failures summary file, which are output directly to the input checker directory. The summary file is named as `inputCheckerSummary[YEAR-MONTH-DAY].txt` and the logical failures summary file is named as `completeLogicalFails_[YEAR-MONTH-DAY].txt`. The summary files can be opened using any text editor. The results of all checks are summarized in the `inputCheckerSummary` file, while the `completeLogicalFails` file lists a complete list of failed records for failed checks, of severity level logical, that resulted in more than 25 failed records. The following sections describe the organization and details of the summary files.
 
 ### Organization
 
-The summary file summarizes results from all checks. However, the order in which they are presented depends upon the severity level and the output of the check. The input checker organizes the check results under the following headings:
+The `inputCheckerSummary` file summarizes results from all checks. However, the order in which they are presented depends upon the severity level and the output of the check. The `completeLogicalFails` file summarizes all failed checks of severity type logical. Both files provide essentially the same information for each check, except that the `completeLogicalFails` focuses on providing a complete list of failed records for failed logical checks.
+
+The input checker organizes the check results under the following headings:
 
 * TALLY OF FAILED CHECKS: A tally of all failed checks per severity level
 * IMMEDIATE ACTION REQUIRED: All failed *FATAL* checks are summarized under this heading
@@ -287,7 +293,7 @@ A check summary generated for each check. The table below shows the elements of 
 	</tr>
 	<tr>
 		<td>Test Statistics</td>
-		<td>The value of the expression specified under the <code>Report_Statistic</code> token of <code>checks_list.csv</code>. The first 25 values are printed in case of vector results.</td>
+		<td>The value of the expression specified under the <code>Report_Statistic</code> token of <code>checks_list.csv</code>. For the <code>inputCheckerSummary</code> file, the first 25 values are printed in case of vector results. For the <code>completeLogicalFails</code> file, all values are printed in case of vector results.</td>
 	</tr>
 	<tr>
 		<td>ID Column</td>
@@ -295,7 +301,7 @@ A check summary generated for each check. The table below shows the elements of 
 	</tr>
 	<tr>
 		<td>List of failed IDs</td>
-		<td>The first 25 IDs for which the test failed. This is generated in case of vector results.</td>
+		<td>For the <code>inputCheckerSummary</code> file the first 25 IDs for which the test failed. For the <code>completeLogicalFails</code> file, a complete list of IDs for which the logical test failed. This is generated in case of vector results.</td>
 	</tr>
 	<tr>
 		<td>Number of failures</td>

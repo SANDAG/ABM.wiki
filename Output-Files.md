@@ -124,7 +124,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td><a href="#tnc-vehicle-trip-data">TNCVehicleTrips.csv</a></td>
+		<td><a href="#tnc-vehicle-trip-data">TNCTrips.csv</a></td>
 		<td>TNC trips with routing information</td>
 		<td>CSV</td>
 	</tr>
@@ -305,6 +305,11 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td colspan="3"><a id="other"><b>Other</b></a></td>
 	</tr>
 	<tr>
+		<td><a href="#transponder">transponderModelAccessibilities.csv</a></td>
+		<td>Accessibility output file from transponder ownership model</td>
+		<td>CSV</td>
+	</tr>
+	<tr>
 		<td>Hwyload_sid1.shp</td>
 		<td></td>
 		<td>SHP</td>
@@ -340,8 +345,8 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>CSV</td>
 	</tr>
 	<tr>
-		<td><a href="#commercial-vehicle-trip-generation-tables-by-actor-type">Trip_[actor type]_[tod].csv</a></td>
-		<td><b><i>FILL IN DESCRIPTION HERE</i></b> ... by 7 actor types (actor type = FA, GO, IN, RE, SV, TH, WH) and 5 time periods (tod = EA, AM, MD, PM, EV) </td>
+		<td><a href="#commercial-vehicle-trip-generation-tables-by-sector-type">Trip_[sector type]_[tod].csv</a></td>
+		<td>Commercial vehicle trip generation tables by 7 sector types (sector type = FA, GO, IN, RE, SV, TH, WH) and 5 time periods (tod = EA, AM, MD, PM, EV) </td>
 		<td>CSV</td>
 	</tr>
 	<tr>
@@ -358,6 +363,15 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td><a href="#mgra-and-tap-equivalent-walk-minutes">walkMgraTapEquivMinutes.csv</a></td>
 		<td></td>
 		<td>CSV</td>
+	</tr>
+	<tr>
+		<td><a href="#micro_mgra_equiv">microMgraEquivMinutes.csv</a></td>
+		<td>Output file from the micro-mobility/transit generalized cost calculator</td>
+		<td>CSV</td>
+	</tr>
+	<tr>
+		<td><a href="#micro_mgra_tap_equiv">microMgraTapEquivMinutes.csv</a></td>
+		<td>Output file from the micro-mobility/transit generalized cost calculator</td>
 	</tr>
 </table>
 
@@ -376,41 +390,37 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;vot&gt;_GENCOST</td>
-		<td>Total generalized cost</td>
-	</tr>
-	<tr>
-		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;vot&gt;_TIME</td>
+		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;_vot&gt;_TIME</td>
 		<td>Travel time for evaluation of volume-delay functions</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;vot&gt;_DIST</td>
+		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;_vot&gt;_DIST</td>
 		<td>Travel distance</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;vot&gt;_REL</td>
+		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;_vot&gt;_REL</td>
 		<td></td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;vot&gt;_TOLLCOST</td>
+		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;_vot&gt;_TOLLCOST</td>
 		<td>Total toll cost (only for TOLL traffic classes)</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;vot&gt;_TOLLDIST</td>
+		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;_vot&gt;_TOLLDIST</td>
 		<td>Total distance on toll facilities (only for TOLL traffic classes)</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;vot&gt;_MLCOST</td>
+		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;_vot&gt;_MLCOST</td>
 		<td>Total cost for managed lane facilities (only for TOLL traffic classes)</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;vot&gt;_HOVDIST</td>
+		<td>&lt;time_period&gt;_&lt;traffic_class&gt;&lt;_vot&gt;_HOVDIST</td>
 		<td>Distance on HOV facilities (only for HOV traffic classes)</td>
 	</tr>
 	<tr>
 		<td colspan="2">
 			<i>
-				*traffic_class = SOVGP, SOVTOLL, HOV2GP, HOV2HOV, HOV2TOLL, HOV3GP. HOV3HOV, HOV3TOLL, TRKHGP, TRKHTOLL, TRKMGP, TRKMTOLL, TRKLGP, TRKLTOLL<br>
+				*traffic class = SOV_TR, SOV_NT, HOV2, HOV3, TRK<br>
 				vot = L (low), M (medium), and H (high)
 			</i>
 		</td>
@@ -477,58 +487,58 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>Distance travel in-vehicle</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_ALL_BUSIVTT</td>
+		<td>&lt;time_period&gt;_&lt;transit_class&gt;_BUSIVTT</td>
 		<td>actual in-vehicle travel time on local bus mode</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_ ALL LRTIVTT</td>
+		<td>&lt;time_period&gt;_&lt;transit_class&gt;_LRTIVTT</td>
 		<td>actual in-vehicle travel time on LRT mode</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_ ALL _CMRIVTT</td>
+		<td>&lt;time_period&gt;_&lt;transit_class&gt; _CMRIVTT</td>
 		<td>actual in-vehicle travel time on commuter rail mode</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_ ALL _EXPIVTT</td>
+		<td>&lt;time_period&gt;_&lt;transit_class&gt; _EXPIVTT</td>
 		<td>actual in-vehicle travel time on express bus mode</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_ ALL _LTDEXPIVTT</td>
+		<td>&lt;time_period&gt;_&lt;transit_class&gt;_LTDEXPIVTT</td>
 		<td>actual in-vehicle travel time on premium bus mode</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_ ALL_BRTREDIVTT</td>
+		<td>&lt;time_period&gt;_&lt;transit_class&gt;_BRTREDIVTT</td>
 		<td>actual in-vehicle travel time on red BRT mode</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_ ALL _BRTYELIVTT</td>
+		<td>&lt;time_period&gt;_&lt;transit_class&gt;_BRTYELIVTT</td>
 		<td>actual in-vehicle travel time on yellow BRT mode</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_ ALL _BUSDIST</td>
+		<td>&lt;time_period&gt;_&lt;transit_class&gt;_BUSDIST</td>
 		<td>distance travel in-vehicle on local bus mode</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_ ALL _LRTDIST</td>
+		<td>&lt;time_period&gt;_&lt;transit_class&gt;_LRTDIST</td>
 		<td>distance travel in-vehicle on LRT mode</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_ ALL _CMRDIST</td>
+		<td>&lt;time_period&gt;_&lt;transit_class&gt;_CMRDIST</td>
 		<td>distance travel in-vehicle on commuter rail mode</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_ ALL _EXPDIST</td>
+		<td>&lt;time_period&gt;_&lt;transit_class&gt;_EXPDIST</td>
 		<td>distance travel in-vehicle on express/premium bus modes</td>
 	</tr>
 	<tr>
-		<td>&lt;time_period&gt;_ ALL _BRTDIST</td>
+		<td>&lt;time_period&gt;_&lt;transit_class&gt;_BRTDIST</td>
 		<td>distance travel in-vehicle BRT mode</td>
 	</tr>
 	<tr>
 		<td colspan="2">
 			<i>
 				*time period = EA, AM, MD, PM, EV<br>
-				transit_class = BUS, ALLPEN, ALL
+				transit_class = BUS, ALLPEN, PREM
 			</i>
 		</td>
 	</tr>
@@ -906,7 +916,8 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			0 = No telecommute<br>
 			1 = 1 day a week<br>
 			2 = 2-3 days a week<br>
-			3 = 4 days a week
+			3 = 4 days a week<br>
+			9 = Permanent work from home
 		</td>
 	</tr>
 	<tr>
@@ -1380,7 +1391,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = all penalty
+			2 = local plus premium with a transfer
 		</td>
 	</tr>
 	<tr>
@@ -1613,7 +1624,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = all penalty
+			2 = local plus premium with a penalty
 		</td>
 	</tr>
 	<tr>
@@ -1690,28 +1701,28 @@ VOT = LOW, MED, HIGH*
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>SOV_GP_&lt;&lt;time period&gt;&gt;</td>
-		<td>Drive Alone Free for &lt;&lt;time period&gt;&gt;</td>
+		<td>SOVNOTRPDR_&lt;&lt;time period&gt;&gt;</td>
+		<td>Drive Alone Non-Transponder for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SOV_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Drive Alone Toll for &lt;&lt;time period&gt;&gt;</td>
+		<td>SOVTRPDR_&lt;&lt;time period&gt;&gt;</td>
+		<td>Drive Alone Transponder for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SR2_NOPAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 2 Free for &lt;&lt;time period&gt;&gt;</td>
+		<td>SR2NOTRPDR_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 2 Non-Transponder for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SR2_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 2 Toll for &lt;&lt;time period&gt;&gt;</td>
+		<td>SR2TRPDR_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 2 Transponder for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SR3_NOPAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 3 Free for &lt;&lt;time period&gt;&gt;</td>
+		<td>SR3NOTRPDR_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 3 Non-Transponder for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SR3_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 3 Toll for &lt;&lt;time period&gt;&gt;</td>
+		<td>SR3TRPDR_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 3 Transponder for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 </table>
 
@@ -1761,14 +1772,6 @@ VOT = LOW, MED, HIGH*
 	</tr>
 	<tr>
 		<td>KNR_SET_set3_&lt;&lt;time period&gt;&gt;</td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>WLK_SET_set1_&lt;&lt;time period&gt;&gt;</td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>PNR_SET_set1_&lt;&lt;time period&gt;&gt;</td>
 		<td></td>
 	</tr>
 </table>
@@ -1946,7 +1949,7 @@ VOT = LOW, MED, HIGH*
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = all penalty
+			2 = local plus premium with a penalty
 		</td>
 	</tr>
 	<tr>
@@ -1970,28 +1973,16 @@ VOT = LOW, MED, HIGH*
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>SOV_GP_&lt;&lt;time period&gt;&gt;</td>
-		<td>Drive Alone Free for &lt;&lt;time period&gt;&gt;</td>
+		<td>SR2_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 2 for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SOV_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Drive Alone Toll for &lt;&lt;time period&gt;&gt;</td>
+		<td>SR3_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 3 for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SR2_NOPAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 2 Free for &lt;&lt;time period&gt;&gt;</td>
-	</tr>
-	<tr>
-		<td>SR2_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 2 Toll for &lt;&lt;time period&gt;&gt;</td>
-	</tr>
-	<tr>
-		<td>SR3_NOPAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 3 Free for &lt;&lt;time period&gt;&gt;</td>
-	</tr>
-	<tr>
-		<td>SR3_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 3 Toll for &lt;&lt;time period&gt;&gt;</td>
+		<td>SOV_&lt;&lt;time period&gt;&gt;</td>
+		<td>Drive Alone for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 </table>
 
@@ -2333,7 +2324,7 @@ AIRPORT = SAN, CBX*
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = all penalty
+			2 = local plus premium with a penalty
 		</td>
 	</tr>
 	<tr>
@@ -2364,28 +2355,16 @@ VOT = LOW, MED, HIGH*
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>SOV_GP_&lt;&lt;time period&gt;&gt;</td>
-		<td>Drive Alone Free for &lt;&lt;time period&gt;&gt;</td>
+		<td>SR2_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 2 for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SOV_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Drive Alone Toll for &lt;&lt;time period&gt;&gt;</td>
+		<td>SR3_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 3 for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SR2_NOPAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 2 Free for &lt;&lt;time period&gt;&gt;</td>
-	</tr>
-	<tr>
-		<td>SR2_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 2 Toll for &lt;&lt;time period&gt;&gt;</td>
-	</tr>
-	<tr>
-		<td>SR3_NOPAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 3 Free for &lt;&lt;time period&gt;&gt;</td>
-	</tr>
-	<tr>
-		<td>SR3_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 3 Toll for &lt;&lt;time period&gt;&gt;</td>
+		<td>SOV_&lt;&lt;time period&gt;&gt;</td>
+		<td>Drive Alone for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 </table>
 
@@ -2724,7 +2703,7 @@ VOT = LOW, MED, HIGH*
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = all penalty
+			2 = local plus premium with a penalty
 		</td>
 	</tr>
 	<tr>
@@ -2778,28 +2757,16 @@ VOT = LOW, MED, HIGH*
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>SOV_GP_&lt;&lt;time period&gt;&gt;</td>
-		<td>Drive Alone Free for &lt;&lt;time period&gt;&gt;</td>
+		<td>SR2_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 2 for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SOV_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Drive Alone Toll for &lt;&lt;time period&gt;&gt;</td>
+		<td>SR3_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 3 for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SR2_NOPAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 2 Free for &lt;&lt;time period&gt;&gt;</td>
-	</tr>
-	<tr>
-		<td>SR2_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 2 Toll for &lt;&lt;time period&gt;&gt;</td>
-	</tr>
-	<tr>
-		<td>SR3_NOPAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 3 Free for &lt;&lt;time period&gt;&gt;</td>
-	</tr>
-	<tr>
-		<td>SR3_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 3 Toll for &lt;&lt;time period&gt;&gt;</td>
+		<td>SOV_&lt;&lt;time period&gt;&gt;</td>
+		<td>Drive Alone for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 </table>
 
@@ -3007,7 +2974,7 @@ VOT = LOW, MED, HIGH*
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = all penalty
+			2 = local plus premium with a penalty
 		</td>
 	</tr>
 	<tr>
@@ -3020,7 +2987,7 @@ VOT = LOW, MED, HIGH*
 
 <a id="tnc_vehicle_trips"></a>
 ### TNC Vehicle Trip Data
-### `TNCVEHICLETRIPS.CSV`
+### `TNCTRIPS.CSV`
 
 <table>
 	<tr>
@@ -3208,10 +3175,10 @@ VOT = LOW, MED, HIGH*
 		<td>parkingChoiceAtDestination</td>
 		<td>
 			Parking choice at destination:<br>
-			0<br>
-			1<br>
-			2<br>
-			3
+			0 = Not constrained to remote parking<br>
+			1 = Park at destination<br>
+			2 = Remote parking<br>
+			3 = Park at home
 		</td>
 	</tr>
 	<tr>
@@ -3402,28 +3369,16 @@ VOT = LOW, MED, HIGH*
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>SOV_GP_&lt;&lt;time period&gt;&gt;</td>
-		<td>Drive Alone Free for &lt;&lt;time period&gt;&gt;</td>
+		<td>SR2_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 2 for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SOV_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Drive Alone Toll for &lt;&lt;time period&gt;&gt;</td>
+		<td>SR3_&lt;&lt;time period&gt;&gt;</td>
+		<td>Shared Ride 3 for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>SR2_NOPAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 2 Free for &lt;&lt;time period&gt;&gt;</td>
-	</tr>
-	<tr>
-		<td>SR2_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 2 Toll for &lt;&lt;time period&gt;&gt;</td>
-	</tr>
-	<tr>
-		<td>SR3_NOPAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 3 Free for &lt;&lt;time period&gt;&gt;</td>
-	</tr>
-	<tr>
-		<td>SR3_PAY_&lt;&lt;time period&gt;&gt;</td>
-		<td>Shared Ride 3 Toll for &lt;&lt;time period&gt;&gt;</td>
+		<td>SOV_&lt;&lt;time period&gt;&gt;</td>
+		<td>Drive Alone for &lt;&lt;time period&gt;&gt;</td>
 	</tr>
 </table>
 
@@ -3573,10 +3528,10 @@ VOT = LOW, MED, HIGH*
 
 <a href="#top">Go To Top</a>
 
-<a id="commercial_veh_trips_actors"></a>
-### Commercial Vehicle Trip Generation Tables by Actor Type
-### `TRIP_<<ACTOR_TYPE>>_<<TIME_PERIOD>>.CSV`
-*where ACTOR_TYPE = FA, GO, IN, RE, SV, TH, WH<br>
+<a id="commercial-vehicle-trip-generation-tables-by-sector-type"></a>
+### Commercial Vehicle Trip Generation Tables by Sector Type
+### `TRIP_<<SECTOR_TYPE>>_<<TIME_PERIOD>>.CSV`
+*where SECTOR_TYPE = FA, GO, IN, RE, SV, TH, WH<br>
 TIME_PERIOD = OE, AM, MD, PM, OL*
 
 <table>
@@ -3609,7 +3564,7 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 		<td>Tour origin TAZ (13-4996)</td>
 	</tr>
 	<tr>
-		<td>ActorType</td>
+		<td>SectorType</td>
 		<td>
 			Industrial sector:<br>
 			FA = Fleet Allocator<br>
@@ -3727,100 +3682,32 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_SOVGPL</td>
-		<td>Drive Alone Free for low value-of-time </td>
+		<td>&lt;&lt;time_period&gt;&gt;_HOV3_&lt;&lt;vot&gt;&gt;</td>
+		<td>Shared Ride 3 for &lt;&lt;time period&gt;&gt; and &lt;&lt;vot&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_SOVGPM</td>
-		<td>Drive Alone Free for medium value-of-time</td>
+		<td>&lt;&lt;time_period&gt;&gt;_TRK_&lt;&lt;vot&gt;&gt;</td>
+		<td>Truck for &lt;&lt;time_period&gt;&gt; and &lt;&lt;vot&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_SOVGPH</td>
-		<td>Drive Alone Free for high value-of-time</td>
+		<td>&lt;&lt;time_period&gt;&gt;_SOV_NT_&lt;&lt;vot&gt;&gt;</td>
+		<td>Drive Alone Non-Transponder for &lt;&lt;time_period&gt;&gt; and &lt;&lt;vot&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_SOVTOLLL</td>
-		<td>Drive Alone Toll for Low value-of-time </td>
+		<td>&lt;&lt;time_period&gt;&gt;_SOV_TR_&lt;&lt;vot&gt;&gt;</td>
+		<td>Drive Alone Transponder for &lt;&lt;time_period&gt;&gt; and &lt;&lt;vot&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_SOVTOLLM</td>
-		<td>Drive Alone Toll for Medium value-of-time</td>
+		<td>&lt;&lt;time_period&gt;&gt;_HOV2_&lt;&lt;vot&gt;&gt;</td>
+		<td>Shared Ride 2 for &lt;&lt;time_period&gt;&gt; and &lt;&lt;vot&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_SOVTOLLH</td>
-		<td>Drive Alone Toll for High value-of-time</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_HOV2HOVL</td>
-		<td>Shared Ride 2 HOV for low value-of-time </td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_HOV2HOVM</td>
-		<td>Shared Ride 2 HOV for medium value-of-time</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_HOV2HOVH</td>
-		<td>Shared Ride 2 HOV for high value-of-time</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_HOV2TOLLL</td>
-		<td>Shared Ride 2 Toll for low value-of-time </td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_HOV2TOLLM</td>
-		<td>Shared Ride 2 Toll for medium value-of-time</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_HOV2TOLLH</td>
-		<td>Shared Ride 2 Toll for high value-of-time</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_HOV3HOVL</td>
-		<td>Shared Ride 3 HOV for low value-of-time </td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_HOV3HOVM</td>
-		<td>Shared Ride 3 HOV for medium value-of-time</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_HOV3HOVH</td>
-		<td>Shared Ride 3 HOV for high value-of-time</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_HOV3TOLLL</td>
-		<td>Shared Ride 3 Toll for low value-of-time </td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_HOV3TOLLM</td>
-		<td>Shared Ride 3 Toll for medium value-of-time</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_HOV3TOLLH</td>
-		<td>Shared Ride 3 Toll for high value-of-time</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_TRKLGP</td>
-		<td>Light Non-Toll Trucks</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_TRKLTOLL</td>
-		<td>Light Toll Trucks</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_TRKMGP</td>
-		<td>Medium Non-Toll Trucks</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_TRKMTOLL</td>
-		<td>Medium Toll Trucks</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_TRKHGP</td>
-		<td>Heavy Non-Toll Trucks</td>
-	</tr>
-	<tr>
-		<td>&lt;&lt;time period&gt;&gt;_TRKHTOLL</td>
-		<td>Heavy Toll Trucks</td>
+		<td colspan="2">
+			<i>
+				vot = L (Low), M (Medium), or H (High)<br>
+				time_period = EA, AM, MD, PM, EV
+			</i>
+		</td>
 	</tr>
 </table>
 
@@ -4405,6 +4292,35 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 
 <a href="#top">Go To Top</a>
 
+<a id="transponder"></a>
+### Accessibility Output from Transponder Ownership Model
+### `TRANSPONDERMODELACCESSIBILITIES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>TAZ</td>
+		<td>TAZ ID</td>
+	</tr>
+	<tr>
+		<td>DIST</td>
+		<td>Distance (in miles) to the nearest managed lane facility (nearest link with a ML cost) calculated as a straight line</td>
+	</tr>
+	<tr>
+		<td>AVGTTS</td>
+		<td>Average travel time savings for all households in each zone across all possible destinations</td>
+	</tr>
+	<tr>
+		<td>PCTDETOUR</td>
+		<td>Percent detour is the percent difference between the AM transponder travel time and the AM non-transponder travel time to sample zones when the general purpose lanes parallel to all toll lanes using transponders are unavailable</td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
 ### Transit Lines per TAP
 ### `TAPLINES.CSV`
 
@@ -4704,6 +4620,120 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 	<tr>
 		<td>alightingGain</td>
 		<td></td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+<a id="micro_mgra_equiv"></a>
+### Micro-Mobility/Transit Equivalent MGRA Travel Time Minutes
+### `MICROMGRAEQUIVMINUTES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>i</td>
+		<td>Origin MGRA</td>
+	</tr>
+	<tr>
+		<td>j</td>
+		<td>Destination MGRA</td>
+	</tr>
+	<tr>
+		<td>walkTime</td>
+		<td>Walk time between origin and destination MGRA</td>
+	</tr>
+	<tr>
+		<td>dist</td>
+		<td>Distance between origin and destination MGRA</td>
+	</tr>
+	<tr>
+		<td>mmTime</td>
+		<td>Micromobility time, in minutes, between origin and destination MGRA (does not include constant)</td>
+	</tr>
+	<tr>
+		<td>mmCost</td>
+		<td>Micromobility cost ($) to travel between origin and destination MGRA</td>
+	</tr>
+	<tr>
+		<td>mtTime</td>
+		<td>Microtransit time, in minutes, between origin and destination MGRA (does not include constant)</td>
+	</tr>
+	<tr>
+		<td>mtCost</td>
+		<td>Microtransit cost ($) to travel between origin and destination MGRA</td>
+	</tr>
+	<tr>
+		<td>mmGenTime</td>
+		<td>Micromobility generalized time to travel between origin and destination MGRA</td>
+	</tr>
+	<tr>
+		<td>mtGenTime</td>
+		<td>Microtransit generalized time to travel between origin and destination MGRA</td>
+	</tr>
+	<tr>
+		<td>minTime</td>
+		<td>Minimum time between walk, micromobility and microtransit travel times</td>
+	</tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+<a id="micro_mgra_tap_equiv"></a>
+### Micro-Mobility/Transit Equivalent MGRA/TAP Travel Time Minutes
+### `MICROMGRATAPEQUIVMINUTES.CSV`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>mgra</td>
+		<td>Origin or destination MGRA</td>
+	</tr>
+	<tr>
+		<td>tap</td>
+		<td>Bording or alighting TAP</td>
+	</tr>
+	<tr>
+		<td>walkTime</td>
+		<td>Walk time between MGRA and TAP</td>
+	</tr>
+	<tr>
+		<td>dist</td>
+		<td>Distance between MGRA and TAP</td>
+	</tr>
+	<tr>
+		<td>mmTime</td>
+		<td>Micromobility time, in minutes, between MGRA and TAP (does not include constant)</td>
+	</tr>
+	<tr>
+		<td>mmCost</td>
+		<td>Micromobility cost ($) to travel between MGRA and TAP</td>
+	</tr>
+	<tr>
+		<td>mtTime</td>
+		<td>Microtransit time, in minutes, between MGRA and TAP (does not include constant)</td>
+	</tr>
+	<tr>
+		<td>mtCost</td>
+		<td>Microtransit cost ($) to travel between MGRA and TAP</td>
+	</tr>
+	<tr>
+		<td>mmGenTime</td>
+		<td>Micromobility generalized time to travel between MGRA and TAP</td>
+	</tr>
+	<tr>
+		<td>mtGenTime</td>
+		<td>Microtransit generalized time to travel between MGRA and TAP</td>
+	</tr>
+	<tr>
+		<td>minTime</td>
+		<td>Minimum time between walk, micromobility and microtransit</td>
 	</tr>
 </table>
 
