@@ -287,13 +287,13 @@ Launch the [MC Visualizer Jupyter Notebook](https://github.com/SANDAG/ABM/blob/A
 
 Configure the notebook using the outputs from the previous step. Many values can remain unchanged. Note the additional region shapefile requirement that must be sourced separately. Clicking the button will load the input files and check the configuration for accuracy — this can take several minutes depending on the size of the inputs.
 
-![](wiki_images/mc_visualizer_config.png | width=100)
+![](wiki_images/mc_visualizer_config.png)
 
 ### Filter Selection
 
 Choose from the available options to filter the tool results. The visualizer will plot the utility/probability between the selected zone and all other zones in the tool outputs. The **Direction** option determines whether the selected zone is an origin zone or a destination zone. The remaining options can further refine the results; selecting `All` will aggregate (average) all utilities/probabilities across the data dimension.
 
-![](wiki_images/mc_visualizer_selection.png | width=100)
+![](wiki_images/mc_visualizer_selection.png)
 
 ### Results
 
