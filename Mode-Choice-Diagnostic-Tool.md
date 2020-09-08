@@ -283,4 +283,22 @@ Users may launch the stand-alone mode choice diagnostic Emme tool via the **Emme
 
 Launch the [MC Visualizer Jupyter Notebook](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/validation/python/mode_choice_visualizer.ipynb) and configure using the Diagnostic Tool outputs. Users must ensure [Jupyter](https://jupyter.org/install) is installed on their system. The [mc_utils.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/validation/python/mc_utils.py) helper file must be in the same directory as the notebook. Users will also need a MGRA shapefile of the study region in addition to the Diagnostic Tool outputs.
 
+### Configuration
+
+Configure the notebook using the outputs from the previous step. Many values can remain unchanged. Note the additional region shapefile requirement that must be sourced separately. Clicking the button will load the input files and check the configuration for accuracy — this can take several minutes depending on the size of the inputs.
+
+![](wiki_images/mc_visualizer_config.png)
+
+### Filter Selection
+
+Choose from the available options to filter the tool results. The visualizer will plot the utility/probability between the selected zone and all other zones in the tool outputs. The **Direction** option determines whether the selected zone is an origin zone or a destination zone. The remaining options can further refine the results; selecting `All` will aggregate (average) all utilities/probabilities across the data dimension.
+
+![](wiki_images/mc_visualizer_selection.png)
+
+### Results
+
+Finally, plot the results with the `Show/Update Map` button. Depending on the size of the input data and broadness of the filter query, this can take some time to render. If the map does not appear, it may be too large to render inline in the notebook — click `Save Map` to save the HTML results to your computer. This file can be opened in your browser.
+
+![](wiki_images/mc_visualizer_prob_plot.png)
+
 <a href="#top">Go To Top</a>
