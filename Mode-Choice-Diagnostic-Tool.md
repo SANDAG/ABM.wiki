@@ -287,7 +287,7 @@ Launch the [MC Visualizer Jupyter Notebook](https://github.com/SANDAG/ABM/blob/A
 
 Configure the notebook using the outputs from the previous step. Many values can remain unchanged. Note the additional region shapefile requirement that must be sourced separately. Clicking the button will load the input files and check the configuration for accuracy — this can take several minutes depending on the size of the inputs.
 
-![](wiki_images/mc_visualizer_config.png)
+<img src="wiki_images/mc_visualizer_config.png" width="100">
 
 ### Filter Selection
 
