@@ -1,4 +1,51 @@
 <details>
+    <summary><strong>Meeting Notes 09/16/20</strong></summary>
+
+1. Survey Weighting, Processing, and Report
+    - Initial expansion was revised due to discrepancy between border survey and observed crossing volumes. Could have been leading to low expansions as we previously saw in first iteration of summaries.
+    - Expansion factors were intially not considering party size (vehicle passengers). That was revised. Expansion factors now allow expansion for number of travelers / party size
+    - We can utilize the 2019 cross border survey data to feed External-to-External model given there were respondents who were passing through the San Diego region
+        - Can also utilize the data to improve the Interanal-to-External model for the San Diego region
+    - Will have to check with True North on 100% pedestrian volumes 
+        - True North report has been sent to SANDAG, however not everyone has reviewed it yet. Will send to RSG anyway. 
+        - Meeting can be set up with True North if need be
+    - Report will be finalized and reviewed internally (RSG)
+        - Will send updates to SANDAG when they become available
+2. Data from SANDAG
+    - Border Crossing Volumes by Mode
+        - RSG has this dataset already
+    - Border Crossings Volumes by Lane Type
+        - RSG has this dataset already
+    - Border Crossings - Pedestrian and Bus Passengers by Visa and POE
+        - RSG has this dataset already
+    - Border Wait Times - Northbound
+        - RSG has this dataset already
+    - Mexico Population Forecast
+        - Will be sent out soon. Is almost ready.
+    - Colonia Population
+        - Still working on this
+        - Ensenada, Rosarito, Tecate can be aggregated as large zones if smaller boundaries are not available
+    - Skims
+        - Will be sent out soon. Is almost ready.
+3. Model Estimation Plan
+    - Plan is to finalize survey processing and finish report
+    - Afterwards, we can start perparing inputs to model setup
+    - Then, Blake can begin looking at Java code
+    - Larch v Alogit
+        - ActivitySim writes out all required information
+        - Really just depends what the user is most familiar with
+4. 3-Zone System
+    - Caching will be an important feature here
+    - RSG can begin gathering things for this
+        - SANDAG can help, but will need some guidance
+        - Ben will document list of inputs required
+5. Action Items
+    - @Cundo to finalize summaries and report
+    - @Ben to document list of inputs required for 3-Zone System
+
+</details>
+
+<details>
     <summary><strong>Meeting Notes 08/26/20</strong></summary>
 
 1. Data Processing Summaries
