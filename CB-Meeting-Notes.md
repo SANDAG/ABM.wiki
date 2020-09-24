@@ -1,4 +1,28 @@
 <details>
+	<summary><strong>Meeting Notes 090/23/20</strong></summary>
+
+1. Report, Summaries
+	- Expansion factors revised; resulting summaries are more reasonable now.
+	- For initial summaries, might be good to show old data compared to new data. Additionally, adding visuals will make it easier for readers to understand numbers.
+	- Time bins
+		- There are currently 40 time bins where bins correspond to half hour time segments throughout the day and first and last are aggregated
+			- Might be a good idea to instead use 48 time bins corresponding to every single half hour time segment in a day and reduce confusion
+2. SANDAG Data
+	- Tijuana Census Geography
+		- Has been finalized and sent
+	- SR-11 Model Skim Data
+		- Has been finalized and sent
+	- Mexico Population Forecast
+		- Data is already available, however SANDAG is working on getting additional colonia level data
+		- SANDAG will continue to provide updates on any progress
+	- Data has been saved on T Drive and is ready for RSG to download
+3. Action Items
+	- Finalize report
+	- RSG to download data from T Drive
+
+</details>
+
+<details>
     <summary><strong>Meeting Notes 09/16/20</strong></summary>
 
 1. Survey Weighting, Processing, and Report
