@@ -29,6 +29,7 @@
 * [Build SANDAG Jar File](Build-SANDAG-Jar)
 * [SANDAG Server Specifications](sandag-server-specifications)
 * [Reports and Documents](Reports-and-Documents)
+* [Mode Choice Diagnostic Tool](mode-choice-diagnostic-tool)
 
 ## Cross Border Model Update
 * [Project Page](CB-Project-Page)

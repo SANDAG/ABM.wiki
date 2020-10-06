@@ -59,7 +59,7 @@ Inputs on which QA/QC checks are to be performed are specified in the `config/in
 		<td>For each input, its corresponding property token as listed in the <a href="https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/sandag_abm.properties">SANDAG ABM Properties</a> file. For each input's property token, the input checker looks up the corresponding file path within the properties file. For Emme objects, this field should be specified as 'NA'.</td>
 	<tr>
 		<td>Emme_Object</td>
-		<td>The name of the Emme network object whose attributes must be exported. Must be specified as 'NA' for non Emme network objects (i.e. CSV or DBF). The input checker is currently capable of reading the following Emme network objects: <b>NODE</b>, <b>LINK</b>, <b>TRANSIT_LINE</b>, and <b>TRANSIT_SEGMENT</b></td>
+		<td>The name of the Emme network object whose attributes must be exported. Must be specified as 'NA' for non Emme network objects (i.e. CSV or DBF). The input checker is currently capable of reading the following Emme network objects: <b>NODE</b>, <b>CENTROID</b>, <b>LINK</b>, <b>TRANSIT_LINE</b>, and <b>TRANSIT_SEGMENT</b></td>
 	</tr>
 	<tr>
 		<td>Fields</td>

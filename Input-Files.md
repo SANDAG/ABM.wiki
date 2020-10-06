@@ -205,13 +205,13 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
 	<td colspan="5"><a id="Network: Active Transportation"><b>Network: Active Transportation</b></a></td>
     </tr>
     <tr>
-        <td><a href="bike-network-link-field-list">SANDAG_Bike_Net.dbf</a></td>
+        <td><a href="#bike_net_link">SANDAG_Bike_Net.dbf</a></td>
         <td>Bike network links</td>
         <td>DBF</td>
         <td>GIS</td>
     </tr>
     <tr>
-        <td><a href="#bike-network-node-field-list">SANDAG_Bike_Node.dbf</a></td>
+        <td><a href="#bike_net_node">SANDAG_Bike_Node.dbf</a></td>
         <td>Bike network nodes</td>
         <td>DBF</td>
         <td>GIS</td>
