@@ -1290,13 +1290,8 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
             1 = Mobile home or trailer<br>
             2 = One-family house detached<br>
             3 = One-family house attached<br>
-            4 = 2 Apartments<br>
-            5 = 3-4 Apartments<br>
-            6 = 5-9 Apartments<br>
-            7 = 10-19 Apartments<br>
             8 = 20-49 Apartments<br>
             9 = 50 or more apartments<br>
-            10 = Boad, RV, van, etc.
         </td>
     </tr>
     <tr>
@@ -1361,9 +1356,6 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
             Military status of person:<br>
             0 = N/A Less than 17 Years Old<br>
             1 = Yes, Now on Active Duty<br>
-            2 = Yes, on Active Duty in Past, but Not Now<br>
-            3 = No, Training for Reserves/National Guard Only<br>
-            4 = No, Never Served in the Military
         </td>
     </tr>
     <tr>
@@ -1445,23 +1437,9 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td>educ</td>
         <td>
             Educational attainment:<br>
-            0 = N/A (Under 3 years)<br>
             1 = No schooling completed<br>
-            2 = Nursery school to 4th grade<br>
-            3 = 5th grade or 6th grade<br>
-            4 = 7th grade or 8th grade<br>
-            5 = 9th grade<br>
-            6 = 10th grade<br>
-            7 = 11th grade<br>
-            8 = 12th grade no diploma<br>
             9 = High school graduate<br>
-            10 = Some college but less than 1 year<br>
-            11 = One or more years of college no degree<br>
-            12 = Associate degree<br>
             13 = Bacehlor's degree<br>
-            14 = Master's degree<br>
-            15 = Professional degree<br>
-            16 = Doctorate degree
         </td>
     </tr>
     <tr>
@@ -1469,13 +1447,9 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td>
             School grade of person:<br>
             0 = N/A (not attending school)<br>
-            1 = Nursery school/preschool<br>
             2 = Kindergarten<br>
-            3 = Grade 1 to grade 4<br>
-            4 = Grade 5 to grade 8<br>
             5 = Grade 9 to grade 12<br>
             6 = College undergraduate<br>
-            7 = Graduate or professional school
         </td>
     </tr>
     <tr>
@@ -1498,13 +1472,8 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td>weeks</td>
         <td>
             Weeks worked in 2010:<br>
-            0 = N/A (less than 16 years old/did not work in past 12 months)<br>
             1 = 50 to 52 weeks<br>
-            2 = 48 to 49 weeks<br>
-            3 = 40 to 47 weeks<br>
-            4 = 27 to 39 weeks<br>
             5 = 14 to 26 weeks<br>
-            6 = 13 weeks or less
         </td>
     </tr>
     <tr>
@@ -1523,8 +1492,6 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
             Race of person:<br>
             1 = White Alone<br>
             2 = Black or African American Alone<br>
-            3 = American Indian Alone<br>
-            4 = Alaska Native Alone<br>
             5 = American Indian and Alaska Native Tribes specified; or American Indian or Alaska Native, not specified and no other races<br>
             6 = Asian Alone<br>
             7 = Native Hawaiian and Other Pacific Islander Alone<br>
