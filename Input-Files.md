@@ -1453,7 +1453,7 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td>
             School grade of person:<br>
             0 = N/A (not attending school)<br>
-            2 = Kindergarten<br>
+            2 = K to grade 8<br>
             5 = Grade 9 to grade 12<br>
             6 = College undergraduate<br>
         </td>
