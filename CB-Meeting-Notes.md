@@ -1,5 +1,71 @@
 <details>
-	<summary><strong>Meeting Notes 090/23/20</strong></summary>
+	<summary><strong>Meeting Notes 10/07/20</strong></summary>
+
+1. Survey Report Summary (Tim, True North)
+	- SANDAG has read the True North summary report and has sent back all comments and feedback
+	- True North will work on addressing all comments
+	- Is there a summary between the 2010 and 2019 summary reports?
+		- There isn't, but True North will incorporate it into the updated summary report
+	- Outstanding questions on report summary
+		- The main question is whether there is any data that can be used to expand key markets that were unaccounted for in survey?
+		- True North developed weights, however expansion factors are needed to create the universe of travelers across different key markets
+		- Key markets RSG is interested in
+			- Number of US residents crossing the border
+			- Number of MX residents crossing the border
+			- Everyone else
+				- US residents who are not SD County residents and who additionally do not make any stops within SD County
+				- MX residents who do not make any stops within SD County
+		- Per True North's e-mail response, it seems we are unable to obtain the above market distribution data
+			- The main issue that was realized early on was that the CBP data provides crossing volumes by citizenship, not residency. The CBP crossing data showed there is a large amount of US residents who reside in Mexico, therefore citizenship is not an accurate indicator or residency.
+			- The screening data from the 2019 cross border survey is also not a good indicator to reveal key market distributions
+				- However, after talking with all the surveyors, the general trend revealed that the distribution of US residents to MX residents was about 1 to 5 (i.e. 20% US residents)
+				- True North was planning on collecting actual distributions during the second round of data collection, but was unable to due to COVID-19
+			- This data was collected for 2010
+				- Tecate numbers seemed to have too many US residents
+					- This was partly due to the low number of data collection there
+					- Tecate crossers may be about 90% MX residents
+		- Would the US/MX resident distribution be different between vehicles and pedestrians?
+			- Could look at distributions of different lanes
+			- Could also look at 2017 border crossing data
+		- Negative trip duration record IDs were sent to True North
+			- Quick review showed that there were in fact errors in the way respondents reported times
+				- Should those be dropped or should True North make judgement calls on a case-by-case scenario?
+					- Judgement call on case-by-case scenario with the possibility of dropping indiscernible records
+		- Is bike percentage actually 12%?
+			- Yes, San Ysidro specifically had a large bike share
+				- True North will double check this though
+2. Data Processing Report (RSG)
+	- Report on hold due to the issues related to pending market distribution data and expansion factors
+	- Started creating tour length frequency distribution summaries by appending midday medium VOT distance skims to trip and tour files
+3. Model Estimation (Ben, RSG)
+	- What scenario year should be used to start processing and formatting for ActivitySim?
+		- 2016 seems like the best choice
+			- Everything is on the T Drive on SANDAG servers
+	- Will there be customization for the model? And if so, in what areas? Has the old cross border model been reviewed yet?
+		- Started going through it all and started building an ActivitySim "skeleton"
+		- Along the way making notes of what can stay, what will need to be updated and what will need to be added
+	- The cross border model is a tour based model, so it starts with tours. ActivitySim, on the other hand, starts with household and persons and then adds tours and trips. Thoughts on how to address this?
+		- Tours do have attributes, but they're not currenlty associated with households nor persons
+			- Could potentially extend model to consider households and persons
+		- Another option is that for every tour you create a household and assume everyone in that tour is part of said household and then persons can be created for each of those people in the tour
+	- Given 3-zone system is work in progress, we can't go through the entire model yet, right?
+		- We can, but it will be slow. The 3-zone system task works, it's just slow
+	- SANDAG is interested in learning more about ActivitySim and would therefore be interested in being more involved in the model design process
+4. Action Items
+	- @True North
+		- To address SANDAG feedback on survey summary report
+		- To incorporate 2010 and 2019 survey comparisons in updated report
+		- To go through negative stop duration records
+		- To double check high bike share at San Ysidro
+	- @RSG
+		- To work on finalizing data processing report
+		- To continue working on model estimation/design
+		- To include SANDAG in ActivitySim learning process
+
+</details>
+
+<details>
+	<summary><strong>Meeting Notes 09/23/20</strong></summary>
 
 1. Report, Summaries
 	- Expansion factors revised; resulting summaries are more reasonable now.
