@@ -580,7 +580,13 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
     	<td><a href="#parameters-by-scenario-years">parametersByYears.csv</a></td>
     	<td>Parameters by scenario years. Includes AOC, aiport enplanements, cross-border tours, cross-border sentri share.</td>
     	<td>CSV</td>
-    	<td></td>
+    	<td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><a href="#files-by-scenario-years">filesByYears.csv</a></td>
+        <td>File names by scenario years.</td>
+        <td>CSV</td>
+        <td>Transportation Modelers</td>
     </tr>
     <tr>
     	<td><a href="#arrival-and-departure-distribution-by-non-mandatory-tour-purpose">Non_Mand_Tours_ArrDep_Distbn.csv</a></td>
@@ -6033,48 +6039,168 @@ regional_pass: 10.90
 	</tr>
 	<tr>
 		<td>year</td>
-		<td></td>
+		<td>Scenario build year</td>
 	</tr>
 	<tr>
 		<td>aoc.fuel</td>
-		<td></td>
+		<td>Auto operating fuel cost</td>
 	</tr>
 	<tr>
 		<td>aoc.maintenance</td>
-		<td></td>
+		<td>Auto operating maitenance cost</td>
 	</tr>
 	<tr>
 		<td>airport.SAN.enplanements</td>
-		<td></td>
+		<td>San Diego International Airport enplanements</td>
 	</tr>
 	<tr>
 		<td>airport.SAN.connecting</td>
-		<td></td>
+		<td>San Diego International Airport connecting passengers</td>
 	</tr>
 	<tr>
 		<td>airport.SAN.airportMgra</td>
-		<td></td>
+		<td>MGRA San Diego International Airport is located in</td>
 	</tr>
 	<tr>
 		<td>airport.CBX.enplanements</td>
-		<td></td>
+		<td>Cross Border Express Terminal (Tijuana International Airport) enplanements</td>
 	</tr>
 	<tr>
 		<td>airport.CBX.connecting</td>
-		<td></td>
+		<td>Cross Border Express Terminal (Tijuana International Airport) connecting passengers</td>
 	</tr>
 	<tr>
 		<td>airport.CBX.airportMgra</td>
-		<td></td>
+		<td>MGRA Cross Border Express Terminal is located in</td>
 	</tr>
 	<tr>
 		<td>crossBorder.tours</td>
-		<td></td>
+		<td>Number of cross border tours</td>
 	</tr>
 	<tr>
 		<td>crossBorders.sentriShare</td>
-		<td></td>
+		<td>Share of cross border tours that are SENTRI</td>
 	</tr>
+    <tr>
+        <td>taxi.baseFare</td>
+        <td>Initial taxi fare</td>
+    </tr>
+    <tr>
+        <td>taxi.costPerMile</td>
+        <td>Taxi cost per mile</td>
+    </tr>
+    <tr>
+        <td>taxi.cosPerMinute</td>
+        <td>Taxi cost per minute</td>
+    </tr>
+    <tr>
+        <td>TNC.single.baseFare</td>
+        <td>Initial TNC fare for single ride</td>
+    </tr>
+    <tr>
+        <td>TNC.single.costPerMile</td>
+        <td>TNC cost per mile for single ride</td>
+    </tr>
+    <tr>
+        <td>TNC.single.costPerMinute</td>
+        <td>TNC cost per minute for single ride</td>
+    </tr>
+    <tr>
+        <td>TNC.single.costMinimum</td>
+        <td>TNC minimum cost for single ride</td>
+    </tr>
+    <tr>
+        <td>TNC.shared.baseFare</td>
+        <td>Initial TNC fare for shared ride</td>
+    </tr>
+    <tr>
+        <td>TNC.shared.costPerMile</td>
+        <td>TNC cost per mile for shared ride</td>
+    </tr>
+    <tr>
+        <td>TNC.shared.costPerMinute</td>
+        <td>TNC cost per minute for shared ride</td>
+    </tr>
+    <tr>
+        <td>TNC.shared.costMinimum</td>
+        <td>TNC minimum cost for shared ride</td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.RemoteParkingCostPerHour</td>
+        <td>Remote parking cost per hour for autonomous vehicles</td>
+    </tr>
+    <tr>
+        <td>active.micromobility.variableCost</td>
+        <td>Variable cost for micromobility</td>
+    </tr>
+    <tr>
+        <td>active.micromobility.fixedCost</td>
+        <td>Fixed cost for micromobility</td>
+    </tr>
+    <tr>
+        <td>active.microtransit.fixedCost</td>
+        <td>Fixed cost for microtransit</td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.Share</td>
+        <td>The share of vehicles assumed to be autonomous vehicles in the vehicle fleet</td>
+    </tr>
+    <tr>
+        <td>smartSignal.factor.LC</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>smartSignal.factor.MA</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>smartSignal.factor.PA</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>atdm.factor</td>
+        <td></td>
+    </tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Files by Scenario Years
+### `FILESBYYEARS.CSV`
+
+<table>
+    <tr>
+        <th>Column Name</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>year</td>
+        <td>Scenario build year</td>
+    </tr>
+    <tr>
+        <td>crossborder.dc.soa.alts.file</td>
+        <td>Crossborder model destination choice alternatives file</td>
+    </tr>
+    <tr>
+        <td>crossBorder.dc.uec.file</td>
+        <td>Crossborder model destination choice UEC file</td>
+    </tr>
+    <tr>
+        <td>uwsl.dc.uec.file</td>
+        <td>Tour destination choice UEC file</td>
+    </tr>
+    <tr>
+        <td>nmdc.uec.file</td>
+        <td>Non-mandatory tour destination choice UEC file</td>
+    </tr>
+    <tr>
+        <td>crossBorder.tour.mc.uec.file</td>
+        <td>Crossborder model tour mode choice UEC file</td>
+    </tr>
+    <tr>
+        <td>visualizer.reference.path</td>
+        <td>Path to reference scenario for SANDAG ABM visualizer</td>
+    </tr>
 </table>
 
 <a href="#top">Go To Top</a>
