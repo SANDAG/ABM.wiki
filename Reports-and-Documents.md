@@ -10,4 +10,4 @@ The following documents complement the User’s Guide, which can be referred to 
 * [Activity-Based Travel Model Estimation Report (2015)](files/abm_estimation.pdf) - describes the estimation results for each model component, with more details on the formulation of each model and the interpretation of the parameter values.
 * [Commercial Vehicle Model (CVM) Report (2014)](files/cvm.pdf) - describes the tour-based commercial vehicle model that is integrated in ABM2 and ABM2+ as a special market model.
 * [Activity-Based Travel Model Specifications Report (2012)](files/abm_specification.pdf) - describes the structure of the resident and special market models (with the exception of the heavy truck model), the mathematical form of each model component, and the variables considered.
-* [SANDAG ABM2+ Traffic Assignment](files/traffic_assignment.pdf)
+* [SANDAG ABM2+ Traffic Assignment](files/traffic_assignment.pdf) - describes the traffic assignment as implemented using the Emme Modeler Tool, the generalized cost to determine the shortest path, the vehicle delay function by roadway type, and the convergence criteria test.
