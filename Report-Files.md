@@ -167,7 +167,7 @@ The table below contains brief descriptions of the report files (under the **rep
 	</tr>
 	<tr>
 		<td>...</td>
-		<td>Refer to the <a href="../output-files#joint-trip-data-output">Joint Trip Data Output</a> Table</td>
+		<td>Refer to the <a href="output-files#joint-trip-data-output">Joint Trip Data Output</a> Table</td>
 	</tr>
 	<tr>
 		<td>AUTO_IVT</td>
@@ -301,7 +301,7 @@ The table below contains brief descriptions of the report files (under the **rep
 	</tr>
 	<tr>
 		<td>...</td>
-		<td>Refer to the <a href="../output-files#visitor-tour-data">Visitor Tour Data</a> Table</td>
+		<td>Refer to the <a href="output-files#visitor-tour-data">Visitor Tour Data</a> Table</td>
 	</tr>
 </table>
 
@@ -315,7 +315,7 @@ The table below contains brief descriptions of the report files (under the **rep
 	</tr>
 	<tr>
 		<td>...</td>
-		<td>Refer to the <a href="../output-files#visitor-trip-data">Visitor Trip Data</a> Table</td>
+		<td>Refer to the <a href="output-files#visitor-trip-data">Visitor Trip Data</a> Table</td>
 	</tr>
 	<tr>
 		<td>AUTO_IVT</td>
@@ -449,7 +449,7 @@ The table below contains brief descriptions of the report files (under the **rep
 	</tr>
 	<tr>
 		<td>...</td>
-		<td>Refer to the <a href="../output-files#cross-border-trip-data">Cross-Border Trip Data</a> Table</td>
+		<td>Refer to the <a href="output-files#cross-border-trip-data">Cross-Border Trip Data</a> Table</td>
 	</tr>
 	<tr>
 		<td>AUTO_IVT</td>
@@ -583,7 +583,7 @@ The table below contains brief descriptions of the report files (under the **rep
 	</tr>
 	<tr>
 		<td>...</td>
-		<td>Refer to the <a href="../output-files#airport-data-output">Airport Data Output</a> Table</td>
+		<td>Refer to the <a href="output-files#airport-data-output">Airport Data Output</a> Table</td>
 	</tr>
 	<tr>
 		<td>AUTO_IVT</td>
@@ -717,7 +717,7 @@ The table below contains brief descriptions of the report files (under the **rep
 	</tr>
 	<tr>
 		<td>...</td>
-		<td>Refer to the <a href="../output-files#internal-external-trip-data">Internal External Trip Data</a> Table</td>
+		<td>Refer to the <a href="output-files#internal-external-trip-data">Internal External Trip Data</a> Table</td>
 	</tr>
 	<tr>
 		<td>AUTO_IVT</td>
@@ -1229,7 +1229,7 @@ The table below contains brief descriptions of the report files (under the **rep
 	<tr>
 		<td>...</td>
 		<td>
-			Refer to the <a href="../input-files#esri-highway-network-link-input">ESRI Highway Network Link Input</a> Table
+			Refer to the <a href="input-files#esri-highway-network-link-input">ESRI Highway Network Link Input</a> Table
 		</td>
 	</tr>
 	<tr>
