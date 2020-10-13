@@ -32,7 +32,7 @@ The table below contains brief descriptions of the report files (under the **rep
 	<tr>
 		<td>...</td>
 		<td>
-			Refer to the <a href="../output-files#individual-trip-data-output">Individual Trip Data Output</a> Table
+			Refer to the <a href="output-files#individual-trip-data-output">Individual Trip Data Output</a> Table
 		</td>
 	</tr>
 	<tr>
