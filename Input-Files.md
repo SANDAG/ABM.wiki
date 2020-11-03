@@ -1521,7 +1521,7 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
     </tr>
     <tr>
         <td>timeFactorWork</td>
-        <td>Mode chocie factor for the in-vehicle time coefficient; drawn from a lognormal distribution. If value does not exist, it is calculated in the CT-RAMP Java software and appended to the person CSV file.</td>
+        <td>Mode choice factor for the in-vehicle time coefficient; drawn from a lognormal distribution. If value does not exist, it is calculated in the CT-RAMP Java software and appended to the person CSV file.</td>
     </tr>
     <tr>
         <td>timeFactorNonWork</td>
