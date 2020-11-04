@@ -22,3 +22,116 @@ models:
 ```
 
 ## Submodel Details
+The implementation plan for each submodel is described below.
+
+### initialize_landuse
+This submodel reads the maz data file, which includes Colonias coded as mazs and POEs coded as mazs.  The model step pre-processor calculates POE wait time for each POE mazs using settings from the submodel yaml config file:
+```
+poe_zones:
+  - name: otay_mesa
+  zone: 50000
+  open_lanes_by_time_period:
+    1: 6
+    2: 7
+    3: 8
+  - name: san_ysidro
+  zone: 50001
+  open_lanes_by_time_period:
+    1: 4
+    2: 5
+    3: 5
+
+poe_wait_time_model_parameters:
+  hour: XXXX
+  constant: XXXX
+  etc
+```
+
+The POE wait time model will be a function of open lanes and will estimate wait time by lane type (regular, sentri, ready, ped) by time period.  This will add several columns to the maz data file for later use.
+
+## compute_accessibility
+This submodel uses the maz data table from the pipeline.  The model step pre-processor calculates Colonia maz population accessibility for each POE mazs using settings from the submodel yaml config file:
+```
+colonia_boolean_field: IS_COLONIA
+population_field: POP
+distance_parameter: -0.19
+maz_maz_file_distance_field: DISTANCE
+```
+and in the network LOS yaml file:
+```
+maz_to_maz:
+  tables:
+    - maz_maz.csv
+```
+The result is a poe_population_accessibility field on the maz table.
+
+## initialize_households
+This submodel creates a household and person for each tour created.  The model step pre-processor generates a household and person for each tour based on settings from the submodel yaml config file:
+```
+num_tours: 108000
+```
+
+## initialize_tours
+This submodel creates a tour with purpose and lane type for each tour that needs to be created.  The model step pre-processor generates a household and person for each tour based on settings from the submodel yaml config file:
+```
+num_tours: 108000
+purpose_shares:
+  work: 0.254
+  school: 0.041
+  cargo: 0.012
+  shop: 0.547
+  visit: 0088
+  other: 0.058
+lane_shares_by_purpose: 
+  work:
+    regular: 0.1
+    sentri: 0.2
+    ready: 0.7
+  school:
+    regular:
+    sentri:
+    ready:
+```
+
+## tour_origin_and_destination
+This submodel calculates a tour origin (POE maz) and destination for each tour.  The choice set is (poe_maz-sandag-maz) pairs.  It uses the existing tour destination choice to first sample N alternatives with a more limited set of information and then evaluate a full utility (i.e. with mode logsums) for the sample set.  unlike the existing ActivitySim module, it must build an alternative set of origin-destination pairs - not just destinations.  The model settings from the submodel yaml config file are:
+```
+poe_boolean_field: IS_POE
+sample_size: 30
+
+size_terms: destination_choice_size_terms.csv
+
+SAMPLE_SPEC: tour_origin_and_destination_sample.csv
+SPEC: tour_origin_and_destination.csv
+COEFFICIENTS: tour_origin_and_destination_coeffs.csv
+
+LOGSUM_SETTINGS: tour_mode_choice.yaml
+MODEL_SELECTOR: purpose #for size term selection
+```
+
+## tour_scheduling
+This submodel 
+
+## tour_mode_choice
+This submodel 
+
+## stop_frequency
+This submodel 
+
+## trip_purpose
+This submodel 
+
+## trip_destination
+This submodel 
+
+## trip_scheduling
+This submodel 
+
+## trip_mode_choice
+This submodel 
+
+## write_trip_matrices
+This submodel reads the trips table and writes taz and tap demand matrices to OMX format.  
+
+## write_tables
+This submodel writes the household, person, tour, and trip tables in the data pipeline to CSV files.
