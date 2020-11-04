@@ -47,7 +47,7 @@ poe_wait_time_model_parameters:
   etc
 ```
 
-The POE wait time model will be a function of open lanes and will estimate wait time by lane type (regular, sentri, ready, ped) by time period.  This will add several columns to the maz data file for later use.
+The POE wait time model would be a function of open lanes and will estimate wait time by lane type (regular, sentri, ready, ped) by time period.  Do we want a dynamic POE wait time model? This will add several columns to the maz data file for later use.
 
 ## compute_accessibility
 This submodel uses the maz data table from the pipeline.  The model step pre-processor calculates Colonia maz population accessibility for each POE mazs using settings from the submodel yaml config file:
