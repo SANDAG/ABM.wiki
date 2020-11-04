@@ -57,11 +57,11 @@ population_field: POP
 distance_parameter: -0.19
 maz_maz_file_distance_field: DISTANCE
 ```
-and in the network LOS yaml file:
+and in the network LOS yaml file we add an additional network cost file:
 ```
 maz_to_maz:
   tables:
-    - maz_maz.csv
+    - poe_maz_colonia_maz.csv
 ```
 The result is a poe_population_accessibility field on the maz table.
 
