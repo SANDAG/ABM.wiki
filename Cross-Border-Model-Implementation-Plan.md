@@ -87,10 +87,12 @@ lane_shares_by_purpose:
     regular: 0.1
     sentri: 0.2
     ready: 0.7
+    ped: 0.5
   school:
     regular:
     sentri:
     ready:
+    ped: 0.5
 ```
 
 ## tour_origin_and_destination
