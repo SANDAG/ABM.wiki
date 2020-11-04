@@ -115,7 +115,7 @@ The result is an updated tours table with an origin maz and destination maz.
 This submodel sets the tour time-of-day using probability lookup tables.  It is essentially the same code as the existing ActivitySim trip scheduling submodel.  The result is tour start and end time fields.  
 
 ## tour_mode_choice
-This submodel sets the tour mode.  It is essentially the same code as the existing ActivitySim tour mode choice submodel.  The origin zone poe maz border wait time was calculated by initialize_landuse and is used in this model.  The result is a tour mode field.
+This submodel sets the tour mode.  It is essentially the same code as the existing ActivitySim tour mode choice submodel.  The origin zone poe maz border wait time was calculated by initialize_landuse and is used in this model.  The result is a tour mode field.  It does not currently use transit modes and therefore the TVPB.
 
 ## stop_frequency
 This submodel sets the tour stop frequency.  It is essentially the same code as the existing ActivitySim tour stop frequency submodel.  The result is a tour stop frequency field and the creation of trip rows in the trip table.
@@ -130,7 +130,7 @@ This submodel sets the trip destination choice.  It is essentially the same code
 This submodel sets the trip departure time from a probability lookup table.  It is essentially the same code as the existing ActivitySim trip scheduling submodel.  The result is a trip scheduling frequency field and the creation of trip rows in the trip table.
 
 ## trip_mode_choice
-This submodel sets the trip mode choice.  It is essentially the same code as the existing ActivitySim trip mode choice submodel.  The result is a trip mode field.
+This submodel sets the trip mode choice.  It is essentially the same code as the existing ActivitySim trip mode choice submodel.  The result is a trip mode field.  It currently uses transit modes and therefore the TVPB.
 
 ## write_trip_matrices
 This submodel reads the trips table and writes taz and tap demand matrices to OMX format.  
