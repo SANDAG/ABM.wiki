@@ -6,7 +6,7 @@ ActivitySim operates on three types of zones - microzones, tazs, and taps.  In o
 ## ActivitySim model step (or submodels)
 The CB model implemented in ActivitySim model steps will be:
 ```
-  - models:
+models:
   - initialize_landuse
   - compute_accessibility
   - initialize_households
