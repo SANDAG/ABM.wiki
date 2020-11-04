@@ -109,17 +109,19 @@ LOGSUM_SETTINGS: tour_mode_choice.yaml
 MODEL_SELECTOR: purpose #for size term selection
 ```
 
+The result is an updated tours table with an origin maz and destination maz.
+
 ## tour_scheduling
-This submodel 
+This submodel sets the tour time-of-day using probability lookup tables.  It is essentially the same code as the existing ActivitySim trip scheduling submodel.  The result is tour start and end time fields.  
 
 ## tour_mode_choice
-This submodel 
+This submodel sets the tour mode.  It is essentially the same code as the existing ActivitySim tour mode choice submodel.  The origin zone poe maz border wait time was calculated by initialize_landuse and is used in this model.  The result is a tour mode field.
 
 ## stop_frequency
-This submodel 
+This submodel sets the tour stop frequency.  It is essentially the same code as the existing ActivitySim tour stop frequency submodel.  The result is a tour stop frequency field and the creation of trip rows in the trip table.
 
 ## trip_purpose
-This submodel 
+This submodel sets the trip purpose from a probability lookup table.  It is essentially the same code as the existing ActivitySim trip scheduling submodel.  The result is a tour stop frequency field and the creation of trip rows in the trip table.
 
 ## trip_destination
 This submodel 
