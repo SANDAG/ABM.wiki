@@ -124,13 +124,13 @@ This submodel sets the tour stop frequency.  It is essentially the same code as 
 This submodel sets the trip purpose from a probability lookup table.  It is essentially the same code as the existing ActivitySim trip scheduling submodel.  The result is a tour stop frequency field and the creation of trip rows in the trip table.
 
 ## trip_destination
-This submodel 
+This submodel sets the trip destination choice.  It is essentially the same code as the existing ActivitySim trip destination choice submodel, complete with sampling and then evaluation of the full utility (using logsums) for the sample set.  The result is a trip destination field.
 
 ## trip_scheduling
-This submodel 
+This submodel sets the trip departure time from a probability lookup table.  It is essentially the same code as the existing ActivitySim trip scheduling submodel.  The result is a trip scheduling frequency field and the creation of trip rows in the trip table.
 
 ## trip_mode_choice
-This submodel 
+This submodel sets the trip mode choice.  It is essentially the same code as the existing ActivitySim trip mode choice submodel.  The result is a trip mode field.
 
 ## write_trip_matrices
 This submodel reads the trips table and writes taz and tap demand matrices to OMX format.  
