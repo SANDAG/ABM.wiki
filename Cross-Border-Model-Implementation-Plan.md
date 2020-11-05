@@ -33,13 +33,13 @@ If using a static POE wait time function, then this submodel pre-processor calcu
 
 ```
 poe_zones:
-  - name: otay_mesa
+  name: otay_mesa
   zone: 50000
   open_lanes_by_time_period:
     1: 6
     2: 7
     3: 8
-  - name: san_ysidro
+  name: san_ysidro
   zone: 50001
   open_lanes_by_time_period:
     1: 4
