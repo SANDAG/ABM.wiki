@@ -25,7 +25,10 @@ models:
 The implementation plan for each submodel is described below.
 
 ### initialize_landuse
-This submodel reads the maz data file, which includes Colonias coded as mazs and POEs coded as mazs.  The model step pre-processor calculates POE wait time for each POE mazs using settings from the submodel yaml config file:
+This submodel reads the maz data file, which includes Colonias coded as mazs and POEs coded as mazs.  
+
+If using a static POE wait time function, then this submodel pre-processor calculates wait time for each POE mazs using settings from the submodel yaml config file as shown below.  The POE wait time model would be a function of open lanes and will estimate wait time by lane type (regular, sentri, ready, ped) by time period.  This will add several columns to the maz data file for later use.  **Do we instead want a dynamic POE wait time model? If so, then we'll need to calculate POE wait time after tour origin and destination choice, calculate POE demand, calculate POE wait time, and then re-run tour origin and destination choice until we get a converged/averaged result.**
+
 ```
 poe_zones:
   - name: otay_mesa
@@ -46,8 +49,6 @@ poe_wait_time_model_parameters:
   constant: XXXX
   etc
 ```
-
-The POE wait time model would be a function of open lanes and will estimate wait time by lane type (regular, sentri, ready, ped) by time period.  Do we want a dynamic POE wait time model? This will add several columns to the maz data file for later use.
 
 ## compute_accessibility
 This submodel uses the maz data table from the pipeline.  The model step pre-processor calculates Colonia maz population accessibility for each POE mazs using settings from the submodel yaml config file:
