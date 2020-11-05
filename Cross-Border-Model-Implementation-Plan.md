@@ -1,5 +1,5 @@
 ## Space
-ActivitySim operates on three types of zones - microzones, tazs, and taps.  In order to represent Mexican Colonias (zones) and Ports of entry (POE) in the model, each Colonia and POE is considered a microzone and added to every microzone input file.  This allows us the ability to re-use existing ActivitySim components, which is important for the long term sustainability of the new model implementation.  We'll label the mazs with IS_COLONIAL, IS_POE field.
+ActivitySim operates on three types of zones - microzones, tazs, and taps.  In order to represent Mexican Colonias (tazs) and Ports of entry (POE) in the model, each Colonia and POE is considered a microzone and added to every microzone input file.  This allows us the ability to re-use existing ActivitySim components, which is important for the long term sustainability of the new model implementation.  Two maz data fields will be added to identify these special zones: IS_COLONIAL and IS_POE.
 
 ## ActivitySim model steps (or submodels)
 The cross border model implemented in ActivitySim model steps will be:
