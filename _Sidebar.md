@@ -35,3 +35,4 @@
 ## Cross Border Model Update
 * [Project Page](CB-Project-Page)
 * [Meeting Notes](CB-Meeting-Notes)
+* [Model Implementation Plan](Cross-Border-Model-Implementation-Plan)
