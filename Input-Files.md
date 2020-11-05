@@ -1521,11 +1521,11 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
     </tr>
     <tr>
         <td>timeFactorWork</td>
-        <td>Mode choice factor for the in-vehicle time coefficient; drawn from a lognormal distribution. If value does not exist, it is calculated in the CT-RAMP Java software and appended to the person CSV file.</td>
+        <td>Mode choice factor for the in-vehicle time coefficient; computed from a lognormal distribution. They are calculated in the CT-RAMP Java software and appended to the person CSV file at the top of ABM modeling chain in the first iteration. In the 2nd and 3rd iterations, they are read from the updated persons.csv rather than computed again.</td>
     </tr>
     <tr>
         <td>timeFactorNonWork</td>
-        <td>Mode choice factor for the in-vehicle time coefficient; drawn from a lognormal distribution. If value does not exist, it is calculated in the CT-RAMP Java software and appended to the person CSV file.</td>
+        <td>Mode choice factor for the in-vehicle time coefficient; computed from a lognormal distribution. They are calculated in the CT-RAMP Java software and appended to the person CSV file at the top of ABM modeling chain in the first iteration. In the 2nd and 3rd iterations, they are read from the updated persons.csv rather than computed again.</td>
     </tr>
 </table>
 
