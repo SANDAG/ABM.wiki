@@ -31,7 +31,7 @@ This submodel reads the maz data file, which includes Colonias coded as mazs and
 
 If using a static POE wait time function, then this submodel pre-processor calculates wait time for each POE mazs using settings from the submodel yaml config file as shown below.  The POE wait time model would be a function of open lanes and will estimate wait time by lane type (regular, sentri, ready, ped) by time period.  This will add several columns to the maz data file for later use.  
 
-**Do we instead want a dynamic POE wait time model? If so, then we'll need to calculate POE wait time after tour origin and destination choice and maybe tour mode choice, calculate POE demand, calculate POE wait time, and then re-run tour origin and destination choice until we get a converged/averaged result.**
+**Do we instead want a dynamic POE wait time model? If so, then we'll need to (re-)calculate POE wait time after tour origin and destination choice and maybe tour mode choice, calculate POE demand, calculate POE wait time, and then re-run tour origin and destination choice until we get a converged/averaged result.**
 
 ```
 poe_zones:
