@@ -273,6 +273,26 @@ The table below contains descriptions of report files (under the **report** dire
 		<td>costFareMT</td>
 		<td>cost ($) spent on micro-transit mode fares (excluding micro-transit fares associated with transit modes) on trip, if applicable</td>
 	</tr>
+	<tr>
+		<td>timeBike</td>
+		<td>time (minutes) travelled using bicycle mode on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceBike</td>
+		<td>distance (miles) travelled using bicycle mode on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTotal</td>
+		<td>time (minutes) travelled on trip</td>
+	</tr>
+	<tr>
+		<td>distanceTotal</td>
+		<td>distance (miles) travelled on trip</td>
+	</tr>
+	<tr>
+		<td>costTotal</td>
+		<td>cost ($) of trip</td>
+	</tr>
 </table>
 
 <a id="117"></a>
