@@ -249,6 +249,30 @@ The table below contains descriptions of report files (under the **report** dire
 		<td>distanceWalk</td>
 		<td>distance (miles) travelled using walk mode (excluding walk distance associated with auto and transit modes) on trip, if applicable</td>
 	</tr>
+	<tr>
+		<td>timeMM</td>
+		<td>time (minutes) travelled using micro-mobility mode (excluding micro-mobility time associated with transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceMM</td>
+		<td>distance (miles) travelled using micro-mobility mode (excluding micro-mobility distance associated with transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>costFareMM</td>
+		<td>cost ($) spent on micro-mobility mode fares (excluding micro-mobility fares associated with transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeMT</td>
+		<td>time (minutes) travelled using micro-transit mode (excluding micro-transit time associated with transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceMT</td>
+		<td>distance (miles) travelled using micro-transit mode (excluding micro-transit distance associated with transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>costFareMT</td>
+		<td>cost ($) spent on micro-transit mode fares (excluding micro-transit fares associated with transit modes) on trip, if applicable</td>
+	</tr>
 </table>
 
 <a id="117"></a>
