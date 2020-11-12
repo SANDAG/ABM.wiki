@@ -119,15 +119,15 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 	<tr>
 		<td>timeDrive</td>
-		<td>time (minutes) travelled using auto mode(s) on trip, if applicable</td>
+		<td>time (minutes) travelled using auto mode(s) on trip (excluding transit access/egress), if applicable</td>
 	</tr>
 	<tr>
 		<td>distanceDrive</td>
-		<td>distance (miles) travelled using auto mode(s) on trip, if applicable</td>
+		<td>distance (miles) travelled using auto mode(s) on trip (excluding transit access/egress), if applicable</td>
 	</tr>
 	<tr>
 		<td>costTollDrive</td>
-		<td>cost ($) spent on auto mode(s) tolls on trip, if applicable</td>
+		<td>cost ($) spent on auto mode(s) tolls on trip (excluding transit access/egress), if applicable</td>
 	</tr>
 	<tr>
 		<td>costOperatingDrive</td>
@@ -184,6 +184,70 @@ The table below contains descriptions of report files (under the **report** dire
 	<tr>
 		<td>timeTransitWalk</td>
 		<td>time (minutes) walking associated with transit (excluding access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceTransitInVehicle</td>
+		<td>distance (miles) travelled in transit vehicle on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceTransitWalk</td>
+		<td>distance (miles) travelled walking associated with transit (excluding access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>costFareTransit</td>
+		<td>cost ($) spent on transit fares on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>transfersTransit</td>
+		<td>number of transfers associated with transit on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeDriveTransit</td>
+		<td>time (minutes) travelled via auto mode(s) associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceDriveTransit</td>
+		<td>distance (miles) travelled via auto mode(s) associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTransitWalkAccessEgress</td>
+		<td>time (minutes) travelled via walk mode associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceTransitWalkAccessEgress</td>
+		<td>distance (miles) travelled via walk mode associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTransitMMAccessEgress</td>
+		<td>time (minutes) travelled via micro-mobility mode associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceTransitMMAccessEgress</td>
+		<td>distance (miles) travelled via micro-mobility mode associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>costFareTransitMMAccessEgress</td>
+		<td>cost ($) spent on micro-mobility mode fares associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTransitMTAccessEgress</td>
+		<td>time (minutes) travelled via micro-transit mode associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceTransitMTAccessEgress</td>
+		<td>distance (miles) travelled via micro-transit mode associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>costFareTransitMTAccessEgress</td>
+		<td>cost ($) spent on micro-transit mode fares associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeWalk</td>
+		<td>time (minutes) travelled using walk mode (excluding walk time associated with auto and transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceWalk</td>
+		<td>distance (miles) travelled using walk mode (excluding walk distance associated with auto and transit modes) on trip, if applicable</td>
 	</tr>
 </table>
 
