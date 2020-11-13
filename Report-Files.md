@@ -5,7 +5,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#117">Airport - San Diego Airport Trip List</a>
 * <a href="#118">Commercial Vehicle Model Tour List</a>
 * <a href="#119">Commercial Vehicle Model Trip List</a>
-* <a href="#120">Cross-Border Model Trips</a>
+* <a href="#120">Cross-Border Model Tour List</a>
 * <a href="#121">Airport Trips</a>
 * <a href="#122">Internal-External Model Trips</a>
 * <a href="#123">External-Internal Trips</a>
@@ -730,7 +730,7 @@ The table below contains descriptions of report files (under the **report** dire
 </table>
 
 <a id="120"></a>
-### Cross-Border Model Trips - `CBTRIPS.CSV`
+### Cross Border Model Tour List - `crossBorderTours.csv`
 
 <table>
 	<tr>
@@ -738,128 +738,56 @@ The table below contains descriptions of report files (under the **report** dire
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>...</td>
-		<td>Refer to the <a href="output-files#cross-border-trip-data">Cross-Border Trip Data</a> Table</td>
+		<td>tourID</td>
+		<td>unique identifier of tour</td>
 	</tr>
 	<tr>
-		<td>AUTO_IVT</td>
-		<td>Auto in-vehicle time (minutes)</td>
+		<td>tourPurpose</td>
+		<td>tour purpose</td>
 	</tr>
 	<tr>
-		<td>AUTO_AOC</td>
-		<td>Auto operating cost (dollars)</td>
+		<td>sentri</td>
+		<td>boolean indicator of sentri/global entry availability on tour</td>
 	</tr>
 	<tr>
-		<td>AUTO_STD</td>
-		<td>Standard deviation of travel time (minutes)</td>
+		<td>pointOfEntry</td>
+		<td>border crossing port of entry used on tour</td>
 	</tr>
 	<tr>
-		<td>AUTO_TOLL</td>
-		<td>Auto toll (cents). Aavailable if the trip is toll-eligible and a toll facility is in the path.</td>
+		<td>departTimeAbmHalfHour</td>
+		<td>trip departure time ABM half hour period</td>
 	</tr>
 	<tr>
-		<td>TRAN_IVT</td>
-		<td>Transit in-vehicle time (minutes)</td>
+		<td>arriveTimeAbmHalfHour</td>
+		<td>trip arrival time ABM half hour period</td>
 	</tr>
 	<tr>
-		<td>TRAN_WAIT</td>
-		<td>Total transit wait time (minutes)</td>
+		<td>departTimeFiveTod</td>
+		<td>trip departure time ABM five time of day period</td>
 	</tr>
 	<tr>
-		<td>TRAN_WALK</td>
-		<td>Total transit walk time (minutes)</td>
+		<td>arriveTimeFiveTod</td>
+		<td>trip arrival time ABM five time of day period</td>
 	</tr>
 	<tr>
-		<td>TRAN_FARE</td>
-		<td>Total transit fare (dollars)</td>
+		<td>originMGRA</td>
+		<td>trip origin MGRA</td>
 	</tr>
 	<tr>
-		<td>TRAN_ACCDIST</td>
-		<td>Transit access distance (miles)</td>
+		<td>destinationMGRA</td>
+		<td>trip destination MGRA</td>
 	</tr>
 	<tr>
-		<td>TRAN_EGRDIST</td>
-		<td>Transit egrees distance (miles)</td>
+		<td>originTAZ</td>
+		<td>trip origin TAZ</td>
 	</tr>
 	<tr>
-		<td>TRAN_AUXTIME</td>
-		<td>Transit auxiliary time (minutes)</td>
+		<td>destinationTAZ</td>
+		<td>trip destination TAZ</td>
 	</tr>
 	<tr>
-		<td>TRAN_ACCTIME</td>
-		<td>Transit access time (minutes)</td>
-	</tr>
-	<tr>
-		<td>TRAN_EGRTIME</td>
-		<td>Transit egress time (minutes)</td>
-	</tr>
-	<tr>
-		<td>TRAN_TRANSFERS</td>
-		<td>Transit transfers</td>
-	</tr>
-	<tr>
-		<td>WALK_TIME</td>
-		<td>Walk mode time from origin to destination (minutes)</td>
-	</tr>
-	<tr>
-		<td>BIKE_TIME</td>
-		<td>Trip bicycle time (minutes)</td>
-	</tr>
-	<tr>
-		<td>TRIP_DIST</td>
-		<td>Auto distance (miles) – not sure see the spreadsheet</td>
-	</tr>
-	<tr>
-		<td>TRIP_PURPOSE_NAME</td>
-		<td>Trip purpose name</td>
-	</tr>
-	<tr>
-		<td>TRIP_MODE_NAME</td>
-		<td>Trip mode name</td>
-	</tr>
-	<tr>
-		<td>RECID</td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>TRIP_BOARD_TAZ</td>
-		<td>Trip boarding zone id</td>
-	</tr>
-	<tr>
-		<td>TRIP_ALIGHT_TAZ</td>
-		<td>Trip alighting zone id</td>
-	</tr>
-	<tr>
-		<td>LOC_IVT</td>
-		<td>Local bus in-vehicle time (minutes)</td>
-	</tr>
-	<tr>
-		<td>EXP_IVT</td>
-		<td>Express bus in-vehicle time (minutes)</td>
-	</tr>
-	<tr>
-		<td>BRT_IVT</td>
-		<td>BRT in-vehicle time (minutes)</td>
-	</tr>
-	<tr>
-		<td>LRT_IVT</td>
-		<td>Light rail in-vehicle time (minutes)</td>
-	</tr>
-	<tr>
-		<td>CR_IVT</td>
-		<td>Commuter rail in-vehicle time (minutes)</td>
-	</tr>
-	<tr>
-		<td>TRAN_DIST</td>
-		<td>Transit distance (miles)</td>
-	</tr>
-	<tr>
-		<td>PARK_WALK_TIME</td>
-		<td>Walk time to/from parking (minutes)</td>
-	</tr>
-	<tr>
-		<td>PARK_WALK_DIST</td>
-		<td>Walk distance to/from parking (miles)</td>
+		<td>tourMode</td>
+		<td>tour mode</td>
 	</tr>
 </table>
 
