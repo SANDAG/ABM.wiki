@@ -18,7 +18,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#130">Internal-External Model Trip List</a>
 * <a href="#131">Joint Model Tour List</a>
 * <a href="#132">Joint Model Trip List</a>
-* <a href="#133">Transit Stops File</a>
+* <a href="#133">MGRA-Based Land Use Input File</a>
 * <a href="#134">Transit Route File</a>
 
 <a id="116"></a>
@@ -2915,6 +2915,433 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 </table>
 
+<a id="133"></a>
+### MGRA-Based Land Use Input File - `mgraBasedInput.csv`
+
+<table>
+    <tr>
+        <th>Column Name</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>mgra</td>
+        <td>MGRANumber</td>
+    </tr>
+    <tr>
+        <td>taz</td>
+        <td>TAZ Number</td>
+    </tr>
+    <tr>
+        <td>hs</td>
+        <td>housing structures</td>
+    </tr>
+    <tr>
+        <td>hs_sf</td>
+        <td>single family structures </td>
+    </tr>
+    <tr>
+        <td>hs_mf</td>
+        <td>multi family structures </td>
+    </tr>
+    <tr>
+        <td>hs_mh</td>
+        <td>mobile homes</td>
+    </tr>
+    <tr>
+        <td>hh</td>
+        <td>total number of households</td>
+    </tr>
+    <tr>
+        <td>hh_sf</td>
+        <td>number of households - single family</td>
+    </tr>
+    <tr>
+        <td>hh_mf</td>
+        <td>number of households - multi family</td>
+    </tr>
+    <tr>
+        <td>hh_mh</td>
+        <td>number of mobile homes</td>
+    </tr>
+    <tr>
+        <td>gq_civ</td>
+        <td>GQ civilian</td>
+    </tr>
+    <tr>
+        <td>gq_mil</td>
+        <td>GQ military</td>
+    </tr>
+    <tr>
+        <td>i1</td>
+        <td>Number of households with income less than $15,000 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i2</td>
+        <td>Number of households with income $15,000-$29,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i3</td>
+        <td>Number of households with income $30,000-$44,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i4</td>
+        <td>Number of households with income $45,000-$59,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i5</td>
+        <td>Number of households with income $60,000-$74,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i6</td>
+        <td>Number of households with income $75,000-$99,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i7</td>
+        <td>Number of households with income $100,000-$124,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i8</td>
+        <td>Number of households with income $125,000-$149,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i9</td>
+        <td>Number of households with income $150,000-$199,999 ($2007)</td>
+    </tr>
+    <tr>
+        <td>i10</td>
+        <td>Number of households with income $200,000 or more ($2007)</td>
+    </tr>
+    <tr>
+        <td>hhs</td>
+        <td>household size</td>
+    </tr>
+    <tr>
+        <td>pop</td>
+        <td>total population</td>
+    </tr>
+    <tr>
+        <td>hhp</td>
+        <td>total household population (exclude gq pop)</td>
+    </tr>
+    <tr>
+        <td>emp_ag</td>
+        <td>Agriculture</td>
+    </tr>
+    <tr>
+        <td>emp_const_non_bldg_prod</td>
+        <td>Construction Non-Building production (including mining)</td>
+    </tr>
+    <tr>
+        <td>emp_const_non_bldg_office</td>
+        <td>Construction Non-Building office support (including mining)</td>
+    </tr>
+    <tr>
+        <td>emp_utilities_prod</td>
+        <td>Utilities production</td>
+    </tr>
+    <tr>
+        <td>emp_utilities_office</td>
+        <td>Utilities office support</td>
+    </tr>
+    <tr>
+        <td>emp_const_bldg_prod</td>
+        <td>Construction of Buildings production</td>
+    </tr>
+    <tr>
+        <td>emp_const_bldg_office</td>
+        <td>Construction of Buildings office support</td>
+    </tr>
+    <tr>
+        <td>emp_mfg_prod</td>
+        <td>Manufacturing production</td>
+    </tr>
+    <tr>
+        <td>emp_mfg_office</td>
+        <td>Manufacturing office support</td>
+    </tr>
+    <tr>
+        <td>emp_whsle_whs</td>
+        <td>Wholesale and Warehousing</td>
+    </tr>
+    <tr>
+        <td>emp_trans</td>
+        <td>Transportation Activity</td>
+    </tr>
+    <tr>
+        <td>emp_retail</td>
+        <td>Retail Activity</td>
+    </tr>
+    <tr>
+        <td>emp_prof_bus_svcs</td>
+        <td>Professional and Business Services</td>
+    </tr>
+    <tr>
+        <td>emp_prof_bus_svcs_bldg_maint</td>
+        <td>Professional and Business Services (Building Maintenance)</td>
+    </tr>
+    <tr>
+        <td>emp_pvt_ed_k12</td>
+        <td>Private Education K-12</td>
+    </tr>
+    <tr>
+        <td>emp_pvt_ed_post_k12_oth</td>
+        <td>Private Education Post-Secondary (Post K-12) and Other</td>
+    </tr>
+    <tr>
+        <td>emp_health</td>
+        <td>Health Services</td>
+    </tr>
+    <tr>
+        <td>emp_personal_svcs_office</td>
+        <td>Personal Services Office Based</td>
+    </tr>
+    <tr>
+        <td>emp_amusement</td>
+        <td>Amusement Services</td>
+    </tr>
+    <tr>
+        <td>emp_hotel</td>
+        <td>Hotels and Motels</td>
+    </tr>
+    <tr>
+        <td>emp_restaurant_bar</td>
+        <td>Restaurants and Bars</td>
+    </tr>
+    <tr>
+        <td>emp_personal_svcs_retail</td>
+        <td>Personal Services Retail Based</td>
+    </tr>
+    <tr>
+        <td>emp_religious</td>
+        <td>Religious Activity</td>
+    </tr>
+    <tr>
+        <td>emp_pvt_hh</td>
+        <td>Private Households</td>
+    </tr>
+    <tr>
+        <td>emp_state_local_gov_ent</td>
+        <td>State and Local Government Enterprises Activity</td>
+    </tr>
+    <tr>
+        <td>emp_fed_non_mil</td>
+        <td>Federal Non-Military Activity</td>
+    </tr>
+    <tr>
+        <td>emp_fed_mil</td>
+        <td>Federal Military Activity</td>
+    </tr>
+    <tr>
+        <td>emp_state_local_gov_blue</td>
+        <td>State and Local Government Non-Education Activity production</td>
+    </tr>
+    <tr>
+        <td>emp_state_local_gov_white</td>
+        <td>State and Local Government Non-Education Activity office support</td>
+    </tr>
+    <tr>
+        <td>emp_public_ed</td>
+        <td>Public Education K-12 and other</td>
+    </tr>
+    <tr>
+        <td>emp_own_occ_dwell_mgmt</td>
+        <td>Owner-Occupied Dwellings Management and Maintenance Activity</td>
+    </tr>
+    <tr>
+        <td>emp_fed_gov_accts</td>
+        <td>Federal Government Accounts</td>
+    </tr>
+    <tr>
+        <td>emp_st_lcl_gov_accts</td>
+        <td>State and Local Government Accounts</td>
+    </tr>
+    <tr>
+        <td>emp_cap_accts</td>
+        <td>Capital Accounts</td>
+    </tr>
+    <tr>
+        <td>emp_total</td>
+        <td>Total employment</td>
+    </tr>
+    <tr>
+        <td>enrollgradekto8</td>
+        <td>Grade School K-8 enrollment</td>
+    </tr>
+    <tr>
+        <td>enrollgrade9to12</td>
+        <td>Grade School 9-12 enrollment</td>
+    </tr>
+    <tr>
+        <td>collegeenroll</td>
+        <td>Major College enrollment</td>
+    </tr>
+    <tr>
+        <td>othercollegeenroll</td>
+        <td>Other College enrollment</td>
+    </tr>
+    <tr>
+        <td>adultschenrl</td>
+        <td>Adult School enrollment</td>
+    </tr>
+    <tr>
+        <td>ech_dist</td>
+        <td>Elementary school district</td>
+    </tr>
+    <tr>
+        <td>hch_dist</td>
+        <td>High school district</td>
+    </tr>
+    <tr>
+        <td>pseudomsa</td>
+        <td>Pseudo MSA</td>
+    </tr>
+    <tr>
+        <td>parkarea</td>
+        <td>Category determining functionality of parking models – <br>
+            parkarea field codes <br> 
+            1: Trips with destinations in this MGRA may choose to park in a different MGRA, parking charges apply (downtown) <br>
+            2: Trips with destinations in parkarea 1 may choose to park in this MGRA, parking charges might apply (quarter mile buffer around downtown) <br>
+            3: Only trips with destinations in this MGRA may park here, parking charges apply (outside downtown paid parking, only show cost no capacity issue) <br>
+        4: Only trips with destinations in this MGRA may park here, parking charges do not apply (outside downtown, free parking)</td>
+    </tr>
+    <tr>
+        <td>hstallsoth</td>
+        <td>Number of stalls allowing hourly parking for trips with destinations in other MGRAs</td>
+    </tr>
+    <tr>
+        <td>hstallssam</td>
+        <td>Number of stalls allowing hourly parking for trips with destinations in the same MGRA</td>
+    </tr>
+    <tr>
+        <td>hparkcost</td>
+        <td>Average cost of parking for one hour in hourly stalls in this MGRA, dollars</td>
+    </tr>
+    <tr>
+        <td>numfreehrs</td>
+        <td>Number of hours of free parking allowed before parking charges begin in hourly stalls</td>
+    </tr>
+    <tr>
+        <td>dstallsoth</td>
+        <td>Stalls allowing daily parking for trips with destinations in other MGRAs</td>
+    </tr>
+    <tr>
+        <td>dstallssam</td>
+        <td>Stalls allowing daily parking for trips with destinations in the same MGRA</td>
+    </tr>
+    <tr>
+        <td>dparkcost</td>
+        <td>Average cost of parking for one day in daily stalls, dollars</td>
+    </tr>
+    <tr>
+        <td>mstallsoth</td>
+        <td>Stalls allowing monthly parking for trips with destinations in other MGRAs</td>
+    </tr>
+    <tr>
+        <td>mstallssam</td>
+        <td>Stalls allowing monthly parking for trips with destinations in the same MGRA</td>
+    </tr>
+    <tr>
+        <td>mparkcost</td>
+        <td>Average cost of parking for one day in monthly stalls, amortized over 22 workdays, dollars</td>
+    </tr>
+    <tr>
+        <td>zip09</td>
+        <td>2009 Zip Code</td>
+    </tr>
+    <tr>
+        <td>parkactive</td>
+        <td>Acres of Active Park</td>
+    </tr>
+    <tr>
+        <td>openspaceparkpreserve</td>
+        <td>Acres of Open Park or Preserve </td>
+    </tr>
+    <tr>
+        <td>beachactive</td>
+        <td>Acres of Active Beach</td>
+    </tr>
+    <tr>
+        <td>hotelroomtotal</td>
+        <td>Total number of hotel rooms</td>
+    </tr>
+    <tr>
+        <td>truckregiontype</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>district27</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>milestocoast</td>
+        <td>Distance (miles) to the nearest coast</td>
+    </tr>
+    <tr>
+        <td>acres</td>
+        <td>Total acres in the mgra (used in CTM)</td>
+    </tr>
+    <tr>
+        <td>effective_acres</td>
+        <td>Effective acres in the mgra (used in CTM)</td>
+    </tr>
+    <tr>
+        <td>land_acres</td>
+        <td>Acres of land in the mgra (used in CTM)</td>
+    </tr>
+    <tr>
+        <td>MicroAccessTime</td>
+        <td>Micro-mobility access time (mins)</td>
+    </tr>
+    <tr>
+        <td>remoteAVParking</td>
+        <td>
+            Remote AV parking available at MGRA:<br>
+            0 = Not available<br>
+            1 = Available
+        </td>
+    </tr>
+    <tr>
+        <td>refueling_stations</td>
+        <td>Number of refueling stations at MGRA</td>
+    </tr>
+    <tr>
+        <td>totint</td>
+        <td>Total intersections</td>
+    </tr>
+    <tr>
+        <td>duden</td>
+        <td>Dwelling unit density</td>
+    </tr>
+    <tr>
+        <td>empden</td>
+        <td>Employment density</td>
+    </tr>
+    <tr>
+        <td>popden</td>
+        <td>Population density</td>
+    </tr>
+    <tr>
+        <td>retempden</td>
+        <td>Retail employment density</td>
+    </tr>
+    <tr>
+        <td>totintbin</td>
+        <td>Total intersection bin</td>
+    </tr>
+    <tr>
+        <td>empdenbin</td>
+        <td>Employment density bin</td>
+    </tr>
+    <tr>
+        <td>dudenbin</td>
+        <td>Dwelling unit density bin</td>
+    </tr>
+    <tr>
+        <td>PopEmpDenPerMi</td>
+        <td>Population and employment density per mile</td>
+    </tr>
+</table>
+
 <a id="999"></a>
 ### On and Off Transit File - `TRANSIT_ONOFF.CSV`
 
@@ -3113,7 +3540,7 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 </table>
 
-<a id="133"></a>
+<a id="99999"></a>
 ### Transit Stops File - `TRSTOP.CSV`
 
 <table>
