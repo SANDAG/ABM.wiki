@@ -616,7 +616,7 @@ The table below contains descriptions of report files (under the **report** dire
 </table>
 
 <a id="119"></a>
-### Visitor Trips File - `VISITORTRIPS.CSV`
+### Commercial Vehicle Model Trip List - `commercialVehicleTrips.CSV`
 
 <table>
 	<tr>
@@ -624,128 +624,108 @@ The table below contains descriptions of report files (under the **report** dire
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>...</td>
-		<td>Refer to the <a href="output-files#visitor-trip-data">Visitor Trip Data</a> Table</td>
+		<td>tripID</td>
+		<td>unique identifier of trip</td>
 	</tr>
 	<tr>
-		<td>AUTO_IVT</td>
-		<td>Auto in-vehicle time (minutes)</td>
+		<td>tourID</td>
+		<td>unique identifier of tour</td>
 	</tr>
 	<tr>
-		<td>AUTO_AOC</td>
-		<td>Auto operating cost (dollars)</td>
+		<td>stopID</td>
+		<td>unique identifier of stop within tour</td>
 	</tr>
 	<tr>
-		<td>AUTO_STD</td>
-		<td>Standard deviation of travel time (minutes)</td>
+		<td>tripPurposeOrigin</td>
+		<td>trip origin purpose</td>
 	</tr>
 	<tr>
-		<td>AUTO_TOLL</td>
-		<td>Auto toll (cents). Aavailable if the trip is toll-eligible and a toll facility is in the path.</td>
+		<td>tripPurposeDestination</td>
+		<td>trip destination purpose</td>
 	</tr>
 	<tr>
-		<td>TRAN_IVT</td>
-		<td>Transit in-vehicle time (minutes)</td>
+		<td>departTimeAbmHalfHour</td>
+		<td>trip departure time ABM half hour period</td>
 	</tr>
 	<tr>
-		<td>TRAN_WAIT</td>
-		<td>Total transit wait time (minutes)</td>
+		<td>arriveTimeAbmHalfHour</td>
+		<td>trip arrival time ABM half hour period</td>
 	</tr>
 	<tr>
-		<td>TRAN_WALK</td>
-		<td>Total transit walk time (minutes)</td>
+		<td>departTimeFiveTod</td>
+		<td>trip departure time ABM five time of day period</td>
 	</tr>
 	<tr>
-		<td>TRAN_FARE</td>
-		<td>Total transit fare (dollars)</td>
+		<td>arriveTimeFiveTod</td>
+		<td>trip arrival time ABM five time of day period</td>
 	</tr>
 	<tr>
-		<td>TRAN_ACCDIST</td>
-		<td>Transit access distance (miles)</td>
+		<td>stopDuration</td>
+		<td>time (minutes) spent at destination</td>
 	</tr>
 	<tr>
-		<td>TRAN_EGRDIST</td>
-		<td>Transit egrees distance (miles)</td>
+		<td>originTAZ</td>
+		<td>trip origin TAZ</td>
 	</tr>
 	<tr>
-		<td>TRAN_AUXTIME</td>
-		<td>Transit auxiliary time (minutes)</td>
+		<td>destinationTAZ</td>
+		<td>trip destination TAZ</td>
 	</tr>
 	<tr>
-		<td>TRAN_ACCTIME</td>
-		<td>Transit access time (minutes)</td>
+		<td>parkingTAZ</td>
+		<td>trip parking TAZ, if applicable</td>
 	</tr>
 	<tr>
-		<td>TRAN_EGRTIME</td>
-		<td>Transit egress time (minutes)</td>
+		<td>tripMode</td>
+		<td>trip mode</td>
 	</tr>
 	<tr>
-		<td>TRAN_TRANSFERS</td>
-		<td>Transit transfers</td>
+		<td>valueOfTimeCategory</td>
+		<td>trip value of time category</td>
 	</tr>
 	<tr>
-		<td>WALK_TIME</td>
-		<td>Walk mode time from origin to destination (minutes)</td>
+		<td>transponderAvailable</td>
+		<td>boolean indicator of toll transponder availability on trip</td>
 	</tr>
 	<tr>
-		<td>BIKE_TIME</td>
-		<td>Trip bicycle time (minutes)</td>
+		<td>avUsed</td>
+		<td>boolean indicator of autonomous vehicle usage on trip</td>
 	</tr>
 	<tr>
-		<td>TRIP_DIST</td>
-		<td>Auto distance (miles) – not sure see the spreadsheet</td>
+		<td>weightTrip</td>
+		<td>weight of record to use for trip metrics</td>
 	</tr>
 	<tr>
-		<td>TRIP_PURPOSE_NAME</td>
-		<td>Trip purpose name</td>
+		<td>weightPersonTrip</td>
+		<td>weight of record to use for person trip metrics</td>
 	</tr>
 	<tr>
-		<td>TRIP_MODE_NAME</td>
-		<td>Trip mode name</td>
+		<td>timeDrive</td>
+		<td>time (minutes) travelled using auto mode(s) on trip (excluding transit access/egress), if applicable</td>
 	</tr>
 	<tr>
-		<td>RECID</td>
-		<td></td>
+		<td>distanceDrive</td>
+		<td>distance (miles) travelled using auto mode(s) on trip (excluding transit access/egress), if applicable</td>
 	</tr>
 	<tr>
-		<td>TRIP_BOARD_TAZ</td>
-		<td>Trip boarding zone id</td>
+		<td>costTollDrive</td>
+		<td>cost ($) spent on auto mode(s) tolls on trip (excluding transit access/egress), if applicable</td>
 	</tr>
 	<tr>
-		<td>TRIP_ALIGHT_TAZ</td>
-		<td>Trip alighting zone id</td>
+		<td>costOperatingDrive</td>
+		<td>cost ($) spent on auto mode(s) operation (gas/maintenance/fees) on trip, if applicable</td>
 	</tr>
 	<tr>
-		<td>LOC_IVT</td>
-		<td>Local bus in-vehicle time (minutes)</td>
+		<td>timeTotal</td>
+		<td>time (minutes) travelled on trip</td>
 	</tr>
 	<tr>
-		<td>EXP_IVT</td>
-		<td>Express bus in-vehicle time (minutes)</td>
+		<td>distanceTotal</td>
+		<td>distance (miles) travelled on trip</td>
 	</tr>
 	<tr>
-		<td>BRT_IVT</td>
-		<td>BRT in-vehicle time (minutes)</td>
-	</tr>
-	<tr>
-		<td>LRT_IVT</td>
-		<td>Light rail in-vehicle time (minutes)</td>
-	</tr>
-	<tr>
-		<td>CR_IVT</td>
-		<td>Commuter rail in-vehicle time (minutes)</td>
-	</tr>
-	<tr>
-		<td>TRAN_DIST</td>
-		<td>Transit distance (miles)</td>
-	</tr>
-	<tr>
-		<td>PARK_WALK_TIME</td>
-		<td>Walk time to/from parking (minutes)</td>
-	</tr>
-	<tr>
-		<td>PARK_WALK_DIST</td>
-		<td>Walk distance to/from parking (miles)</td>
+		<td>costTotal</td>
+		<td>cost ($) of trip</td>
 	</tr>
 </table>
 
