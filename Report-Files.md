@@ -9,7 +9,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#121">Cross-Border Model Trip List</a>
 * <a href="#122">External-External Model Trip List</a>
 * <a href="#123">External-Internal Model Trip List</a>
-* <a href="#124">External-External Model Trips</a>
+* <a href="#124">Synthetic Households</a>
 * <a href="#125">Truck Trips</a>
 * <a href="#126">Commercial Vehicle Model Trips</a>
 * <a href="#127">TAZ to TAP File</a>
@@ -1230,7 +1230,7 @@ The table below contains descriptions of report files (under the **report** dire
 </table>
 
 <a id="124"></a>
-### External-External Model Trips - `EETRIP.CSV`
+### Synthetic Households - `households.csv`
 
 <table>
 	<tr>
@@ -1238,53 +1238,61 @@ The table below contains descriptions of report files (under the **report** dire
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>OTAZ</td>
-		<td>Origin TAZ</td>
+		<td>hhID</td>
+		<td>unique identifier of household</td>
 	</tr>
 	<tr>
-		<td>DTAZ</td>
-		<td>Destination TAZ</td>
+		<td>autos</td>
+		<td>number of autos owned</td>
 	</tr>
 	<tr>
-		<td>TOD</td>
-		<td>
-			Time of day:<br>
-			EA = Early AM<br>
-			AM = AM Peak<br>
-			MD = Mid-day<br>
-			PM = PM Peak<br>
-			EV = Evening/Late Night
-		</td>
+		<td>autosHumanVehicles</td>
+		<td>number of person operated autos owned</td>
 	</tr>
 	<tr>
-		<td>MODE</td>
-		<td>
-			Mode:<br>
-			DA = Drive Alone<br>
-			S2 = Shared Ride 2<br>
-			S3 = Shared 3+
-		</td>
+		<td>autosAutonomousVehicles</td>
+		<td>number of autonomous driving autos owned</td>
 	</tr>
 	<tr>
-		<td>TRIPS</td>
-		<td>Number of trips</td>
+		<td>transponderAvailable</td>
+		<td>boolean indicator of toll transponder ownership</td>
 	</tr>
 	<tr>
-		<td>TIME</td>
-		<td>Travel time (minutes)</td>
+		<td>homeMGRA</td>
+		<td>household location MGRA</td>
 	</tr>
 	<tr>
-		<td>DIST</td>
-		<td>Travel distance (miles)</td>
+		<td>homeTAZ</td>
+		<td>household location TAZ</td>
 	</tr>
 	<tr>
-		<td>AOC</td>
-		<td>Auto operating cost</td>
+		<td>hhIncomeCategory</td>
+		<td>household income category</td>
 	</tr>
 	<tr>
-		<td>TOLLCOST</td>
-		<td>Toll cost (cents?)</td>
+		<td>hhIncome</td>
+		<td>household income ($)</td>
 	</tr>
+	<tr>
+		<td>hhWorkers</td>
+		<td>number of workers in household</td>
+	</tr>
+	<tr>
+		<td>hhPersons</td>
+		<td>number of persons in household</td>
+	</tr>
+	<tr>
+		<td>buildingCategory</td>
+		<td>household building category</td>
+	</tr>
+	<tr>
+		<td>unitType</td>
+		<td>household unit type</td>
+	</tr>
+    	<tr>
+        	<td>poverty</td>
+        	<td>percentage value where value &lt;= 2 (200% of the <a href="https://aspe.hhs.gov/2020-poverty-guidelines">Federal Poverty Level</a>) indicates household is classified under poverty</td>
+    	</tr>
 </table>
 
 <a id="125"></a>
