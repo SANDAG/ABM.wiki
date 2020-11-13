@@ -10,7 +10,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#122">External-External Model Trip List</a>
 * <a href="#123">External-Internal Model Trip List</a>
 * <a href="#124">Synthetic Households</a>
-* <a href="#125">Truck Trips</a>
+* <a href="#125">Loaded Highway Network Shape File</a>
 * <a href="#126">Commercial Vehicle Model Trips</a>
 * <a href="#127">TAZ to TAP File</a>
 * <a href="#128">Highway Network</a>
@@ -1296,7 +1296,7 @@ The table below contains descriptions of report files (under the **report** dire
 </table>
 
 <a id="125"></a>
-### Truck Trips - `TRUCKTRIP.CSV`
+### Loaded Highway Network Shape File - `hwyLoad.shp`
 
 <table>
 	<tr>
@@ -1304,52 +1304,360 @@ The table below contains descriptions of report files (under the **report** dire
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>OTAZ</td>
-		<td>Origin TAZ</td>
+		<td>hwycovid</td>
+		<td>unique identifier of highway link</td>
 	</tr>
 	<tr>
-		<td>DTAZ</td>
-		<td>Destination TAZ</td>
+		<td>link_name</td>
+		<td>link name</td>
 	</tr>
 	<tr>
-		<td>TOD</td>
-		<td>
-			Tiime of day:<br>
-			EA = Early AM<br>
-			AM = AM Peak<br>
-			MD = Mid-day<br>
-			PM = PM Peak<br>
-			EV = Evening/Late Night
-		</td>
+		<td>len_mile</td>
+		<td>link length (miles)</td>
 	</tr>
 	<tr>
-		<td>MODE</td>
-		<td>
-			Mode:<br>
-			lhdt = Light-heavy truck<br>
-			mhdt = Medium-heavy truck<br>
-			hhdt = Heavy-heavy truck
-		</td>
+		<td>count_jur</td>
+		<td>count jurisdiction code</td>
 	</tr>
 	<tr>
-		<td>TRIPS</td>
-		<td>Number of trips</td>
+		<td>count_stat</td>
+		<td>count station number</td>
 	</tr>
 	<tr>
-		<td>TIME</td>
-		<td>Travel time (minutes)</td>
+		<td>count_loc</td>
+		<td>count location code</td>
 	</tr>
 	<tr>
-		<td>DIST</td>
-		<td>Travel distance (miles)</td>
+		<td>ifc</td>
+		<td>initial functional class</td>
 	</tr>
 	<tr>
-		<td>AOC</td>
-		<td>Auto operating cost</td>
+		<td>ifc_desc</td>
+		<td>initial functional class description</td>
 	</tr>
 	<tr>
-		<td>TOLLCOST</td>
-		<td>Toll cost (cents?)</td>
+		<td>ihov</td>
+		<td>link operation type</td>
+	</tr>
+	<tr>
+		<td>itruck</td>
+		<td>truck restriction code</td>
+	</tr>
+	<tr>
+		<td>post_speed</td>
+		<td>posted speed limit</td>
+	</tr>
+	<tr>
+		<td>iway</td>
+		<td>one or two way operations</td>
+	</tr>
+	<tr>
+		<td>imed</td>
+		<td>median type</td>
+	</tr>
+	<tr>
+		<td>from_node</td>
+		<td>A node number</td>
+	</tr>
+	<tr>
+		<td>from_nm</td>
+		<td>cross street name at from end of link</td>
+	</tr>
+	<tr>
+		<td>to_node</td>
+		<td>B node number</td>
+	</tr>
+	<tr>
+		<td>to_nm</td>
+		<td>cross street name at to end of link</td>
+	</tr>
+	<tr>
+		<td>total_flow</td>
+		<td>total vehicle flow</td>
+	</tr>
+	<tr>
+		<td>abTotFlow</td>
+		<td>AB directional vehicle flow</td>
+	</tr>
+	<tr>
+		<td>baTotFlow</td>
+		<td>BA directional vehicle flow</td>
+	</tr>
+	<tr>
+		<td>ab_vmt</td>
+		<td>AB directional vehicle miles travelled</td>
+	</tr>
+	<tr>
+		<td>ba_vmt</td>
+		<td>BA directional vehicle miles travelled</td>
+	</tr>
+	<tr>
+		<td>vmt</td>
+		<td>total vehicle miles travelled</td>
+	</tr>
+	<tr>
+		<td>ab_vht</td>
+		<td>AB directional vehicle hours travelled</td>
+	</tr>
+	<tr>
+		<td>ba_vht</td>
+		<td>BA directional vehicle hours travlled</td>
+	</tr>
+	<tr>
+		<td>vht</td>
+		<td>total vehicle hours travelled</td>
+	</tr>
+	<tr>
+		<td>ab_ea_flow</td>
+		<td>AB directional vehicle flow for ABM early am time period</td>
+	</tr>
+	<tr>
+		<td>ba_ea_flow</td>
+		<td>BA directional vehicle flow for ABM early am time period</td>
+	</tr>
+	<tr>
+		<td>ab_am_flow</td>
+		<td>AB directional vehicle flow for ABM am peak time period</td>
+	</tr>
+	<tr>
+		<td>ba_am_flow</td>
+		<td>BA directional vehicle flow for ABM am peak time period</td>
+	</tr>
+	<tr>
+		<td>ab_md_flow</td>
+		<td>AB directional vehicle flow for ABM midday time period</td>
+	</tr>
+	<tr>
+		<td>ba_md_flow</td>
+		<td>BA directional vehicle flow for ABM midday time period</td>
+	</tr>
+	<tr>
+		<td>ab_pm_flow</td>
+		<td>AB directional vehicle flow for ABM pm peak time period</td>
+	</tr>
+	<tr>
+		<td>ba_pm_flow</td>
+		<td>BA directional vehicle flow for ABM pm peak time period</td>
+	</tr>
+	<tr>
+		<td>ab_ev_flow</td>
+		<td>AB directional vehicle flow for ABM evening time period</td>
+	</tr>
+	<tr>
+		<td>ba_ev_flow</td>
+		<td>BA directional vehicle flow for ABM evening time period</td>
+	</tr>
+	<tr>
+		<td>abAutoFlow</td>
+		<td>AB directional vehicle flow for autos (sov, sr2, sr3)</td>
+	</tr>
+	<tr>
+		<td>baAutoFlow</td>
+		<td>BA directional vehicle flow for autos (sov, sr2, sr3)</td>
+	</tr>
+	<tr>
+		<td>abSovFlow</td>
+		<td>AB directional vehicle flow for single occupancy vehicles</td>
+	</tr>
+	<tr>
+		<td>baSovFlow</td>
+		<td>BA directional vehicle flow for single occupancy vehicles</td>
+	</tr>
+	<tr>
+		<td>abHov2Flow</td>
+		<td>AB directional vehicle flow for high occupancy (2 persons) vehicles</td>
+	</tr>
+	<tr>
+		<td>baHov2Flow</td>
+		<td>BA directional vehicle flow for high occupancy (2 persons) vehicles</td>
+	</tr>
+	<tr>
+		<td>abHov3Flow</td>
+		<td>AB directional vehicle flow for high occupancy (3+ persons) vehicles</td>
+	</tr>
+	<tr>
+		<td>baHov3Flow</td>
+		<td>BA directional vehicle flow for high occupancy (3+ persons) vehicles</td>
+	</tr>
+	<tr>
+		<td>abTrucFlow</td>
+		<td>AB directional vehicle flow for trucks</td>
+	</tr>
+	<tr>
+		<td>baTrucFlow</td>
+		<td>BA directional vehicle flow for trucks</td>
+	</tr>
+	<tr>
+		<td>abBusFlow</td>
+		<td>AB directional vehicle flow for preloaded bus</td>
+	</tr>
+	<tr>
+		<td>baBusFlow</td>
+		<td>BA directional vehicle flow for preloaded bus</td>
+	</tr>
+	<tr>
+		<td>ab_ea_mph</td>
+		<td>AB directional loaded speed (miles/hour) for ABM early am time period</td>
+	</tr>
+	<tr>
+		<td>ba_ea_mph</td>
+		<td>BA directional loaded speed (miles/hour) for ABM early am time period</td>
+	</tr>
+	<tr>
+		<td>ab_am_mph</td>
+		<td>AB directional loaded speed (miles/hour) for ABM am peak time period</td>
+	</tr>
+	<tr>
+		<td>ba_am_mph</td>
+		<td>BA directional loaded speed (miles/hour) for ABM am peak time period</td>
+	</tr>
+	<tr>
+		<td>ab_md_mph</td>
+		<td>AB directional loaded speed (miles/hour) for ABM midday time period</td>
+	</tr>
+	<tr>
+		<td>ba_md_mph</td>
+		<td>BA directional loaded speed (miles/hour) for ABM midday time period</td>
+	</tr>
+	<tr>
+		<td>ab_pm_mph</td>
+		<td>AB directional loaded speed (miles/hour) for ABM pm peak time period</td>
+	</tr>
+	<tr>
+		<td>ba_pm_mph</td>
+		<td>BA directional loaded speed (miles/hour) for ABM pm peak time period</td>
+	</tr>
+	<tr>
+		<td>ab_ev_mph</td>
+		<td>AB directional loaded speed (miles/hour) for ABM evening time period</td>
+	</tr>
+	<tr>
+		<td>ba_ev_mph</td>
+		<td>BA directional loaded speed (miles/hour) for ABM evening time period</td>
+	</tr>
+	<tr>
+		<td>ab_ea_min</td>
+		<td>AB directional loaded travel time (minutes) for ABM early am time period</td>
+	</tr>
+	<tr>
+		<td>ba_ea_min</td>
+		<td>BA directional loaded travel time (minutes) for ABM early am time period</td>
+	</tr>
+	<tr>
+		<td>ab_am_min</td>
+		<td>AB directional loaded travel time (minutes) for ABM am peak time period</td>
+	</tr>
+	<tr>
+		<td>ba_am_min</td>
+		<td>BA directional loaded travel time (minutes) for ABM am peak time period</td>
+	</tr>
+	<tr>
+		<td>ab_md_min</td>
+		<td>AB directional loaded travel time (minutes) for ABM midday time period</td>
+	</tr>
+	<tr>
+		<td>ba_md_min</td>
+		<td>BA directional loaded travel time (minutes) for ABM midday time period</td>
+	</tr>
+	<tr>
+		<td>ab_pm_min</td>
+		<td>AB directional loaded travel time (minutes) for ABM pm peak time period</td>
+	</tr>
+	<tr>
+		<td>ba_pm_min</td>
+		<td>BA directional loaded travel time (minutes) for ABM pm peak time period</td>
+	</tr>
+	<tr>
+		<td>ab_ev_min</td>
+		<td>AB directional loaded travel time (minutes) for ABM evening time period</td>
+	</tr>
+	<tr>
+		<td>ba_ev_min</td>
+		<td>BA directional loaded travel time (minutes) for ABM evening time period</td>
+	</tr>
+	<tr>
+		<td>ab_ea_lane</td>
+		<td>AB directional lanes for ABM early am time period</td>
+	</tr>
+	<tr>
+		<td>ba_ea_lane</td>
+		<td>BA directional lanes for ABM early am time period</td>
+	</tr>
+	<tr>
+		<td>ab_am_lane</td>
+		<td>AB directional lanes for ABM am peak time period</td>
+	</tr>
+	<tr>
+		<td>ba_am_lane</td>
+		<td>BA directional lanes for ABM am peak time period</td>
+	</tr>
+	<tr>
+		<td>ab_md_lane</td>
+		<td>AB directional lanes for ABM midday time period</td>
+	</tr>
+	<tr>
+		<td>ba_md_lane</td>
+		<td>BA directional lanes for ABM midday time period</td>
+	</tr>
+	<tr>
+		<td>ab_pm_lane</td>
+		<td>AB directional lanes for ABM pm peak time period</td>
+	</tr>
+	<tr>
+		<td>ba_pm_lane</td>
+		<td>BA directional lanes for ABM pm peak time period</td>
+	</tr>
+	<tr>
+		<td>ab_ev_lane</td>
+		<td>AB directional lanes for ABM evening time period</td>
+	</tr>
+	<tr>
+		<td>ba_ev_lane</td>
+		<td>BA directional lanes for ABM evening time period</td>
+	</tr>
+	<tr>
+		<td>ab_ea_voc</td>
+		<td>AB directional volume to capacity for ABM early am time period</td>
+	</tr>
+	<tr>
+		<td>ba_ea_voc</td>
+		<td>BA directional volume to capacity for ABM early am time period</td>
+	</tr>
+	<tr>
+		<td>ab_am_voc</td>
+		<td>AB directional volume to capacity for ABM am peak time period</td>
+	</tr>
+	<tr>
+		<td>ba_am_voc</td>
+		<td>BA directional volume to capacity for ABM am peak time period</td>
+	</tr>
+	<tr>
+		<td>ab_md_voc</td>
+		<td>AB directional volume to capacity for ABM midday time period</td>
+	</tr>
+	<tr>
+		<td>ba_md_voc</td>
+		<td>BA directional volume to capacity for ABM midday time period</td>
+	</tr>
+	<tr>
+		<td>ab_pm_voc</td>
+		<td>AB directional volume to capacity for ABM pm peak time period</td>
+	</tr>
+	<tr>
+		<td>ba_pm_voc</td>
+		<td>BA directional volume to capacity for ABM pm peak time period</td>
+	</tr>
+	<tr>
+		<td>ab_ev_voc</td>
+		<td>AB directional volume to capacity for ABM evening time period</td>
+	</tr>
+	<tr>
+		<td>ba_ev_voc</td>
+		<td>BA directional volume to capacity for ABM evening time period</td>
+	</tr>
+	<tr>
+		<td>geometry</td>
+		<td>linestring geometry of highway link</td>
 	</tr>
 </table>
 
