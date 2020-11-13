@@ -16,7 +16,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#128">Individual Model Trip List</a>
 * <a href="#129">Internal-External Model Tour List</a>
 * <a href="#130">Internal-External Model Trip List</a>
-* <a href="#131">Transit Flow Table</a>
+* <a href="#131">Joint Model Tour List</a>
 * <a href="#132">Aggregated Flow Table</a>
 * <a href="#133">Transit Stops File</a>
 * <a href="#134">Transit Route File</a>
@@ -2559,6 +2559,72 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 </table>
 
+<a id="131"></a>
+### Joint Model Tour List - `jointTours.csv`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>tourID</td>
+		<td>unique identifier of tour</td>
+	</tr>
+	<tr>
+		<td>hhID</td>
+		<td>unique identifier of household</td>
+	</tr>
+	<tr>
+		<td>tourParticipants<td>
+		<td>space seperated list of unique identifiers of persons within household on tour</td>
+	</tr>
+	<tr>
+		<td>tourCategory</td>
+		<td>tour category</td>
+	</tr>
+	<tr>
+		<td>tourPurpose</td>
+		<td>tour purpose</td>
+	</tr>
+	<tr>
+		<td>departTimeAbmHalfHour</td>
+		<td>trip departure time ABM half hour period</td>
+	</tr>
+	<tr>
+		<td>arriveTimeAbmHalfHour</td>
+		<td>trip arrival time ABM half hour period</td>
+	</tr>
+	<tr>
+		<td>departTimeFiveTod</td>
+		<td>trip departure time ABM five time of day period</td>
+	</tr>
+	<tr>
+		<td>arriveTimeFiveTod</td>
+		<td>trip arrival time ABM five time of day period</td>
+	</tr>
+	<tr>
+		<td>originMGRA</td>
+		<td>trip origin MGRA</td>
+	</tr>
+	<tr>
+		<td>destinationMGRA</td>
+		<td>trip destination MGRA</td>
+	</tr>
+	<tr>
+		<td>originTAZ</td>
+		<td>trip origin TAZ</td>
+	</tr>
+	<tr>
+		<td>destinationTAZ</td>
+		<td>trip destination TAZ</td>
+	</tr>
+	<tr>
+		<td>tourMode</td>
+		<td>tour mode</td>
+	</tr>
+</table>
+
 <a id="999"></a>
 ### On and Off Transit File - `TRANSIT_ONOFF.CSV`
 
@@ -2621,7 +2687,7 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 </table>
 
-<a id="131"></a>
+<a id="9999"></a>
 ### Transit Flow Table - `TRANSIT_FLOW.CSV`
 
 <table>
