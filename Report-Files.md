@@ -14,7 +14,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#126">Loaded Highway Network by ABM Five Time of Day</a>
 * <a href="#127">Individual Model Tour List</a>
 * <a href="#128">Individual Model Trip List</a>
-* <a href="#129">Highway Flow File by Time Period</a>
+* <a href="#129">Internal-External Model Tour List</a>
 * <a href="#130">On and Off Transit File</a>
 * <a href="#131">Transit Flow Table</a>
 * <a href="#132">Aggregated Flow Table</a>
@@ -2236,229 +2236,56 @@ The table below contains descriptions of report files (under the **report** dire
 </table>
 
 <a id="129"></a>
-### Highway Flow File by Time Period - `HWYLOAD_<<TIME PERIOD>>.CSV`
-*where TIME PERIOD = EA, AM, MD, PM, EV*
+### Internal-External Model Tour List - `internalExternalTours.csv`
 
 <table>
 	<tr>
-		<th>Column Name</th>
+		<th>Field</th>
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>ID1</td>
-		<td>Unique link ID</td>
+		<td>tourID</td>
+		<td>unique identifier of tour</td>
 	</tr>
 	<tr>
-		<td>AB_Flow_PCE</td>
-		<td>A-B Direction Flow Passenger Car Equivalents</td>
+		<td>personID</td>
+		<td>unique identifier of person</td>
 	</tr>
 	<tr>
-		<td>BA_Flow_PCE</td>
-		<td>B-A Direction Flow Passenger Car Equivalents</td>
+		<td>departTimeAbmHalfHour</td>
+		<td>trip departure time ABM half hour period</td>
 	</tr>
 	<tr>
-		<td>Tot_Flow_PCE</td>
-		<td>Total Flow Passenger Car Equivalents</td>
+		<td>arriveTimeAbmHalfHour</td>
+		<td>trip arrival time ABM half hour period</td>
 	</tr>
 	<tr>
-		<td>AB_Time</td>
-		<td>A-B Direction Loaded Travel Time</td>
+		<td>departTimeFiveTod</td>
+		<td>trip departure time ABM five time of day period</td>
 	</tr>
 	<tr>
-		<td>BA_Time</td>
-		<td>B-A Direction Loaded Travel Time</td>
+		<td>arriveTimeFiveTod</td>
+		<td>trip arrival time ABM five time of day period</td>
 	</tr>
 	<tr>
-		<td>Max_Time</td>
-		<td>Max Time of both directions</td>
+		<td>originMGRA</td>
+		<td>trip origin MGRA</td>
 	</tr>
 	<tr>
-		<td>AB_VOC</td>
-		<td>A-B Direction Volume to Capacity</td>
+		<td>destinationMGRA</td>
+		<td>trip destination MGRA</td>
 	</tr>
 	<tr>
-		<td>BA_VOC</td>
-		<td>B-A Direction Volume to Capacity</td>
+		<td>originTAZ</td>
+		<td>trip origin TAZ</td>
 	</tr>
 	<tr>
-		<td>Max_VOC</td>
-		<td>Max VOC of both direction</td>
+		<td>destinationTAZ</td>
+		<td>trip destination TAZ</td>
 	</tr>
 	<tr>
-		<td>AB_V_Dist_T</td>
-		<td>A-B Direction Vehicle miles of Travel</td>
-	</tr>
-	<tr>
-		<td>BA_V_Dist_T</td>
-		<td>B-A Direction Vehicle miles of Travel</td>
-	</tr>
-	<tr>
-		<td>AB_VHT</td>
-		<td>A-B Direction Vehicle hours of Travel</td>
-	</tr>
-	<tr>
-		<td>BA_VHT</td>
-		<td>B-A Direction Vehicle hours of Travel</td>
-	</tr>
-	<tr>
-		<td>AB_Speed</td>
-		<td>A-B Direction Loaded Speed</td>
-	</tr>
-	<tr>
-		<td>BA_Speed</td>
-		<td>B-A Direction Loaded Speed</td>
-	</tr>
-	<tr>
-		<td>AB_VDF</td>
-		<td>A-B Direction Volume delay function</td>
-	</tr>
-	<tr>
-		<td>BA_VDF</td>
-		<td>B-A Direction Volume delay function</td>
-	</tr>
-	<tr>
-		<td>AB_MSA_Flow</td>
-		<td>A-B Direction Average of iterations Flow</td>
-	</tr>
-	<tr>
-		<td>BA_MSA_Flow</td>
-		<td>B-A Direction Average of iterations Flow</td>
-	</tr>
-	<tr>
-		<td>AB_MSA_Time</td>
-		<td>A-B Direction Average of iterations Loaded Travel time</td>
-	</tr>
-	<tr>
-		<td>BA_MSA_Time</td>
-		<td>B-A Direction Average of iterations Loaded Travel time</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_SOV_NTPL</td>
-		<td>A-B Direction Flow for Drive Alone Non-Transponder Low VOT</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_SOV_NTPL</td>
-		<td>B-A Direction Flow for Drive Alone Non-Transponder Low VOT</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_SOV_TPL</td>
-		<td>A-B Direction Flow for Drive Alone Transponder Low VOT</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_SOV_TPL</td>
-		<td>B-A Direction Flow for Drive Alone Transponder Low VOT</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_SR2L</td>
-		<td>A-B Direction Flow for Shared Ride 2 Low VOT</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_SR2L</td>
-		<td>B-A Direction Flow for Shared Ride 2 Low VOT</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_SR3L</td>
-		<td>A-B Direction Flow for Shared Ride 3 Low VOT</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_SR3L</td>
-		<td>B-A Direction Flow for Shared Ride 3 Low VOT</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_SOV_NTPM</td>
-		<td>A-B Direction Flow for Drive Alone Non-Transponder Medium VOT</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_SOV_NTPM</td>
-		<td>B-A Direction Flow for Drive Alone Non-Transponder Medium VOT</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_SOV_TPM</td>
-		<td>A-B Direction Flow for Drive Alone Transponder Medium VOT</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_SOV_TPM</td>
-		<td>B-A Direction Flow for Drive Alone Transponder Medium VOT</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_SR2M</td>
-		<td>A-B Direction Flow for Shared Ride 2 Medium VOT</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_SR2M</td>
-		<td>B-A Direction Flow for Shared Ride 2 Medium VOT</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_SR3M</td>
-		<td>A-B Direction Flow for Shared Ride 3 Medium VOT</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_SR3M</td>
-		<td>B-A Direction Flow for Shared Ride 3 Medium VOT</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_SOV_NTPH</td>
-		<td>A-B Direction Flow for Drive Alone Non-Transponder High VOT</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_SOV_NTPH</td>
-		<td>B-A Direction Flow for Drive Alone Non-Transponder High VOT</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_SOV_TPH</td>
-		<td>A-B Direction Flow for Drive Alone Transponder High VOT</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_SOV_TPH</td>
-		<td>B-A Direction Flow for Drive Alone Transponder High VOT</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_SR2H</td>
-		<td>A-B Direction Flow for Shared Ride 2 High VOT</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_SR2H</td>
-		<td>B-A Direction Flow for Shared Ride 2 High VOT</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_SR3H</td>
-		<td>A-B Direction Flow for Shared Ride 3 High VOT</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_SR3H</td>
-		<td>B-A Direction Flow for Shared Ride 3 High VOT</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_lhd</td>
-		<td>A-B Direction Flow for Light Heavy Duty</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_lhd</td>
-		<td>B-A Direction Flow for Light Heavy Duty</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_mhd</td>
-		<td>A-B Direction Flow for Medium Heavy Duty</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_mhd</td>
-		<td>B-A Direction Flow for Medium Heavy Duty</td>
-	</tr>
-	<tr>
-		<td>AB_Flow_hhd</td>
-		<td>A-B Direction Flow for Heavy Heavy Duty</td>
-	</tr>
-	<tr>
-		<td>BA_Flow_hhd</td>
-		<td>B-A Direction Flow for Heavy Heavy Duty</td>
-	</tr>
-	<tr>
-		<td>AB_Flow</td>
-		<td>A-B Direction Total Flow</td>
-	</tr>
-	<tr>
-		<td>BA_Flow</td>
-		<td>B-A direction Total Flow</td>
+		<td>tourMode</td>
+		<td>tour mode</td>
 	</tr>
 </table>
 
