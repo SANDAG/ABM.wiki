@@ -1608,7 +1608,7 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td>
             Intersection control type where:<br>
             0 = No Control<br>
-            1 = Traffic Control<br>
+            1 = Traffic Signal Control<br>
             2 = All-Way Stop Sign<br>
             3 = Two-Way Stop Sign<br>
             4 = Ramp Meter<br>
