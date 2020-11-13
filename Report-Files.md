@@ -4,7 +4,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#116">Airport - Cross Border Express Trip List</a>
 * <a href="#117">Airport - San Diego Airport Trip List</a>
 * <a href="#118">Commercial Vehicle Model Tour List</a>
-* <a href="#119">Visitor Trips File</a>
+* <a href="#119">Commercial Vehicle Model Trip List</a>
 * <a href="#120">Cross-Border Model Trips</a>
 * <a href="#121">Airport Trips</a>
 * <a href="#122">Internal-External Model Trips</a>
@@ -31,7 +31,7 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 	<tr>
 		<td>tripID</td>
-		<td>unique indentifier of trip</td>
+		<td>unique identifier of trip</td>
 	</tr>
 	<tr>
 		<td>inbound</td>
@@ -305,7 +305,7 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 	<tr>
 		<td>tripID</td>
-		<td>unique indentifier of trip</td>
+		<td>unique identifier of trip</td>
 	</tr>
 	<tr>
 		<td>inbound</td>
@@ -579,7 +579,7 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 	<tr>
 		<td>tourID</td>
-		<td>unique indentifier of tour</td>
+		<td>unique identifier of tour</td>
 	</tr>
 	<tr>
 		<td>actorType</td>
