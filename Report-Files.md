@@ -11,7 +11,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#123">External-Internal Model Trip List</a>
 * <a href="#124">Synthetic Households</a>
 * <a href="#125">Loaded Highway Network Shape File</a>
-* <a href="#126">Commercial Vehicle Model Trips</a>
+* <a href="#126">Loaded Highway Network by ABM Five Time of Day</a>
 * <a href="#127">TAZ to TAP File</a>
 * <a href="#128">Highway Network</a>
 * <a href="#129">Highway Flow File by Time Period</a>
@@ -1662,7 +1662,7 @@ The table below contains descriptions of report files (under the **report** dire
 </table>
 
 <a id="126"></a>
-### Commercial Vehicle Model Trips - `CVM_TRIPS.CSV`
+### Loaded Highway Network by ABM Five Time of Day - `hwyload_<<TOD>>.csv`
 
 <table>
 	<tr>
@@ -1670,152 +1670,208 @@ The table below contains descriptions of report files (under the **report** dire
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>SerialNo</td>
-		<td>Tour id</td>
+		<td>ID1</td>
+		<td>unique identifier of highway link</td>
 	</tr>
 	<tr>
-		<td>Trip</td>
-		<td>Trip id</td>
+		<td>AB_Flow_PCE</td>
+		<td>AB directional flow passenger car equivalents</td>
 	</tr>
 	<tr>
-		<td>EndTime</td>
-		<td>Continuous end time of trip including stop_duration</td>
+		<td>BA_Flow_PCE</td>
+		<td>BA directional flow passenger car equivalents</td>
 	</tr>
 	<tr>
-		<td>StopDuration</td>
-		<td>Continuous stop duration time</td>
+		<td>AB_Time</td>
+		<td>AB directional loaded travel time (minutes)</td>
 	</tr>
 	<tr>
-		<td>Model</td>
-		<td></td>
+		<td>BA_Time</td>
+		<td>BA directional loaded travel time (minutes)</td>
 	</tr>
 	<tr>
-		<td>StartTime</td>
-		<td>continuous start time of trip</td>
+		<td>AB_VOC</td>
+		<td>AB directional volume to capacity</td>
 	</tr>
 	<tr>
-		<td>HomeZone</td>
-		<td>Tour origin TAZ (13-4996)</td>
+		<td>BA_VOC</td>
+		<td>BA directional volume to capacity</td>
 	</tr>
 	<tr>
-		<td>I</td>
-		<td>Trip origin TAZ (13-4996)</td>
+		<td>AB_V_Dist_T</td>
+		<td>AB directional vehicle miles of travel</td>
 	</tr>
 	<tr>
-		<td>J</td>
-		<td>Trip destination TAZ (13-4996)</td>
+		<td>BA_V_Dist_T</td>
+		<td>BA directional vehicle miles of travel</td>
 	</tr>
 	<tr>
-		<td>Person</td>
-		<td></td>
+		<td>AB_VHT</td>
+		<td>AB directional vehicle hours of travel</td>
 	</tr>
 	<tr>
-		<td>Tour</td>
-		<td>Tour number</td>
+		<td>BA_VHT</td>
+		<td>BA directional vehicle hours of travel</td>
 	</tr>
 	<tr>
-		<td>ActorType</td>
-		<td>
-			Industrial sector:<br>
-			FA = Fleet Allocator<br>
-			GO = Government Office<br>
-			IN = Industry<br>
-			RE = Retail<br>
-			SV = Service<br>
-			TH = Transport<br>
-			WH = Wholesale
-		</td>
+		<td>AB_Speed</td>
+		<td>AB directional loaded speed</td>
 	</tr>
 	<tr>
-		<td>TollAvailable</td>
-		<td>
-			Boolean of toll availability - Always True:<br>
-			TRUE
-		</td>
+		<td>BA_Speed</td>
+		<td>BA directional loaded speed</td>
 	</tr>
 	<tr>
-		<td>OriginalTimePeriod</td>
-		<td>
-			Tour start period:<br>
-			OE = Early AM<br>
-			AM = AM Peak<br>
-			MD = Mid-day<br>
-			PM = PM Peak<br>
-			OL = Evening/ Late Night
-		</td>
+		<td>AB_VDF</td>
+		<td>AB directional volume delay function</td>
 	</tr>
 	<tr>
-		<td>DPurp</td>
-		<td>
-			Destination trip purpose:<br>
-			Est = Return to Establishment<br>
-			Gds = Goods<br>
-			Srv = Service<br>
-			Oth = Other
-		</td>
+		<td>BA_VDF</td>
+		<td>BA directional volume delay function</td>
 	</tr>
 	<tr>
-		<td>Mode</td>
-		<td>
-			Trip mode:<br>
-			L = Light Vehicle<br>
-			I = Intermediate Truck<br>
-			M = Medium Truck<br>
-			H = Heavy Truck
-		</td>
+		<td>AB_MSA_Flow</td>
+		<td>AB directional average of iterations flow</td>
 	</tr>
 	<tr>
-		<td>TourType</td>
-		<td>
-			Tour type/purpose:<br>
-			G = Goods<br>
-			S = Service<br>
-			O = Other
-		</td>
+		<td>BA_MSA_Flow</td>
+		<td>BA directional average of iterations flow</td>
 	</tr>
 	<tr>
-		<td>TripTime</td>
-		<td>
-			Trip time by truck type and toll eligibility<br>
-			CVM_&lt;&lt;time_period&gt;&gt;:&lt;&lt;Mode&gt;&gt;&lt;&lt;TripMode&gt;&gt;
-		</td>
+		<td>AB_MSA_Time</td>
+		<td>AB directional average of iterations loaded travel time</td>
 	</tr>
 	<tr>
-		<td>TripMode</td>
-		<td>
-			Always Non-Toll:<br>
-			NT = Non-Toll
-		</td>
+		<td>BA_MSA_Time</td>
+		<td>BA directional average of iterations loaded travel time</td>
 	</tr>
 	<tr>
-		<td>OPurp</td>
-		<td>
-			Origin trip purpose:<br>
-			Est = Return to Establishment<br>
-			Gds = Goods<br>
-			Srv = Service<br>
-			Oth = Other
-		</td>
+		<td>AB_Flow_SOV_NTPL</td>
+		<td>AB directional flow for drive alone non-transponder low value of time vehicle class</td>
 	</tr>
 	<tr>
-		<td>TIME</td>
-		<td>Total travel time (minutes)</td>
+		<td>BA_Flow_SOV_NTPL</td>
+		<td>BA directional flow for drive alone non-transponder low value of time vehicle class</td>
 	</tr>
 	<tr>
-		<td>DIST</td>
-		<td>Total distance (miles)</td>
+		<td>AB_Flow_SOV_TPL</td>
+		<td>AB directional flow for drive alone transponder low value of time vehicle class</td>
 	</tr>
 	<tr>
-		<td>AOC</td>
-		<td>Auto operating cost</td>
+		<td>BA_Flow_SOV_TPL</td>
+		<td>BA directional flow for drive alone transponder low value of time vehicle class</td>
 	</tr>
 	<tr>
-		<td>TOLLCOST</td>
-		<td>Toll cost (cents?)</td>
+		<td>AB_Flow_SR2L</td>
+		<td>AB directional flow for shared ride 2 low value of time vehicle class</td>
 	</tr>
 	<tr>
-		<td>TRIPS</td>
-		<td>Number of trips</td>
+		<td>BA_Flow_SR2L</td>
+		<td>BA directional flow for shared ride 2 low value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SR3L</td>
+		<td>AB directional flow for shared ride 3+ low value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SR3L</td>
+		<td>BA directional flow for shared ride 3+ low value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SOV_NTPM</td>
+		<td>AB directional flow for drive alone non-transponder medium value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SOV_NTPM</td>
+		<td>BA directional flow for drive alone non-transponder medium value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SOV_TPM</td>
+		<td>AB directional flow for drive alone transponder medium value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SOV_TPM</td>
+		<td>BA directional flow for drive alone transponder medium value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SR2M</td>
+		<td>AB directional flow for shared ride 2 medium value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SR2M</td>
+		<td>BA directional flow for shared ride 2 medium value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SR3M</td>
+		<td>AB directional flow for shared ride 3+ medium value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SR3M</td>
+		<td>BA directional flow for shared ride 3+ medium value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SOV_NTPH</td>
+		<td>AB directional flow for drive alone non-transponder high value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SOV_NTPH</td>
+		<td>BA directional flow for drive alone non-transponder high value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SOV_TPH</td>
+		<td>AB directional flow for drive alone transponder high value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SOV_TPH</td>
+		<td>BA directional flow for drive alone transponder high value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SR2H</td>
+		<td>AB directional flow for shared ride 2 high value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SR2H</td>
+		<td>BA directional flow for shared ride 2 high value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_SR3H</td>
+		<td>AB directional flow for shared ride 3+ high value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_SR3H</td>
+		<td>BA directional flow for shared ride 3+ high value of time vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_lhd</td>
+		<td>AB directional flow for light heavy duty truck vehicle class</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_lhd</td>
+		<td>BA directional flow for light heavy duty truck vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_mhd</td>
+		<td>AB directional flow for medium heavy duty truck vehicle class</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_mhd</td>
+		<td>BA directional flow for medium heavy duty truck vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow_hhd</td>
+		<td>AB directional flow for heavy heavy duty truck vehicle class</td>
+	</tr>
+	<tr>
+		<td>BA_Flow_hhd</td>
+		<td>BA directional flow for heavy heavy duty truck vehicle class</td>
+	</tr>
+	<tr>
+		<td>AB_Flow</td>
+		<td>AB directional flow</td>
+	</tr>
+	<tr>
+		<td>BA_Flow</td>
+		<td>BA directional flow</td>
 	</tr>
 </table>
 
