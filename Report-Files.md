@@ -2576,8 +2576,8 @@ The table below contains descriptions of report files (under the **report** dire
 		<td>unique identifier of household</td>
 	</tr>
 	<tr>
-		<td>tourParticipants<td>
-		<td>space seperated list of unique identifiers of persons within household on tour</td>
+		<td>tourParticipants</td>
+		<td>space separated list of unique identifiers of persons within household on tour</td>
 	</tr>
 	<tr>
 		<td>tourCategory</td>
