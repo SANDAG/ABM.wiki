@@ -12,7 +12,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#124">Synthetic Households</a>
 * <a href="#125">Loaded Highway Network Shape File</a>
 * <a href="#126">Loaded Highway Network by ABM Five Time of Day</a>
-* <a href="#127">TAZ to TAP File</a>
+* <a href="#127">Individual Model Tour List</a>
 * <a href="#128">Highway Network</a>
 * <a href="#129">Highway Flow File by Time Period</a>
 * <a href="#130">On and Off Transit File</a>
@@ -1876,7 +1876,7 @@ The table below contains descriptions of report files (under the **report** dire
 </table>
 
 <a id="127"></a>
-### TAZ to TAP File - `TAZTOTAP.CSV`
+### Individual Model Tour List - `individualTours.csv`
 
 <table>
 	<tr>
@@ -1884,32 +1884,56 @@ The table below contains descriptions of report files (under the **report** dire
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>TAZ</td>
-		<td>TAZ Id</td>
+		<td>tourID</td>
+		<td>unique identifier of tour</td>
 	</tr>
 	<tr>
-		<td>TAP</td>
-		<td>TAP Id</td>
+		<td>personID</td>
+		<td>unique identifier of person</td>
 	</tr>
 	<tr>
-		<td>TIME</td>
-		<td>Travel time (minutes)</td>
+		<td>tourCategory</td>
+		<td>tour category</td>
 	</tr>
 	<tr>
-		<td>DISTANCE</td>
-		<td>Travel distance (miles)</td>
+		<td>tourPurpose</td>
+		<td>tour purpose</td>
 	</tr>
 	<tr>
-		<td>MODE</td>
-		<td>
-			Travel mode:<br>
-			4 = <br>
-			5 = <br>
-			6 = <br>
-			8 = <br>
-			9 = <br>
-			10 = 
-		</td>
+		<td>departTimeAbmHalfHour</td>
+		<td>trip departure time ABM half hour period</td>
+	</tr>
+	<tr>
+		<td>arriveTimeAbmHalfHour</td>
+		<td>trip arrival time ABM half hour period</td>
+	</tr>
+	<tr>
+		<td>departTimeFiveTod</td>
+		<td>trip departure time ABM five time of day period</td>
+	</tr>
+	<tr>
+		<td>arriveTimeFiveTod</td>
+		<td>trip arrival time ABM five time of day period</td>
+	</tr>
+	<tr>
+		<td>originMGRA</td>
+		<td>trip origin MGRA</td>
+	</tr>
+	<tr>
+		<td>destinationMGRA</td>
+		<td>trip destination MGRA</td>
+	</tr>
+	<tr>
+		<td>originTAZ</td>
+		<td>trip origin TAZ</td>
+	</tr>
+	<tr>
+		<td>destinationTAZ</td>
+		<td>trip destination TAZ</td>
+	</tr>
+	<tr>
+		<td>tourMode</td>
+		<td>tour mode</td>
 	</tr>
 </table>
 
