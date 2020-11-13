@@ -19,7 +19,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#131">Joint Model Tour List</a>
 * <a href="#132">Joint Model Trip List</a>
 * <a href="#133">MGRA-Based Land Use Input File</a>
-* <a href="#134">Transit Route File</a>
+* <a href="#134">Synthetic Population</a>
 
 <a id="116"></a>
 ### Airport - Cross Border Express Trip List - `airportCBXTrips.CSV`
@@ -3342,6 +3342,108 @@ The table below contains descriptions of report files (under the **report** dire
     </tr>
 </table>
 
+<a id="134"></a>
+### Synthetic Population - `persons.csv`
+
+<table>
+    <tr>
+        <th>Column Name</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>personId</td>
+        <td>unique identifier of person</td>
+    </tr>
+    <tr>
+        <td>hhId</td>
+        <td>unique identifier of household</td>
+    </tr>
+    <tr>
+        <td>personNumber</td>
+        <td>unique identifier of person within household</td>
+    </tr>
+    <tr>
+        <td>age</td>
+        <td>age</td>
+    </tr>
+    <tr>
+        <td>sex</td>
+        <td>sex</td>
+    </tr>
+    <tr>
+        <td>militaryStatus</td>
+        <td>military status</td>
+    </tr>
+    <tr>
+        <td>employmentStatus</td>
+        <td>employment status</td>
+    </tr>
+    <tr>
+        <td>studentStatus</td>
+        <td>student status</td>
+    </tr>
+    <tr>
+        <td>abmPersonType</td>
+        <td>ABM person type</td>
+    </tr>
+    <tr>
+        <td>education</td>
+        <td>highest level of education</td>
+    </tr>
+    <tr>
+        <td>grade</td>
+        <td>current school grade</td>
+    </tr>
+    <tr>
+        <td>weeks</td>
+        <td>weeks worked per year</td>
+    </tr>
+    <tr>
+        <td>hours</td>
+        <td>hours worked per week</td>
+    </tr>
+    <tr>
+        <td>race</td>
+        <td>race</td>
+    </tr>
+    <tr>
+        <td>hispanic</td>
+        <td>hispanic ethnicity</td>
+    </tr>
+    <tr>
+        <td>abmActivityPattern</td>
+        <td>ABM coordinated daily activity pattern model result</td>
+    </tr>
+    <tr>
+        <td>freeParkingChoice</td>
+        <td>ABM free parking choice model result, if applicable</td>
+    </tr>
+    <tr>
+        <td>parkingReimbursementPercentage</td>
+        <td>ABM free parking choice model employer parking reimbursement percentage result, if applicable</td>
+    </tr>
+    <tr>
+        <td>telecommuteChoice</td>
+        <td>ABM telecommute model result, if applicable</td>
+    </tr>
+    <tr>
+        <td>workSegment</td>
+        <td>employment industry, if applicable</td>
+    </tr>
+    <tr>
+        <td>schoolSegment</td>
+        <td>school district, if applicable</td>
+    </tr>
+    <tr>
+        <td>workLocation</td>
+        <td>ABM work location choice model MGRA result, if applicable</td>
+    </tr>
+    <tr>
+        <td>schoolLocation</td>
+        <td>ABM school location choice model MGRA result, if applicable</td>
+    </tr>
+</table>
+
 <a id="999"></a>
 ### On and Off Transit File - `TRANSIT_ONOFF.CSV`
 
@@ -3590,7 +3692,7 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 </table>
 
-<a id="134"></a>
+<a id="999999"></a>
 ### Transit Route File - `TRRT.CSV`
 
 <table>
