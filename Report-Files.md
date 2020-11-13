@@ -8,7 +8,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#120">Cross-Border Model Tour List</a>
 * <a href="#121">Cross-Border Model Trip List</a>
 * <a href="#122">External-External Model Trip List</a>
-* <a href="#123">External-Internal Trips</a>
+* <a href="#123">External-Internal Model Trip List</a>
 * <a href="#124">External-External Model Trips</a>
 * <a href="#125">Truck Trips</a>
 * <a href="#126">Commercial Vehicle Model Trips</a>
@@ -1148,7 +1148,7 @@ The table below contains descriptions of report files (under the **report** dire
 </table>
 
 <a id="123"></a>
-### External-Internal Trips - `EITRIP.CSV`
+### External-Internal Model Trip List - `externalInternalTrips.CSV`
 
 <table>
 	<tr>
@@ -1156,63 +1156,76 @@ The table below contains descriptions of report files (under the **report** dire
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>OTAZ</td>
-		<td>Origin TAZ</td>
+		<td>tripID</td>
+		<td>unique identifier of trip</td>
 	</tr>
 	<tr>
-		<td>DTAZ</td>
-		<td>Destination TAZ</td>
+		<td>departTimeFiveTod</td>
+		<td>trip departure time ABM five time of day period</td>
 	</tr>
 	<tr>
-		<td>TOD</td>
-		<td>
-			Time of day:<br>
-			EA = Early AM<br>
-			AM = AM Peak<br>
-			MD = Mid-day<br>
-			PM = PM Peak<br>
-			EV = Evening/Late Night
-		</td>
+		<td>originTAZ</td>
+		<td>trip origin TAZ</td>
 	</tr>
 	<tr>
-		<td>MODE</td>
-		<td>
-			Trip mode:<br>
-			DAT = Drive Alone Toll-Eligible<br>
-			DAN = Drive Alone Not Toll-Eligible<br>
-			S2T = Shared Ride 2 Toll-Eligible<br>
-			S2N = Shared Ride 2 Not Toll-Eligible<br>
-			S3T = Shared 3+ Toll-Eligible<br>
-			S3N = Shared 3+ Not Toll-Eligible
-		</td>
+		<td>destinationTAZ</td>
+		<td>trip destination TAZ</td>
 	</tr>
 	<tr>
-		<td>PURPOSE</td>
-		<td>
-			Trip purpose:<br>
-			WORK<br>
-			NONWORK
-		</td>
+		<td>tripMode</td>
+		<td>trip mode</td>
 	</tr>
 	<tr>
-		<td>TRIPS</td>
-		<td>Number of trips</td>
+		<td>tripPurpose</td>
+		<td>trip purpose</td>
 	</tr>
 	<tr>
-		<td>TIME</td>
-		<td>Travel time (minutes)</td>
+		<td>valueOfTimeCategory</td>
+		<td>trip value of time category</td>
 	</tr>
 	<tr>
-		<td>DIST</td>
-		<td>Travel distance (miles)</td>
+		<td>transponderAvailable</td>
+		<td>boolean indicator of toll transponder availability on trip</td>
 	</tr>
 	<tr>
-		<td>AOC</td>
-		<td>Auto operating cost</td>
+		<td>avUsed</td>
+		<td>boolean indicator of autonomous vehicle usage on trip</td>
 	</tr>
 	<tr>
-		<td>TOLLCOST</td>
-		<td>Toll cost (cents?)</td>
+		<td>weightTrip</td>
+		<td>weight of record to use for trip metrics</td>
+	</tr>
+	<tr>
+		<td>weightPersonTrip</td>
+		<td>weight of record to use for person trip metrics</td>
+	</tr>
+	<tr>
+		<td>timeDrive</td>
+		<td>time (minutes) travelled using auto mode(s) on trip (excluding transit access/egress), if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceDrive</td>
+		<td>distance (miles) travelled using auto mode(s) on trip (excluding transit access/egress), if applicable</td>
+	</tr>
+	<tr>
+		<td>costTollDrive</td>
+		<td>cost ($) spent on auto mode(s) tolls on trip (excluding transit access/egress), if applicable</td>
+	</tr>
+	<tr>
+		<td>costOperatingDrive</td>
+		<td>cost ($) spent on auto mode(s) operation (gas/maintenance/fees) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTotal</td>
+		<td>time (minutes) travelled on trip</td>
+	</tr>
+	<tr>
+		<td>distanceTotal</td>
+		<td>distance (miles) travelled on trip</td>
+	</tr>
+	<tr>
+		<td>costTotal</td>
+		<td>cost ($) of trip</td>
 	</tr>
 </table>
 
