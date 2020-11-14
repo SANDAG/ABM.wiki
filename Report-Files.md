@@ -20,6 +20,9 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#132">Joint Model Trip List</a>
 * <a href="#133">MGRA-Based Land Use Input File</a>
 * <a href="#134">Synthetic Population</a>
+* <a href="#135">Aggregated Transit Flow Table</a>
+* <a href="#136">Transit Flow Table</a>
+* <a href="#137">On and Off Transit File</a>
 
 <a id="116"></a>
 ### Airport - Cross Border Express Trip List - `airportCBXTrips.CSV`
@@ -3444,132 +3447,8 @@ The table below contains descriptions of report files (under the **report** dire
     </tr>
 </table>
 
-<a id="999"></a>
-### On and Off Transit File - `TRANSIT_ONOFF.CSV`
-
-<table>
-	<tr>
-		<th>Column Name</th>
-		<th>Description</th>
-	</tr>
-	<tr>
-		<td>MODE</td>
-		<td>Transit mode (BUS, PREM, ALLPEN)</td>
-	</tr>
-	<tr>
-		<td>ACCESSMODE</td>
-		<td>Access mode (WLK, PNR, KNR)</td>
-	</tr>
-	<tr>
-		<td>TOD</td>
-		<td>Time of day (EA, AM, MD, PM, EV)</td>
-	</tr>
-	<tr>
-		<td>ROUTE</td>
-		<td>Sequential Route Number</td>
-	</tr>
-	<tr>
-		<td>STOP</td>
-		<td>Stop ID</td>
-	</tr>
-	<tr>
-		<td>BOARDINGS</td>
-		<td>Number of boardings</td>
-	</tr>
-	<tr>
-		<td>ALIGHTINGS</td>
-		<td>Number of alightings</td>
-	</tr>
-	<tr>
-		<td>WALKACCESSON</td>
-		<td>Number of walk access boardings</td>
-	</tr>
-	<tr>
-		<td>DIRECTTRANSFERON</td>
-		<td>Number of transfer boardings</td>
-	</tr>
-	<tr>
-		<td>WALKTRANSFERON</td>
-		<td>Number of walk transfer boardings</td>
-	</tr>
-	<tr>
-		<td>DIRECTTRANSFEROFF</td>
-		<td>Number of transfer alightings</td>
-	</tr>
-	<tr>
-		<td>WALKTRANSFEROFF</td>
-		<td>Number of walk transfer alightings</td>
-	</tr>
-	<tr>
-		<td>EGRESSOFF</td>
-		<td>Number of walk egress alightings</td>
-	</tr>
-</table>
-
-<a id="9999"></a>
-### Transit Flow Table - `TRANSIT_FLOW.CSV`
-
-<table>
-	<tr>
-		<th>Column Name</th>
-		<th>Description</th>
-	</tr>
-	<tr>
-		<td>MODE</td>
-		<td>Transit mode (BUS, PREM, ALLPEN)</td>
-	</tr>
-	<tr>
-		<td>ACCESSMODE</td>
-		<td>Access mode (WLK, PNR, KNR)</td>
-	</tr>
-	<tr>
-		<td>TOD</td>
-		<td>Time of day (EA, AM, MD, PM, EV)</td>
-	</tr>
-	<tr>
-		<td>ROUTE</td>
-		<td>Sequential Route Number</td>
-	</tr>
-	<tr>
-		<td>FROM_STOP</td>
-		<td>From Stop ID</td>
-	</tr>
-	<tr>
-		<td>TO_STOP</td>
-		<td>To Stop ID</td>
-	</tr>
-	<tr>
-		<td>CENTROID</td>
-		<td>Centroid</td>
-	</tr>
-	<tr>
-		<td>FROM_MP</td>
-		<td>From MP</td>
-	</tr>
-	<tr>
-		<td>TO_MP</td>
-		<td>To MP</td>
-	</tr>
-	<tr>
-		<td>TRANSITFLOW</td>
-		<td>Transit flow</td>
-	</tr>
-	<tr>
-		<td>BASEIVTT</td>
-		<td>Base in-vehicle time</td>
-	</tr>
-	<tr>
-		<td>COST</td>
-		<td>Cost</td>
-	</tr>
-	<tr>
-		<td>VOC</td>
-		<td>Volume to Capacity</td>
-	</tr>
-</table>
-
-<a id="99999"></a>
-### Aggregated Flow Table - `TRANSIT_AGGFLOW.CSV`
+<a id="135"></a>
+### Aggregated Transit Flow Table - `transit_aggflow.csv`
 
 <table>
 	<tr>
@@ -3639,6 +3518,130 @@ The table below contains descriptions of report files (under the **report** dire
 	<tr>
 		<td>BA_Egress_Walk_Flow</td>
 		<td>B-A Direction Egress Walk Flow</td>
+	</tr>
+</table>
+
+<a id="136"></a>
+### Transit Flow Table - `transit_flow.csv`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>MODE</td>
+		<td>Transit mode (BUS, PREM, ALLPEN)</td>
+	</tr>
+	<tr>
+		<td>ACCESSMODE</td>
+		<td>Access mode (WLK, PNR, KNR)</td>
+	</tr>
+	<tr>
+		<td>TOD</td>
+		<td>Time of day (EA, AM, MD, PM, EV)</td>
+	</tr>
+	<tr>
+		<td>ROUTE</td>
+		<td>Sequential Route Number</td>
+	</tr>
+	<tr>
+		<td>FROM_STOP</td>
+		<td>From Stop ID</td>
+	</tr>
+	<tr>
+		<td>TO_STOP</td>
+		<td>To Stop ID</td>
+	</tr>
+	<tr>
+		<td>CENTROID</td>
+		<td>Centroid</td>
+	</tr>
+	<tr>
+		<td>FROMMP</td>
+		<td>from milepost</td>
+	</tr>
+	<tr>
+		<td>TOMP</td>
+		<td>to milepost</td>
+	</tr>
+	<tr>
+		<td>TRANSITFLOW</td>
+		<td>Transit flow</td>
+	</tr>
+	<tr>
+		<td>BASEIVTT</td>
+		<td>Base in-vehicle time</td>
+	</tr>
+	<tr>
+		<td>COST</td>
+		<td>Cost</td>
+	</tr>
+	<tr>
+		<td>VOC</td>
+		<td>Volume to Capacity</td>
+	</tr>
+</table>
+
+<a id="137"></a>
+### On and Off Transit File - `transit_onoff.csv`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>MODE</td>
+		<td>Transit mode (BUS, PREM, ALLPEN)</td>
+	</tr>
+	<tr>
+		<td>ACCESSMODE</td>
+		<td>Access mode (WLK, PNR, KNR)</td>
+	</tr>
+	<tr>
+		<td>TOD</td>
+		<td>Time of day (EA, AM, MD, PM, EV)</td>
+	</tr>
+	<tr>
+		<td>ROUTE</td>
+		<td>Sequential Route Number</td>
+	</tr>
+	<tr>
+		<td>STOP</td>
+		<td>Stop ID</td>
+	</tr>
+	<tr>
+		<td>BOARDINGS</td>
+		<td>Number of boardings</td>
+	</tr>
+	<tr>
+		<td>ALIGHTINGS</td>
+		<td>Number of alightings</td>
+	</tr>
+	<tr>
+		<td>WALKACCESSON</td>
+		<td>Number of walk access boardings</td>
+	</tr>
+	<tr>
+		<td>DIRECTTRANSFERON</td>
+		<td>Number of transfer boardings</td>
+	</tr>
+	<tr>
+		<td>WALKTRANSFERON</td>
+		<td>Number of walk transfer boardings</td>
+	</tr>
+	<tr>
+		<td>DIRECTTRANSFEROFF</td>
+		<td>Number of transfer alightings</td>
+	</tr>
+	<tr>
+		<td>WALKTRANSFEROFF</td>
+		<td>Number of walk transfer alightings</td>
+	</tr>
+	<tr>
+		<td>EGRESSOFF</td>
+		<td>Number of walk egress alightings</td>
 	</tr>
 </table>
 
