@@ -23,6 +23,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#135">Aggregated Transit Flow Table</a>
 * <a href="#136">Transit Flow Table</a>
 * <a href="#137">On and Off Transit File</a>
+* <a href="#138">Transit Link File</a>
 
 <a id="116"></a>
 ### Airport - Cross Border Express Trip List - `airportCBXTrips.CSV`
@@ -3642,6 +3643,28 @@ The table below contains descriptions of report files (under the **report** dire
 	<tr>
 		<td>EGRESSOFF</td>
 		<td>Number of walk egress alightings</td>
+	</tr>
+</table>
+
+<a id="137"></a>
+### Transit Link File - `transitLink.csv`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>trcovID</td>
+		<td>transit link ID, unique with AB direction field</td>
+	</tr>
+	<tr>
+		<td>AB</td>
+		<td>1/0 indicator of AB directionality</td>
+	</tr>
+	<tr>
+		<td>geometry</td>
+		<td>transit link linestring geometry</td>
 	</tr>
 </table>
 
