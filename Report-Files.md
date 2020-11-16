@@ -27,6 +27,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#139">Transit Park and Ride Table</a>
 * <a href="#140">Transit Route File</a>
 * <a href="#141">Transit Stop File</a>
+* <a href="#142">Transit TAP File</a>
 
 <a id="116"></a>
 ### Airport - Cross Border Express Trip List - `airportCBXTrips.CSV`
@@ -3819,6 +3820,24 @@ The table below contains descriptions of report files (under the **report** dire
 	<tr>
 		<td>geometry</td>
 		<td>transit stop point geometry</td>
+	</tr>
+</table>
+
+<a id="142"></a>
+### Transit TAP File - `transitTap.csv`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>tapID</td>
+		<td>transit access point (TAP) ID</td>
+	</tr>
+	<tr>
+		<td>geometry</td>
+		<td>transit access point (TAP) point geometry</td>
 	</tr>
 </table>
 
