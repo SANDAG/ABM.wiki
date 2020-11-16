@@ -26,6 +26,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#138">Transit Link File</a>
 * <a href="#139">Transit Park and Ride Table</a>
 * <a href="#140">Transit Route File</a>
+* <a href="#141">Transit Stop File</a>
 
 <a id="116"></a>
 ### Airport - Cross Border Express Trip List - `airportCBXTrips.CSV`
@@ -3767,8 +3768,8 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 </table>
 
-<a id="99999"></a>
-### Transit Stops File - `TRSTOP.CSV`
+<a id="141"></a>
+### Transit Stop File - `transitStop.csv`
 
 <table>
 	<tr>
@@ -3777,15 +3778,15 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 	<tr>
 		<td>Stop_ID</td>
-		<td>Sequential Stop ID</td>
+		<td>transit stop ID</td>
 	</tr>
 	<tr>
 		<td>Route_ID</td>
-		<td>Route Number</td>
+		<td>transit route ID</td>
 	</tr>
 	<tr>
 		<td>Link_ID</td>
-		<td>Link ID</td>
+		<td>transit link ID</td>
 	</tr>
 	<tr>
 		<td>Pass_Count</td>
@@ -3793,76 +3794,31 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 	<tr>
 		<td>Milepost</td>
-		<td>Milepost</td>
+		<td>mile post</td>
 	</tr>
 	<tr>
 		<td>Longitude</td>
-		<td>Longitude of the stop</td>
+		<td>longitude of stop location</td>
 	</tr>
 	<tr>
-		<td>Lattitude</td>
-		<td>Lattitude of the stop</td>
+		<td>Latitude</td>
+		<td>latitude of stop location</td>
 	</tr>
 	<tr>
 		<td>NearNode</td>
-		<td>Nearest node id</td>
+		<td>transit node ID</td>
 	</tr>
 	<tr>
 		<td>FareZone</td>
-		<td>Fare zone</td>
+		<td>fare zone</td>
 	</tr>
 	<tr>
 		<td>StopName</td>
-		<td>Stop name</td>
-	</tr>
-</table>
-
-<a id="999999"></a>
-### Transit Route File - `TRRT.CSV`
-
-<table>
-	<tr>
-		<th>Column Name</th>
-		<th>Description</th>
+		<td>name of transit stop</td>
 	</tr>
 	<tr>
-		<td>Route_ID</td>
-		<td>Sequential Route Number</td>
-	</tr>
-	<tr>
-		<td>Route_Name</td>
-		<td>Route name and configuration</td>
-	</tr>
-	<tr>
-		<td>Mode</td>
-		<td>
-			Line Haul Mode of route:<br>
-			4 = coaster<br>
-			5 = sprinter/trolley<br>
-			8 = prem express<br>
-			9 = regular express<br>
-			10 = local bus
-		</td>
-	</tr>
-	<tr>
-		<td>AM_Headway</td>
-		<td>AM Period Headway</td>
-	</tr>
-	<tr>
-		<td>PM_Headway</td>
-		<td>PM Period Headway</td>
-	</tr>
-	<tr>
-		<td>OP_Headway</td>
-		<td>Off-peak period headway</td>
-	</tr>
-	<tr>
-		<td>Config</td>
-		<td>Same as Route_Name</td>
-	</tr>
-	<tr>
-		<td>Fare</td>
-		<td>Route fare</td>
+		<td>geometry</td>
+		<td>transit stop point geometry</td>
 	</tr>
 </table>
 
