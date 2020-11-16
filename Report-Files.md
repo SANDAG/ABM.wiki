@@ -24,6 +24,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#136">Transit Flow Table</a>
 * <a href="#137">On and Off Transit File</a>
 * <a href="#138">Transit Link File</a>
+* <a href="#139">Transit Park and Ride Table</a>
 
 <a id="116"></a>
 ### Airport - Cross Border Express Trip List - `airportCBXTrips.CSV`
@@ -3646,7 +3647,7 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 </table>
 
-<a id="137"></a>
+<a id="138"></a>
 ### Transit Link File - `transitLink.csv`
 
 <table>
@@ -3665,6 +3666,44 @@ The table below contains descriptions of report files (under the **report** dire
 	<tr>
 		<td>geometry</td>
 		<td>transit link linestring geometry</td>
+	</tr>
+</table>
+
+<a id="139"></a>
+### Transit Park and Ride Table - `transitLink.csv`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>tapID</td>
+		<td>transit access point (TAP) ID</td>
+	</tr>
+	<tr>
+		<td>lotID</td>
+		<td>transit park and ride parking lot ID</td>
+	</tr>
+	<tr>
+		<td>lotTAZ</td>
+		<td>TAZ geography park and ride lot resides in</td>
+	</tr>
+	<tr>
+		<td>timeFiveTod</td>
+		<td>ABM five time of day time period</td>
+	</tr>
+	<tr>
+		<td>capacity</td>
+		<td>parking lot vehicle capacity</td>
+	</tr>
+	<tr>
+		<td>distance</td>
+		<td>distance (miles) from parking lot to transit access point</td>
+	</tr>
+	<tr>
+		<td>vehicles</td>
+		<td>number of vehicles parked in parking lot</td>
 	</tr>
 </table>
 
