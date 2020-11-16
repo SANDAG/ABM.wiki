@@ -29,6 +29,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#141">Transit Stop File</a>
 * <a href="#142">Transit TAP File</a>
 * <a href="#143">Truck Model Trip List</a>
+* <a href="#144">Visitor Model Tour List</a>
 
 <a id="116"></a>
 ### Airport - Cross Border Express Trip List - `airportCBXTrips.CSV`
@@ -3917,6 +3918,72 @@ The table below contains descriptions of report files (under the **report** dire
 	<tr>
 		<td>costTotal</td>
 		<td>cost ($) of trip</td>
+	</tr>
+</table>
+
+<a id="144"></a>
+### Visitor Model Tour List - `visitorTours.csv`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>tourID</td>
+		<td>unique identifier of tour</td>
+	</tr>
+	<tr>
+		<td>segment</td>
+		<td>tour segment/category</td>
+	</tr>
+	<tr>
+		<td>tourPurpose</td>
+		<td>tour purpose</td>
+	</tr>
+	<tr>
+		<td>partySize</td>
+		<td>number of persons in tour party</td>
+	</tr>
+	<tr>
+		<td>income</td>
+		<td>income category of persons in tour party</td>
+	</tr>
+	<tr>
+		<td>departTimeAbmHalfHour</td>
+		<td>trip departure time ABM half hour period</td>
+	</tr>
+	<tr>
+		<td>arriveTimeAbmHalfHour</td>
+		<td>trip arrival time ABM half hour period</td>
+	</tr>
+	<tr>
+		<td>departTimeFiveTod</td>
+		<td>trip departure time ABM five time of day period</td>
+	</tr>
+	<tr>
+		<td>arriveTimeFiveTod</td>
+		<td>trip arrival time ABM five time of day period</td>
+	</tr>
+	<tr>
+		<td>originMGRA</td>
+		<td>trip origin MGRA</td>
+	</tr>
+	<tr>
+		<td>destinationMGRA</td>
+		<td>trip destination MGRA</td>
+	</tr>
+	<tr>
+		<td>originTAZ</td>
+		<td>trip origin TAZ</td>
+	</tr>
+	<tr>
+		<td>destinationTAZ</td>
+		<td>trip destination TAZ</td>
+	</tr>
+	<tr>
+		<td>tourMode</td>
+		<td>tour mode</td>
 	</tr>
 </table>
 
