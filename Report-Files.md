@@ -3670,7 +3670,7 @@ The table below contains descriptions of report files (under the **report** dire
 </table>
 
 <a id="139"></a>
-### Transit Park and Ride Table - `transitLink.csv`
+### Transit Park and Ride Table - `transitPNR.csv`
 
 <table>
 	<tr>
