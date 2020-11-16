@@ -25,6 +25,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#137">On and Off Transit File</a>
 * <a href="#138">Transit Link File</a>
 * <a href="#139">Transit Park and Ride Table</a>
+* <a href="#140">Transit Route File</a>
 
 <a id="116"></a>
 ### Airport - Cross Border Express Trip List - `airportCBXTrips.CSV`
@@ -3704,6 +3705,65 @@ The table below contains descriptions of report files (under the **report** dire
 	<tr>
 		<td>vehicles</td>
 		<td>number of vehicles parked in parking lot</td>
+	</tr>
+</table>
+
+<a id="140"></a>
+### Transit Route File - `transitRoute.csv`
+
+<table>
+	<tr>
+		<th>Column Name</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>Route_ID</td>
+		<td>transit route ID</td>
+	</tr>
+	<tr>
+		<td>Route_Name</td>
+		<td>route number (first three digits), direction(1/2), and configuration (last two digits)</td>
+	</tr>
+	<tr>
+		<td>Mode</td>
+		<td>line haul mode of route:<br>
+			4 = coaster<br>
+			5 = sprinter/trolley<br>
+			8 = prem express<br>
+			9 = regular express<br>
+			10 = local bus</td>
+	</tr>
+	<tr>
+		<td>AM_Headway</td>
+		<td>ABM five time of day am peak time period headway</td>
+	</tr>
+	<tr>
+		<td>PM_Headway</td>
+		<td>ABM five time of day pm peak time period headway</td>
+	</tr>
+	<tr>
+		<td>OP_Headway</td>
+		<td>ABM five time of day midday time period headway</td>
+	</tr>
+	<tr>
+		<td>Night_Headway</td>
+		<td>ABM five time of day early am and evening time period headway</td>
+	</tr>
+	<tr>
+		<td>Night_Hours</td>
+		<td>hours of transit route operation during ABM five time of day early am and evening time periods</td>
+	</tr>
+	<tr>
+		<td>Config</td>
+		<td>route number (first three digits), direction(1/2), and configuration (last two digits)</td>
+	</tr>
+	<tr>
+		<td>Fare</td>
+		<td>transit fare cost ($) of route</td>
+	</tr>
+	<tr>
+		<td>geometry</td>
+		<td>transit route linestring geometry</td>
 	</tr>
 </table>
 
