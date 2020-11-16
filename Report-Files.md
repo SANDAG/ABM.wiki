@@ -28,6 +28,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#140">Transit Route File</a>
 * <a href="#141">Transit Stop File</a>
 * <a href="#142">Transit TAP File</a>
+* <a href="#143">Truck Model Trip List</a>
 
 <a id="116"></a>
 ### Airport - Cross Border Express Trip List - `airportCBXTrips.CSV`
@@ -3838,6 +3839,84 @@ The table below contains descriptions of report files (under the **report** dire
 	<tr>
 		<td>geometry</td>
 		<td>transit access point (TAP) point geometry</td>
+	</tr>
+</table>
+
+<a id="143"></a>
+### Truck Model Trip List - `truckTrips.csv`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>tripID</td>
+		<td>unique identifier of trip</td>
+	</tr>
+	<tr>
+		<td>departTimeFiveTod</td>
+		<td>trip departure time ABM five time of day period</td>
+	</tr>
+	<tr>
+		<td>originTAZ</td>
+		<td>trip origin TAZ</td>
+	</tr>
+	<tr>
+		<td>destinationTAZ</td>
+		<td>trip destination TAZ</td>
+	</tr>
+	<tr>
+		<td>tripMode</td>
+		<td>trip mode</td>
+	</tr>
+	<tr>
+		<td>valueOfTimeCategory</td>
+		<td>trip value of time category</td>
+	</tr>
+	<tr>
+		<td>transponderAvailable</td>
+		<td>boolean indicator of toll transponder availability on trip</td>
+	</tr>
+	<tr>
+		<td>avUsed</td>
+		<td>boolean indicator of autonomous vehicle usage on trip</td>
+	</tr>
+	<tr>
+		<td>weightTrip</td>
+		<td>weight of record to use for trip metrics</td>
+	</tr>
+	<tr>
+		<td>weightPersonTrip</td>
+		<td>weight of record to use for person trip metrics</td>
+	</tr>
+	<tr>
+		<td>timeDrive</td>
+		<td>time (minutes) travelled using auto mode(s) on trip (excluding transit access/egress), if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceDrive</td>
+		<td>distance (miles) travelled using auto mode(s) on trip (excluding transit access/egress), if applicable</td>
+	</tr>
+	<tr>
+		<td>costTollDrive</td>
+		<td>cost ($) spent on auto mode(s) tolls on trip (excluding transit access/egress), if applicable</td>
+	</tr>
+	<tr>
+		<td>costOperatingDrive</td>
+		<td>cost ($) spent on auto mode(s) operation (gas/maintenance/fees) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTotal</td>
+		<td>time (minutes) travelled on trip</td>
+	</tr>
+	<tr>
+		<td>distanceTotal</td>
+		<td>distance (miles) travelled on trip</td>
+	</tr>
+	<tr>
+		<td>costTotal</td>
+		<td>cost ($) of trip</td>
 	</tr>
 </table>
 
