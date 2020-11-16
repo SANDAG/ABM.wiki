@@ -30,6 +30,7 @@ The table below contains descriptions of report files (under the **report** dire
 * <a href="#142">Transit TAP File</a>
 * <a href="#143">Truck Model Trip List</a>
 * <a href="#144">Visitor Model Tour List</a>
+* <a href="#145">Visitor Model Trip List</a>
 
 <a id="116"></a>
 ### Airport - Cross Border Express Trip List - `airportCBXTrips.CSV`
@@ -3984,6 +3985,284 @@ The table below contains descriptions of report files (under the **report** dire
 	<tr>
 		<td>tourMode</td>
 		<td>tour mode</td>
+	</tr>
+</table>
+
+<a id="145"></a>
+### Visitor Model Trip List - `visitorTrips.csv`
+
+<table>
+	<tr>
+		<th>Field</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>tripID</td>
+		<td>unique identifier of trip</td>
+	</tr>
+	<tr>
+		<td>tourID</td>
+		<td>unique identifier of tour</td>
+	</tr>
+	<tr>
+		<td>stopID</td>
+		<td>unique identifier of stop within tour</td>
+	</tr>
+	<tr>
+		<td>inbound</td>
+		<td>boolean indicator of inbound directionality of trip</td>
+	</tr>
+	<tr>
+		<td>tripPurposeOrigin</td>
+		<td>trip origin purpose</td>
+	</tr>
+	<tr>
+		<td>tripPurposeDestination</td>
+		<td>trip destination purpose</td>
+	</tr>
+	<tr>
+		<td>departTimeAbmHalfHour</td>
+		<td>trip departure time ABM half hour period</td>
+	</tr>
+	<tr>
+		<td>departTimeFiveTod</td>
+		<td>trip departure time ABM five time of day period</td>
+	</tr>
+	<tr>
+		<td>originMGRA</td>
+		<td>trip origin MGRA</td>
+	</tr>
+	<tr>
+		<td>destinationMGRA</td>
+		<td>trip destination MGRA</td>
+	</tr>
+	<tr>
+		<td>parkingMGRA</td>
+		<td>trip parking MGRA, if applicable</td>
+	</tr>
+	<tr>
+		<td>originTAZ</td>
+		<td>trip origin TAZ</td>
+	</tr>
+	<tr>
+		<td>destinationTAZ</td>
+		<td>trip destination TAZ</td>
+	</tr>
+	<tr>
+		<td>parkingTAZ</td>
+		<td>trip parking TAZ, if applicable</td>
+	</tr>
+	<tr>
+		<td>tripMode</td>
+		<td>trip mode</td>
+	</tr>
+	<tr>
+		<td>boardingTAP</td>
+		<td>trip boarding TAP, if applicable</td>
+	</tr>
+	<tr>
+		<td>alightingTAP</td>
+		<td>trip alighting TAP, if applicable</td>
+	</tr>
+	<tr>
+		<td>valueOfTimeCategory</td>
+		<td>trip value of time category</td>
+	</tr>
+	<tr>
+		<td>transponderAvailable</td>
+		<td>boolean indicator of toll transponder availability on trip</td>
+	</tr>
+	<tr>
+		<td>avUsed</td>
+		<td>boolean indicator of autonomous vehicle usage on trip</td>
+	</tr>
+	<tr>
+		<td>weightTrip</td>
+		<td>weight of record to use for trip metrics</td>
+	</tr>
+	<tr>
+		<td>weightPersonTrip</td>
+		<td>weight of record to use for person trip metrics</td>
+	</tr>
+	<tr>
+		<td>costParking</td>
+		<td>cost ($) spent on parking on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeDrive</td>
+		<td>time (minutes) travelled using auto mode(s) on trip (excluding transit access/egress), if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceDrive</td>
+		<td>distance (miles) travelled using auto mode(s) on trip (excluding transit access/egress), if applicable</td>
+	</tr>
+	<tr>
+		<td>costTollDrive</td>
+		<td>cost ($) spent on auto mode(s) tolls on trip (excluding transit access/egress), if applicable</td>
+	</tr>
+	<tr>
+		<td>costOperatingDrive</td>
+		<td>cost ($) spent on auto mode(s) operation (gas/maintenance/fees) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>costFareDrive</td>
+		<td>cost ($) spent on auto mode(s) fares (taxi, TNC, etc...) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeWaitDrive</td>
+		<td>time (minutes) waiting associated with auto mode(s) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTransitInVehicle</td>
+		<td>time (minutes) travelled in transit vehicle on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTier1TransitInVehicle</td>
+		<td>time (minutes) travelled in Tier 1 transit vehicle on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeFreewayRapidTransitInVehicle</td>
+		<td>time (minutes) travelled in Freeway Rapid Transit transit vehicle on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeArterialRapidTransitInVehicle</td>
+		<td>time (minutes) travelled in Arterial Rapid Transit transit vehicle on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeExpressBusTransitInVehicle</td>
+		<td>time (minutes) travelled in Express Bus transit vehicle on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeLocalBusTransitInVehicle</td>
+		<td>time (minutes) travelled in Local Bus transit vehicle on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeLightRailTransitInVehicle</td>
+		<td>time (minutes) travelled in Light Rail transit vehicle on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeCommuterRailTransitInVehicle</td>
+		<td>time (minutes) travelled in Commuter Rail transit vehicle on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTransitInitialWait</td>
+		<td>time (minutes) initially waiting (post-arrival at first TAP) associated with transit on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTransitWait</td>
+		<td>time (minutes) waiting (including initial wait time) associated with transit on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTransitWalk</td>
+		<td>time (minutes) walking associated with transit (excluding access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceTransitInVehicle</td>
+		<td>distance (miles) travelled in transit vehicle on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceTransitWalk</td>
+		<td>distance (miles) travelled walking associated with transit (excluding access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>costFareTransit</td>
+		<td>cost ($) spent on transit fares on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>transfersTransit</td>
+		<td>number of transfers associated with transit on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeDriveTransit</td>
+		<td>time (minutes) travelled via auto mode(s) associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceDriveTransit</td>
+		<td>distance (miles) travelled via auto mode(s) associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTransitWalkAccessEgress</td>
+		<td>time (minutes) travelled via walk mode associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceTransitWalkAccessEgress</td>
+		<td>distance (miles) travelled via walk mode associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTransitMMAccessEgress</td>
+		<td>time (minutes) travelled via micro-mobility mode associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceTransitMMAccessEgress</td>
+		<td>distance (miles) travelled via micro-mobility mode associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>costFareTransitMMAccessEgress</td>
+		<td>cost ($) spent on micro-mobility mode fares associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTransitMTAccessEgress</td>
+		<td>time (minutes) travelled via micro-transit mode associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceTransitMTAccessEgress</td>
+		<td>distance (miles) travelled via micro-transit mode associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>costFareTransitMTAccessEgress</td>
+		<td>cost ($) spent on micro-transit mode fares associated with transit (access/egress) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeWalk</td>
+		<td>time (minutes) travelled using walk mode (excluding walk time associated with auto and transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceWalk</td>
+		<td>distance (miles) travelled using walk mode (excluding walk distance associated with auto and transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeMM</td>
+		<td>time (minutes) travelled using micro-mobility mode (excluding micro-mobility time associated with transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceMM</td>
+		<td>distance (miles) travelled using micro-mobility mode (excluding micro-mobility distance associated with transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>costFareMM</td>
+		<td>cost ($) spent on micro-mobility mode fares (excluding micro-mobility fares associated with transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeMT</td>
+		<td>time (minutes) travelled using micro-transit mode (excluding micro-transit time associated with transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceMT</td>
+		<td>distance (miles) travelled using micro-transit mode (excluding micro-transit distance associated with transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>costFareMT</td>
+		<td>cost ($) spent on micro-transit mode fares (excluding micro-transit fares associated with transit modes) on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeBike</td>
+		<td>time (minutes) travelled using bicycle mode on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>distanceBike</td>
+		<td>distance (miles) travelled using bicycle mode on trip, if applicable</td>
+	</tr>
+	<tr>
+		<td>timeTotal</td>
+		<td>time (minutes) travelled on trip</td>
+	</tr>
+	<tr>
+		<td>distanceTotal</td>
+		<td>distance (miles) travelled on trip</td>
+	</tr>
+	<tr>
+		<td>costTotal</td>
+		<td>cost ($) of trip</td>
 	</tr>
 </table>
 
