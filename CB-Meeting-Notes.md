@@ -36,12 +36,11 @@ https://github.com/SANDAG/ABM/wiki/Cross-Border-Model-Implementation-Plan
           combinations and will pick from combination set. The current code predicts border crossing mode. 
            Tour scheduling happens first but if wait time is to affect people's border crossing, then a fixed arrival/departure should be used.
 </details>
-
 <details>
 	<summary><strong>Meeting Notes 10/21/20</strong></summary>
 
-1. Cross Borders Survey:
-        - We were able to use the older 2017 cross-border survey to estimate the percent of border crossings by Mexican residents versus San Diego county 
+1. Cross Border Survey:
+	- We were able to use the older 2017 cross-border survey to estimate the percent of border crossings by Mexican residents versus San Diego county 
           residents versus non-SD county US residents by POE and lane type/mode. We then apply the share of Mexican residents who return versus who do 
           not return to the POE in the departure day to calculate total targets by market. So now we can calculate, for each POE and lane type/mode, 
           targets for cross-border tours, internal (SD resident) – external (POE) tours, and external (POE)-external (non-POE) trips. 
