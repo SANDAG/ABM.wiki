@@ -1,4 +1,65 @@
 <details>
+	<summary><strong>Meeting Notes 11/04/20</strong></summary>
+
+1. Survey Memo Update:
+	- Survey Memo will be updated shortly.
+
+2. Cross Border Wait Time Analysis:
+	- Want to know what variables we can use and what policy scenarios to test. The SR11 Model Runs were analyzed to look at border wait time as a 
+          function of operating hours/open lanes/volumes by hour and lane type. Pedestrian data is not included in the SR11 model runs
+	- Intuitively, wait times should be sensitive to demand. It's possible to use a dynamic wait time by running the border crossing choice and a 
+          simple delay model in a loop. Average the delay results to guarantee a convergence (similar to shadow pricing) this way demand and number of 
+          lanes are somewhat dynamic.
+	- This can be one model with interaction effects for Otay/Tecate to estimate average wait time across all modes and all ports with independent 
+          variables of number of passengers by mode, number of lanes, and time of day.  Then a data driven factor can be used to get wait times for each 
+          lane type. 
+	- The model should recognize feedback between pedestrian and vehicle crossings such that pedestrian mode becomes more favorable with increased 
+          vehicle volumes.
+	- For future scenarios, the minimum required input should be number of vehicle lanes. 
+	- We will investigate the observed data and see if some of these relationships of volumes and wait times are stable.
+	- A proposal will be put together to review.
+3. Software Implementation Plan:
+https://github.com/SANDAG/ABM/wiki/Cross-Border-Model-Implementation-Plan
+	- Space: Treat POEs and Colonias as additional MAZs, that way the data structures do not change. There will be a special connection or 
+          relationship for these zones with accessibilities that can be coded in the data file for them. Distance from POE to Colonia can be put in a 
+          MAZ file. Activity Sim takes multiple maz-maz cost files so we can include one for poe-maz and colonia-maz with costs.
+	- This model will use features from ActivitySim including TNCs with future mobility forms as new modes.
+	- Items to pay attention to:
+		- Having different representation of space where external stations have unique mgra instead of finding mgra in region closest to external 
+                 station (for walk access to transit). This would show up in the logsums used.
+		- POE demand based wait time,
+		- Computing accessibility by Colonia by POE, so we can code this in the data file
+		- Initialize households model will create records instead of read them in.
+	- Most model components use the existing functionality except tour origin/destination model. We will take the existing destination choice model 
+          and create new model from it. The alternative set will be generated using POE to SANDAG MAZ pairs, then it's basically the same code: sample 
+          without logsums, then use tour mode choice with logsums. The difference is the alternative set will be built with destination and origin pair 
+          combinations and will pick from combination set. The current code predicts border crossing mode. 
+           Tour scheduling happens first but if wait time is to affect people's border crossing, then a fixed arrival/departure should be used.
+</details>
+
+<details>
+	<summary><strong>Meeting Notes 10/21/20</strong></summary>
+
+1. Cross Borders Survey:
+        - We were able to use the older 2017 cross-border survey to estimate the percent of border crossings by Mexican residents versus San Diego county 
+          residents versus non-SD county US residents by POE and lane type/mode. We then apply the share of Mexican residents who return versus who do 
+          not return to the POE in the departure day to calculate total targets by market. So now we can calculate, for each POE and lane type/mode, 
+          targets for cross-border tours, internal (SD resident) – external (POE) tours, and external (POE)-external (non-POE) trips. 
+	- Now the expansion factors will be recalculated and summaries will be re-run and the memo will be updated accordingly.
+
+2. Border Wait Times:
+	- Regression model will be estimated based on SR11 model runs
+	- To start, we need a table of SR11 runs so each row is a scenario and columns are number of lanes, volume etc. 
+	- Operational characteristics should be tied to potential future policies
+	- First we will describe what data is available. Border wait times used to be static but want to make this a function of some policy (how many 
+          booths are open, processing speed).  Border wait time peak demand should be consistent with 30min time slice.
+	- There should be an external property file to allow users to represent the future policy. This shouldn't get too specific as things like number of lanes by type can change throughout the day adjusted to demand. This would be something difficult to code to future scenarios.
+
+
+
+
+</details>
+<details>
 	<summary><strong>Meeting Notes 10/07/20</strong></summary>
 
 1. Survey Report Summary (Tim, True North)
