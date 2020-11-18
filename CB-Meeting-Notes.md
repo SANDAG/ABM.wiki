@@ -1,4 +1,31 @@
 <details>
+	<summary><strong>Meeting Notes 11/18/20</strong></summary>
+
+1. Survey Memo
+	- Should be ready to send out later today. 
+2. Border wait time
+	- Analysis of observed border wait times by POE/Lane/Hr by Previous hour and previous 2 hour volumes shared.
+	- Missing Nov 11 and Nov 15, 2019 wait time data
+	- Negative Correlation in Ready Lane at San Ysidro needs an explanation:
+		- Real time adjustment of number of lanes?
+		- Incomplete data?
+		- Different traveler types in this lane?
+		- Time of Day factors?
+	- Note that different ports of entry have behaviorally different types of passengers and time of day may play a role.
+	- Generally have good understanding of observed data and will begin thinking about model plan
+		- Iterative demand simulation will add time to model runs
+		- Which toggles are needed to describe POE and future policy attributes?
+3. Model Implementation 
+	- Max has joined the team and will be working on the software implementation
+	- Changes that need to be made to deviate from ActivitySim
+		- POE choice 
+		- Border Wait time
+		- Space (Colonia/POE choice)
+Special zones can have a flag for POE/Colonia so they can be used for specific destination choice. It's better to use existing structure than to have to introduce new ones, but need to pay attention to how geographies are used.
+
+</details>
+
+<details>
 	<summary><strong>Meeting Notes 11/04/20</strong></summary>
 
 1. Survey Memo Update:
