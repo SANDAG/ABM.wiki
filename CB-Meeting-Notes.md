@@ -1,9 +1,32 @@
 <details>
+	<summary><strong>Meeting Notes 12/02/20</strong></summary>
+
+1. Housekeeping
+	- Paperwork needed for Max Garder to work on project as part-time employee to RSG
+	- Max needs access to GitHub Repo
+2. Survey Memo
+	- Posted to Box under "03_Data_Processing\Deliverables\09.15.2020_CBM_v5.docx"
+	- Section 2/3/4 are mostly filled out and the rest of the memo is a placeholder. This is for survey only.
+	- Download Box Tools to edit in word, add comments
+3. Border Wait Time
+	- Received updated data to include Nov. 15th and Nov 11th. Nov 11th is Veterans Day and will not be included.
+	- Updated data did not significantly change previously seen relationships and will move ahead with the analysis, potentially removing some outliers for better behaving relationships
+	- Processing rates from model were looked at by POE/Hour/Lane Type. This seems to match what we are seeing in the data. The model number of open lanes is dynamic while the processing rates by lane type do not change over time.
+	- Stacked lanes are likely to be phased out of use.
+4. Software Implementation
+	- Tour generation is using working using some dummy variables for tour share by lane type.
+	- Year specific parameters should be called in a pre-processing script which writes a yaml file for Activity Sim to use
+	- Pre-processing script will also be used when initializing Land use to describe the special geographies (Colonia, or POE vs MGRA)
+	- When computing accessibility can use skim time instead of distance
+	- Tour Origin and Destination: Colonia to POE part of the tour is more or less deterministic based on the population/employment characteristics. This is ultimately another field on the POE which can be changed to reflect future pop/emp changes south of the border. 
+
+</details>
+<details>
 	<summary><strong>Meeting Notes 11/18/20</strong></summary>
 
 1. Survey Memo
 	- Should be ready to send out later today. 
-2. Border wait time
+2. Border wait Time
 	- Analysis of observed border wait times by POE/Lane/Hr by Previous hour and previous 2 hour volumes shared.
 	- Missing Nov 11 and Nov 15, 2019 wait time data
 	- Negative Correlation in Ready Lane at San Ysidro needs an explanation:
