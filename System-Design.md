@@ -60,12 +60,12 @@ To run the Python-SQL based procedure, these software/libraries should be instal
 * Install python excel (`xlwt`) packages. For example in `C:\Anaconda\Lib\site-packages\xlwt`.
 * Install `pyodbc`. For example in `C:\Anaconda\Lib\site-packages\sqlalchemy`.
 
-To run the EMFAC2014 input builder:
+To run the EMFAC2014/2017 input builder:
 
 1. Load ABM outputs into the database for a given model run.
-2. Open a DOS window, navigate to `\python` folder, execute `emfac2014_abm.py` with this usage:
-	* `Python emfac2014_abm.py <Scenario ID> <Season: Annual | Summer | Winter> <SB 375: On | Off> <Output Path>`
-3. The EMFAC2014 input files are written to the `\output` folder as `EMFAC2014-SANDAG-[YEAR]-[SEASON]-[YEAR] -<sb375>.xlsx`
+2. Open a DOS window, navigate to `\python\emfac` folder, execute `emfac_xlsx.py` with this usage:
+	* `Python emfac_xls.py <EMFAC version: 2014 | 2017> <Scenario ID> <Season: Annual | Summer | Winter> <SB 375: On | Off> <Output Path>`
+3. The EMFAC2014/2017 input files are written to the `\output` folder as `EMFAC<2014/2017>-SANDAG-[YEAR]-[SEASON]-[YEAR] -<sb375>.xlsx`
 
 <a href="#top">Go To Top</a>
 
