@@ -613,7 +613,7 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td><a href="#transit-drive-access-taps-for-am-period">accessam.csv</a></td>
         <td>Specifies TAPs within drive distance from TAZS for AM period.</td>
         <td>Space Delimited Text File</td>
-        <td>Transportation Modelers</td>
+        <td>CT-RAMP Resident Model</td>
     </tr>
     <tr>
         <td><a href="#accessibilities">accessibilities.csv</a></td>
