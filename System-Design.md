@@ -35,7 +35,7 @@ There are two different zone systems used in the Emme models: one for traffic an
 
 The main Emme database (located under the **Database** directory) contains the combined traffic and transit networks, TAZ system, traffic demand and skim matrices as well as the traffic result scenarios. The second transit Emme database (located under the **Database_transit** directory) contains the TAP zone system with the transit demand, skim matrices and transit result scenarios. Additional information on the file system setup can be found in [Setup and Configuration](setup-and-configuration).
 
-![](wiki_images/emmebanks_scenarios_2016.PNG)
+![](wiki_images/emmebanks_scenarios_2016)
 
 The first base scenario (*Scenario 100*) contains the imported data from the E00 (and associated) files with all inputs for all time periods. These files are generated from the TCOVED network manager. To contain the results for each of the five time period assignments, the base scenario is copied to five additional scenarios. The base database may contain an extra *Scenario 1: Empty scenario*, which is part of the template Emme project, but can be deleted after the model run.
 
