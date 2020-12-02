@@ -190,12 +190,6 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td>Transportation Modelers</td>
     </tr>
     <tr>
-    	<td><a href="#transit-pass-cost">passes.csv</a></td>
-    	<td>Transit pass cost</td>
-    	<td>CSV</td>
-    	<td>Transportation Modelers</td>
-    </tr>
-    <tr>
         <td><a href="#transit-tap-ptype">tap.ptype</a></td>
         <td>TAP Parking type file</td>
         <td>Space Delimited Text File</td>
@@ -5866,26 +5860,6 @@ in_vehicle_cost:
 day_pass: 4.54
 regional_pass: 10.90
 ```
-
-<a href="#top">Go To Top</a>
-
-### Transit Pass Cost
-### `PASSES.CSV`
-
-<table>
-	<tr>
-		<th>Column Name</th>
-		<th>Description</th>
-	</tr>
-	<tr>
-		<td>pass_type</td>
-		<td>Pass category</td>
-	</tr>
-	<tr>
-		<td>cost</td>
-		<td>Cost of pass</td>
-	</tr>
-</table>
 
 <a href="#top">Go To Top</a>
 
