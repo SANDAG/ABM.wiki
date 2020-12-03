@@ -56,7 +56,7 @@ poe_wait_time_model_parameters:
 
 The cross border submodel will use the existing intialize_landuse submodel.
 
-## compute_accessibility
+### compute_accessibility
 The model step pre-processor calculates Colonia maz population accessibility for each POE mazs using settings from the submodel yaml config file:
 ```
 colonia_boolean_field: IS_COLONIA
@@ -75,7 +75,7 @@ The result is a poe_population_accessibility field on the maz table.
 
 The cross border submodel will use the existing compute_accessibility submodel.
 
-## initialize_households
+### initialize_households
 This submodel creates a household and person for each tour created.  The model step pre-processor generates a household and person for each tour based on settings from the submodel yaml config file:
 ```
 num_tours: 108000
@@ -83,7 +83,7 @@ num_tours: 108000
 
 The cross border submodel will need to create a new version of the existing initialize_households submodel to create records instead of read them in.
 
-## initialize_tours
+### initialize_tours
 This submodel creates a tour with purpose and lane type for each tour to be created.  The model step pre-processor generates tours based on settings from the submodel yaml config file:
 ```
 num_tours: 108000
@@ -109,7 +109,7 @@ lane_shares_by_purpose:
 
 The cross border submodel will need to create a new version of the existing initialize_tours submodel to create records instead of read them in.
 
-## tour_origin_and_destination
+### tour_origin_and_destination
 This submodel calculates a tour origin (POE maz) and destination for each tour.  The choice set is (poe_maz-sandag-maz) pairs.  It uses the existing tour destination choice to first sample N alternatives with a more limited set of information and then evaluates the full utility (i.e. with mode logsums) for the sample set.  The model settings from the submodel yaml config file are:
 ```
 poe_boolean_field: IS_POE
@@ -129,29 +129,38 @@ The result is an updated tours table with an origin maz and destination maz.
 
 The cross border submodel will need to create a new version of the existing tour destination choice submodel since it must build an alternative set of origin-destination pairs - not just destinations.  
 
-## tour_scheduling
+### tour_scheduling
 This submodel sets the tour time-of-day using a probability lookup table.  It is essentially the same code as the existing ActivitySim trip scheduling submodel.  The result is tour start and end time fields.  
 
 ## tour_mode_choice
 This submodel sets the tour mode.  It is essentially the same code as the existing ActivitySim tour mode choice submodel.  The origin zone POE maz border wait time is used in this model (and the tour origin and destination model via logsums).  The result is a tour mode field.  This model does not currently include transit modes.
 
-## stop_frequency
+### stop_frequency
 This submodel sets the tour stop frequency.  It is essentially the same code as the existing ActivitySim tour stop frequency submodel.  The result is a tour stop frequency field and the creation of trips table.
 
-## trip_purpose
+### trip_purpose
 This submodel sets the trip purpose using a probability lookup table.  It is essentially the same code as the existing ActivitySim trip scheduling submodel.  The result is a trip purpose field.
 
-## trip_destination
+### trip_destination
 This submodel sets the trip destination choice.  It is essentially the same code as the existing ActivitySim trip destination choice submodel, complete with sampling and then evaluation of the full utility (using logsums) for the sample set.  The result is a trip destination field.
 
-## trip_scheduling
+### trip_scheduling
 This submodel sets the trip departure time using a probability lookup table.  It is essentially the same code as the existing ActivitySim trip scheduling submodel.  The result is a trip departure time field.
 
-## trip_mode_choice
+### trip_mode_choice
 This submodel sets the trip mode choice.  It is essentially the same code as the existing ActivitySim trip mode choice submodel.  The result is a trip mode field.  It currently uses transit modes and therefore transit virtual path building.
 
-## write_trip_matrices
+### write_trip_matrices
 This submodel writes taz and tap demand matrices to OMX format.  
 
-## write_tables
+### write_tables
 This submodel writes the data pipeline household, person, tour, and trip tables to CSV files.
+
+## SANDAG ABM Model Runner
+The Cross Border model is run via an overall ABM model runner.  This overall ABM model runner creates the necessary ActivitySim format settings files for the specific scenario being run.  An example of the steps to prep and run the Cross Border model are:
+
+```
+prep_sandag_run.py -p ParametersByYear.csv -y 2020 -o settings_yr2020.yaml
+cd asim_cross_border_model
+python simulation.py -c yr_2020_configs -c default_configs  -d data_yr2020 -o output_data_yr2020 -s settings_yr2020.yaml
+```
