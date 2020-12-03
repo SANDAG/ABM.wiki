@@ -162,5 +162,5 @@ The Cross Border model is run via an overall ABM model runner.  This overall ABM
 ```
 prep_sandag_run.py -p ParametersByYear.csv -y 2020 -o settings_yr2020.yaml
 cd asim_cross_border_model
-python simulation.py -c yr_2020_configs -c default_configs  -d data_yr2020 -o output_data_yr2020 -s settings_yr2020.yaml
+python simulation.py -c yr_2020_configs -c configs -d data_yr2020 -o output_yr2020 -s settings_yr2020.yaml
 ```
