@@ -23,7 +23,7 @@ distance_field: DISTANCE
 distance_parameter: -0.19
 ```
 
-The second part of the script creates a tour with purpose and lane type for each tour to be created.  It also creates a household and person for each tour created.  The model step pre-processor generates tours, households, and persons based on settings from the submodel yaml config file:
+The second part of the script creates a tour with purpose and lane type for each tour to be created.  It also creates a household and person for each tour.  This second step generates tours, households, and persons based on settings from the submodel yaml config file:
 
 ```
 num_tours: 108000
