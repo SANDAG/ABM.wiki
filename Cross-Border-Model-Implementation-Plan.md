@@ -5,7 +5,9 @@ The Cross Border model starts with a SANDAG specific pre-processor Python script
   - Preprocess Mexican Colonias (tazs) and Ports of entry (POE) to create a POE Mexican population accessibility term at the MAZ level
   - Generate a tour, household, and person table for input to ActivitySim based on the input number of tours
 
-ActivitySim operates on three types of zones - microzones, tazs, and taps.  The Cross Border model has two additional types of zones - Mexican Colonias (tazs) and Ports of entry (POE).  The Colonias are coded with population and distance and time to each POE.  Each POE is associated with a microzone via the microzone POE_ID field in the input file.  The output file is an update microzone table with a new field: Colonia_pop_accessibilty.  The yaml config file contains:
+ActivitySim operates on three types of zones - microzones, tazs, and taps.  The Cross Border model has two additional types of zones - Mexican Colonias (tazs) and Ports of entry (POE).  The Colonias are coded with population and distance and time to each POE.  Each POE is associated with a microzone via the microzone POE_ID field in the input file.  
+
+The first step in this script calculates the POE Mexican population accessibility term at the MAZ level.  The output file is an update microzone table with a new field: Colonia_pop_accessibilty.  The yaml config file contains:
 
 ```
 maz_data_file: mazs.csv
