@@ -75,7 +75,7 @@ The implementation plan for each submodel is described below.
 This submodel reads the maz data file, which includes the POE_ID column and the Colonia_pop_accessibilty field.
 
 ### tour_origin_and_destination
-This submodel calculates a tour origin (POE maz) and destination for each tour.  The choice set is (poe_maz-sandag-maz) pairs.  It uses the existing tour destination choice to first sample N alternatives with a more limited set of information and then evaluates the full utility (i.e. with mode logsums) for the sample set.  The model settings from the submodel yaml config file are:
+This submodel calculates a tour origin (POE maz) and destination for each tour.  The choice set is (poe_maz to sandag_maz) pairs.  It uses the existing tour destination choice to first sample N alternatives with a more limited set of information and then evaluates the full utility (i.e. with mode logsums) for the sample set.  The model settings from the submodel yaml config file are:
 ```
 
 sample_size: 30
