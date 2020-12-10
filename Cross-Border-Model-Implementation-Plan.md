@@ -1,90 +1,28 @@
 The plan is to replicate the existing model ([code](https://github.com/SANDAG/ABM/tree/ABM2_TRUNK/src/main/java/org/sandag/abm/crossborder), [uecs](https://github.com/SANDAG/ABM/tree/ABM2_TRUNK/uec), [inputs](https://github.com/SANDAG/ABM/tree/ABM2_TRUNK/input/xborder)) and add a border wait time function.  
 
-## Space
-ActivitySim operates on three types of zones - microzones, tazs, and taps.  In order to represent Mexican Colonias (tazs) and Ports of entry (POE) in the model, each Colonia and POE is considered a microzone and added to every microzone input file.  This allows us the ability to re-use existing ActivitySim components, which is important for the long term sustainability of the new model implementation.  Two maz data fields will be added to identify these special zones: IS_COLONIAL and IS_POE.
+## Preprocessor Script
+The Cross Border model starts with a SANDAG specific pre-processor Python script that reads a yaml config file.  This script has two purposes:
+  - Preprocess Mexican Colonias (tazs) and Ports of entry (POE) to create a POE Mexican population accessibility term
+  - Generate a tour, household, and person for the input number of tours
 
-## Model Steps (or Submodels)
-The cross border model implemented in ActivitySim model steps will be:
-```
-models:
-  - initialize_landuse
-  - compute_accessibility
-  - initialize_households
-  - initialize_tours
-  - tour_origin_and_destination
-  - tour_scheduling
-  - tour_mode_choice
-  - stop_frequency
-  - trip_purpose
-  - trip_destination
-  - trip_scheduling
-  - trip_mode_choice
-  - write_trip_matrices
-  - write_tables
-```
-
-## Submodel Details
-The implementation plan for each submodel is described below.
-
-### initialize_landuse
-This submodel reads the maz data file, which includes Colonias coded as mazs and POEs coded as mazs.  
-
-If using a static POE wait time function, then this submodel pre-processor calculates wait time for each POE mazs using settings from the submodel yaml config file as shown below.  The POE wait time model would be a function of open lanes and will estimate wait time by lane type (regular, sentri, ready, ped) by time period.  This will add several columns to the maz data file for later use.  
-
-**Do we instead want a dynamic POE wait time model? If so, then we'll need to (re-)calculate POE wait time after tour origin and destination choice and maybe tour mode choice, calculate POE demand, calculate POE wait time, and then re-run tour origin and destination choice and maybe tour mode choice until we get a converged/averaged result.**
+ActivitySim operates on three types of zones - microzones, tazs, and taps.  The Cross Border model has two additional types of zones - Mexican Colonias (tazs) and Ports of entry (POE).  The Colonias are coded with population and distance and time to each POE.  Each POE is associated with a microzone via the microzone POE_ID field in the input file.  The output file is an update microzone table with a new field: Colonia_pop_accessibilty.  The yaml config file contains:
 
 ```
-poe_zones:
-  name: otay_mesa
-  zone: 50000
-  open_lanes_by_time_period:
-    1: 6
-    2: 7
-    3: 8
-  name: san_ysidro
-  zone: 50001
-  open_lanes_by_time_period:
-    1: 4
-    2: 5
-    3: 5
+maz_data_file: mazs.csv
+maz_field: MAZ_ID
+poe_id_field: POE_ID
 
-poe_wait_time_model_parameters:
-  hour: XXXX
-  constant: XXXX
-  etc
-```
+colonia_data_file: colonias.csv
+colonia_field: COLONIA_ID
+poe_field: POE_ID
+population_field: POPULATION
+distance_field: DISTANCE
 
-The cross border submodel will use the existing intialize_landuse submodel.
-
-### compute_accessibility
-The model step pre-processor calculates Colonia maz population accessibility for each POE mazs using settings from the submodel yaml config file:
-```
-colonia_boolean_field: IS_COLONIA
-poe_boolean_field: IS_POE
-population_field: POP
 distance_parameter: -0.19
-maz_maz_distance_field: DISTANCE
-```
-and in the network LOS yaml file we add an additional network cost file specifying for the special maz pair distances:
-```
-maz_to_maz:
-  tables:
-    - poe_maz_colonia_maz.csv
-```
-The result is a poe_population_accessibility field on the maz table.  
-
-The cross border submodel will use the existing compute_accessibility submodel.
-
-### initialize_households
-This submodel creates a household and person for each tour created.  The model step pre-processor generates a household and person for each tour based on settings from the submodel yaml config file:
-```
-num_tours: 108000
 ```
 
-The cross border submodel will need to create a new version of the existing initialize_households submodel to create records instead of read them in.
+The second part of the script creates a tour with purpose and lane type for each tour to be created.  It also creates a household and person for each tour created.  The model step pre-processor generates tours, households, and persons based on settings from the submodel yaml config file:
 
-### initialize_tours
-This submodel creates a tour with purpose and lane type for each tour to be created.  The model step pre-processor generates tours based on settings from the submodel yaml config file:
 ```
 num_tours: 108000
 purpose_shares:
@@ -107,12 +45,37 @@ lane_shares_by_purpose:
     ped: 0.5
 ```
 
-The cross border submodel will need to create a new version of the existing initialize_tours submodel to create records instead of read them in.
+The output of the script are input tables - mazs, households, persons, tours for ActivitySim.
+
+## Model Steps (or Submodels)
+The cross border model implemented in ActivitySim model steps will be:
+```
+models:
+  - initial_landuse
+  - initialize_households
+  - initialize_tours
+  - tour_origin_and_destination
+  - tour_scheduling
+  - tour_mode_choice
+  - stop_frequency
+  - trip_purpose
+  - trip_destination
+  - trip_scheduling
+  - trip_mode_choice
+  - write_trip_matrices
+  - write_tables
+```
+
+## Submodel Details
+The implementation plan for each submodel is described below.
+
+### initialize_landuse
+This submodel reads the maz data file, which includes the POE_ID column and the Colonia_pop_accessibilty field.
 
 ### tour_origin_and_destination
 This submodel calculates a tour origin (POE maz) and destination for each tour.  The choice set is (poe_maz-sandag-maz) pairs.  It uses the existing tour destination choice to first sample N alternatives with a more limited set of information and then evaluates the full utility (i.e. with mode logsums) for the sample set.  The model settings from the submodel yaml config file are:
 ```
-poe_boolean_field: IS_POE
+
 sample_size: 30
 
 size_terms: destination_choice_size_terms.csv
@@ -164,3 +127,6 @@ prep_sandag_run.py -p ParametersByYear.csv -y 2020 -o settings_yr2020.yaml
 cd asim_cross_border_model
 python simulation.py -c yr_2020_configs -c configs -d data_yr2020 -o output_yr2020 -s settings_yr2020.yaml
 ```
+
+## Border Wait Time Function
+The dynamic POE wait time model maintains its data MAZ attributes.  The model calculates the POE wait time after tour origin and destination choice and maybe tour mode choice as a function of POE demand, time-of-day, etc. and requires re-running model components until we get a converged/averaged result.**
