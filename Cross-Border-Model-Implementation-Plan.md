@@ -47,7 +47,7 @@ lane_shares_by_purpose:
     ped: 0.5
 ```
 
-The output of the script are input tables - mazs, households, persons, tours for ActivitySim.
+The output of the script are input tables - mazs, households, persons, tours - for ActivitySim.
 
 ## Model Steps (or Submodels)
 The cross border model implemented in ActivitySim model steps will be:
