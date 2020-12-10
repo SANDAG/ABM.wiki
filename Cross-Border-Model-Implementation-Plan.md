@@ -98,7 +98,7 @@ The cross border submodel will need to create a new version of the existing tour
 This submodel sets the tour time-of-day using a probability lookup table.  It is essentially the same code as the existing ActivitySim trip scheduling submodel.  The result is tour start and end time fields.  
 
 ## tour_mode_choice
-This submodel sets the tour mode.  It is essentially the same code as the existing ActivitySim tour mode choice submodel.  The origin zone POE maz border wait time is used in this model (and the tour origin and destination model via logsums).  The result is a tour mode field.  This model does not currently include transit modes.
+This submodel sets the tour mode.  It is essentially the same code as the existing ActivitySim tour mode choice submodel.  The origin zone POE maz border wait time (see below) is used in this model (and the tour origin and destination model via logsums).  The result is a tour mode field.  This model does not currently include transit modes.
 
 ### stop_frequency
 This submodel sets the tour stop frequency.  It is essentially the same code as the existing ActivitySim tour stop frequency submodel.  The result is a tour stop frequency field and the creation of trips table.
@@ -131,4 +131,4 @@ python simulation.py -c yr_2020_configs -c configs -d data_yr2020 -o output_yr20
 ```
 
 ## Border Wait Time Function
-The dynamic POE wait time model maintains its data MAZ attributes.  The model calculates the POE wait time after tour origin and destination choice and maybe tour mode choice as a function of POE demand, time-of-day, etc. and requires re-running model components until we get a converged/averaged result.**
+A dynamic POE wait time model will be added and the model will maintain its data as MAZ attributes.  The model calculates the POE wait time after tour origin and destination choice and maybe tour mode choice as a function of POE demand, time-of-day, etc. and requires re-running model components until a converged/averaged result is achieved**
