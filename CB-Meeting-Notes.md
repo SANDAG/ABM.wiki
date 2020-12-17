@@ -1,4 +1,25 @@
 <details>
+	<summary><strong>Meeting Notes 12/14/20</strong></summary>
+
+1. Cross Border Wait Times
+	- Started to estimate a model with the wait time data for each lane type
+	- Wait time =  x1 * volume/total lanes (all stations) + x2 * volume/total lanes * SY(0,1) + x3 * volume/total lanes * OM(0,1,) + x4 + x5 * SY(0,1) + x6 * OM(0,1)
+	- X1 is estimate that considers all stations, x4 considers all stations, x2/x5 is added effect at San Ysidro and x3/x6 added effect at OM
+	- Will swap San Ysidro for Tecate so San Ysdor is the base scenario 
+	- Underlying assumption is future POE will behave similarly to the base POE
+	- Next step is to plot estimated wait times and make sure things are reasonable before testing specifications. 
+	- Otay Mesa East may have a fixed wait time/toll
+	- The toll and coefficients can be coded in yaml file
+2. Survey Memo
+	- RSG to review comments on Memo
+	- RSG to add cross border wait time analysis to memo
+3. Implementation
+	- Wiki has been updated
+	- Max working to setup Activity Sim, getting familiar with inputs and correct columns
+	- Decided not to add additional MAZs for POEs/Colonias 
+	- Utilities are stored in efficient way so they are fast to use in all downstream model components
+</details>
+<details>
 	<summary><strong>Meeting Notes 12/02/20</strong></summary>
 
 1. Housekeeping
