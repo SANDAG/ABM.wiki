@@ -3686,8 +3686,8 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 		<td>Shared Ride 3 for &lt;&lt;time period&gt;&gt; and &lt;&lt;vot&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>&lt;&lt;time_period&gt;&gt;_TRK_&lt;&lt;vot&gt;&gt;</td>
-		<td>Truck for &lt;&lt;time_period&gt;&gt; and &lt;&lt;vot&gt;&gt;</td>
+		<td>&lt;&lt;time_period&gt;&gt;_TRK_&lt;&lt;class&gt;&gt;</td>
+		<td>Truck for &lt;&lt;time_period&gt;&gt; and &lt;&lt;class&gt;&gt;</td>
 	</tr>
 	<tr>
 		<td>&lt;&lt;time_period&gt;&gt;_SOV_NT_&lt;&lt;vot&gt;&gt;</td>
@@ -3704,7 +3704,7 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 	<tr>
 		<td colspan="2">
 			<i>
-				vot = L (Low), M (Medium), or H (High)<br>
+				vot/class = L (Low), M (Medium), or H (High)<br>
 				time_period = EA, AM, MD, PM, EV
 			</i>
 		</td>
