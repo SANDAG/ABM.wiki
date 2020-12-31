@@ -1,4 +1,15 @@
 <details>
+	<summary><strong>Meeting Notes 12/30/20</strong></summary>
+
+1. Cross Border Wait Times
+	- Model for border crossing wait times evaluated using only terms with high significance
+	- Wait time (min) =  x1 * volume/total lanes (all stations) + x2 * volume/total lanes * OM(0,1) + x3 * volume/total lanes * TC(0,1,) + x4 + x5 * OM(0,1) + x6 * TC(0,1)
+	- fit looks reasonable with observed data. Ready Lane wait time at San Ysidro is set to a constant value to compensate for negatively correlated data
+	- Will do another estimation with a time of day factor.
+
+
+</details>
+<details>
 	<summary><strong>Meeting Notes 12/14/20</strong></summary>
 
 1. Cross Border Wait Times
