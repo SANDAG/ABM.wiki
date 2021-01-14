@@ -31,7 +31,7 @@ Next, the activity-based model reads in the newly generated synthetic population
 
 #### 4. Diagnostic Visualizer:
 
-Finally, the results of the tool may be queried, visualized, and explored using the [SANDAG Mode Choice Diagnostic Visualizer Notebook](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/validation/python/mode_choice_visualizer.ipynb). Filter the output data by purpose, mode, income, autos, etc. and superimpose the probability and/or utility results over a map of the region.
+Finally, the results of the tool may be queried, visualized, and explored using the [SANDAG Mode Choice Diagnostic Visualizer Notebook](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/mcd/mode_choice_visualizer.ipynb). Filter the output data by purpose, mode, income, autos, etc. and superimpose the probability and/or utility results over a map of the region.
 
 ## Configuring the Mode Choice Diagnostic Tool
 
@@ -283,7 +283,7 @@ Users may launch the stand-alone mode choice diagnostic Emme tool via the **Emme
 
 ## Visualizing the Mode Choice Diagnostic Results
 
-Launch the [MC Visualizer Jupyter Notebook](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/validation/python/mode_choice_visualizer.ipynb) and configure using the Diagnostic Tool outputs. Users must ensure [Jupyter](https://jupyter.org/install) is installed on their system. The [mc_utils.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/validation/python/mc_utils.py) helper file must be in the same directory as the notebook. Users will also need a MGRA shapefile of the study region in addition to the Diagnostic Tool outputs.
+Launch the [MC Visualizer Jupyter Notebook](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/mcd/mode_choice_visualizer.ipynb) and configure using the Diagnostic Tool outputs. Users must ensure [Jupyter](https://jupyter.org/install) is installed on their system. The [mc_utils.py](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/input/mcd/mc_utils.py) helper file must be in the same directory as the notebook. Users will also need a MGRA shapefile of the study region in addition to the Diagnostic Tool outputs.
 
 ### Configuration
 
