@@ -293,7 +293,7 @@ Configure the notebook using the outputs from the previous step. Many values can
 
 ### Filter Selection
 
-Choose from the available options to filter the tool results. The visualizer will plot the utility/probability between the selected zone and all other zones in the tool outputs. The **Direction** option determines whether the selected zone is an origin zone or a destination zone. The remaining options can further refine the results; selecting `All` will aggregate (average) all utilities/probabilities across the data dimension.
+Choose from the available options to filter the tool results. The visualizer will plot the utility/probability between the selected zone and all other zones in the tool outputs. The **Direction** option determines whether the selected zone is an origin zone or a destination zone. The **Bins** option will automatically default to six equally-sized chunks spanning the range of the utility/probability values. Changing these breakpoints will modify how the results are shaded on the map. The remaining options can further refine the results; selecting `All` will aggregate (average) all utilities/probabilities across the data dimension.
 
 <img src="wiki_images/mc_visualizer_selection.png" width="500">
 
