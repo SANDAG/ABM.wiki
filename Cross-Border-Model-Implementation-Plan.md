@@ -56,6 +56,7 @@ models:
   - initial_landuse
   - initialize_households
   - initialize_tours
+  - initialize_tvpb
   - tour_origin_and_destination
   - tour_scheduling
   - tour_mode_choice
@@ -73,6 +74,9 @@ The implementation plan for each submodel is described below.
 
 ### initialize_landuse
 This submodel reads the maz data file, which includes the POE_ID column and the Colonia_pop_accessibilty field.
+
+### initialize_tvpb
+This submodel reads the MAZ, TAZ, and TAP network los data and pre-computes the TAP to TAP total utilities for downstream models.
 
 ### tour_origin_and_destination
 This submodel calculates a tour origin (POE maz) and destination for each tour.  The choice set is (poe_maz to sandag_maz) pairs.  It uses the existing tour destination choice to first sample N alternatives with a more limited set of information and then evaluates the full utility (i.e. with mode logsums) for the sample set.  The model settings from the submodel yaml config file are:
