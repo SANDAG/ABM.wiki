@@ -1,4 +1,24 @@
 <details>
+	<summary><strong>Meeting Notes 01/28/21</strong></summary>
+
+  - Updated model design, including border wait time model, memo posted on box account for review
+  - The tour origin and destination choice model is now working and checked in to SANDAG's GitHub account
+  - We're running a 5k sample of HHs for development and testing
+  - Doyle is going to work on the taz/maz location sampling improvement and then Max will integrate it once it is ready
+  - This will help significantly with runtime
+  - The sample of alternatives correction factor is turned off in the Java UEC?
+  - The mode choice logsum term is commented out until we get tour mode choice working
+  - Next up is tour sampling, which is a probability lookup model.  We're going to copy the existing trip scheduling model and rename as a new submodel, something like tour_scheduling_probabilitic
+  - We may refactor the code so trip and tour can use the same underlying code
+  - After that we'll do tour mode choice, which seems straightforward
+  - Then we'll turn the logsum back on in OD choice and run a full sample
+  - We'll use all time periods and multiprocessing too (and hopefully Jeff's taz/maz sampling code too)
+  - And then we'll have a good idea about runtime performance 
+  - Then on to the trip based models
+
+</details>
+
+<details>
 	<summary><strong>Meeting Notes 12/30/20</strong></summary>
 
 1. Cross Border Wait Times
