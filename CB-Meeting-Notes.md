@@ -1,4 +1,15 @@
 <details>
+	<summary><strong>Meeting Notes 02/10/21</strong></summary>
+
+  - Cross Border Wait Time updated in the Memo, this is up on box for review.
+  - Max and Ben are working on the tour mode choice logsum issue inside the tour mode choice software improvement. Currently ActivitySim doesn't have the plumbing for communication between trip and tour mode choice. This is necessary for the crossborder model because the tour mode is really the 'border crossing' mode and has different implication for the trip mode choice. i.e. Someone walking across the border (tour mode = walk) may be picked up, take transit, or a taxi. Currently the resident model doesn't deal with this as the trip modes are constrained by the tour mode. However, it seems more theoretically attractive to implement this feature in the resident model as well, since travelers who start a tour by walking may also take other modes throughout the tour. Max will take a look to see how much effort this would be to implement and we will revisit the issue. The implications on the run time also need to be considered. This is also something to bring up to the ASIM consortium.
+  - There is still a memory issue while testing the 3 Zone Marin examply using SANDAG data. Enrique to forward some of the crash report/data and Ben and Max will take a look.
+
+
+</details>
+
+
+<details>
 	<summary><strong>Meeting Notes 01/28/21</strong></summary>
 
   - Updated model design, including border wait time model, memo posted on box account for review
