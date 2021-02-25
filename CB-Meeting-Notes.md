@@ -2,7 +2,11 @@
 	<summary><strong>Meeting Notes 02/24/21</strong></summary>
 
   - Cross Border Wait Time updated in the Memo, this is up on box for review.
-  - Max and Ben have the tour and trip mode choice model running.  
+  - Tour and trip mode choice model running.  Tour mode choice calls trip mode choice if optionally configured.  Trip mode choice calls TVPB.  Trip mode choice also gets all three VOT skims and then picks the right one for each trip chooser based trip chooser VOT.  Thus, no code changes required to support SANDAG's 4D skims.  
+  - Not sure yet about runtimes....just doing some basic testing for getting the code working.
+  - Tour mode choice has a tourPurpose UEC bug and trip mode choice has a totalStops/Trips bug for correction
+  - Next steps, work through remaining models with the hope to have the system running in a couple weeks
+  - Then we'll pull in the location choice presampling update and do a step-by-step validation exercise
 
 </details>
 <details>
