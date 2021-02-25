@@ -4,6 +4,7 @@
   - Cross Border Wait Time updated in the Memo, this is up on box for review.
   - Max and Ben have the tour and trip mode choice model running.  
 
+</details>
 	<summary><strong>Meeting Notes 02/10/21</strong></summary>
 
   - Cross Border Wait Time updated in the Memo, this is up on box for review.
