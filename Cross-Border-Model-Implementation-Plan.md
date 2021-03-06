@@ -114,7 +114,7 @@ This submodel sets the trip purpose using a probability lookup table.  It is ess
 This submodel sets the trip destination choice.  It is essentially the same code as the existing ActivitySim trip destination choice submodel, complete with sampling and then evaluation of the full utility (using logsums) for the sample set.  The result is a trip destination field.
 
 ### trip_scheduling
-This submodel sets the trip departure time using a probability lookup table.  It is essentially the same code as the existing ActivitySim trip scheduling submodel.  The result is a trip departure time field.
+This submodel sets the trip departure time using a probability lookup table.  It is similar to the existing ActivitySim trip scheduling submodel but looks up a probability based on the duration rather than the depart period.  The result is a trip departure time field.
 
 ### trip_mode_choice
 This submodel sets the trip mode choice.  It is essentially the same code as the existing ActivitySim trip mode choice submodel.  The result is a trip mode field.  It currently uses transit modes and therefore transit virtual path building.
