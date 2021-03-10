@@ -102,7 +102,7 @@ The cross border submodel will need to create a new version of the existing tour
 This submodel sets the tour time-of-day using a probability lookup table.  It is essentially the same code as the existing ActivitySim trip scheduling submodel.  The result is tour start and end time fields.  
 
 ### tour_mode_choice
-This submodel sets the tour mode.  It is similar to the existing ActivitySim tour mode choice submodel, but calls trip mode choice for the inbound and outbound legs conditional on a tour mode being choosen.  The origin zone POE maz border wait time (see below) is used in this model (and the tour origin and destination model via logsums).  The result is a tour mode field.  This model does not currently include transit modes.
+This submodel sets the tour mode.  It is similar to the existing ActivitySim tour mode choice submodel, but calls trip mode choice for the inbound and outbound legs conditional on a tour mode being choosen.  This model is therefore more like a border crossing mode model that considers the various trip leg mode options as well.  The origin zone POE maz border wait time (see below) is used in this model (and the tour origin and destination model via logsums).  The result is a tour mode field.  This model does not currently include transit modes directly but instead considers them via the trip mode choice model.
 
 ### stop_frequency
 This submodel sets the tour stop frequency.  It is essentially the same code as the existing ActivitySim tour stop frequency submodel.  The result is a tour stop frequency field and the creation of trips table.
