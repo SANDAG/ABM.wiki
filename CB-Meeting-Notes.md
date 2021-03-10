@@ -1,4 +1,23 @@
 <details>
+	<summary><strong>Meeting Notes 03/10/21</strong></summary>
+
+  - Cross Border Wait Time updated in the Memo, this is up on box for review.
+  - Now working on implementing trip scheduling model, which is the last model remaining to be implemented
+  - Required a new submodel since the probability lookup table is by duration as opposed to the existing asim model which is by depart hour
+  - Max/Joel to talk through any remaining questions related to the implementation
+  - This is an improved version over the existing asim approach (but the DaySim approach is even better - it makes more sense and works better with DTA)
+  - Next steps - get running all the way through, pull in upstream code revisions (including revising trip models for named coefficients and adding presampling to the destination choice models), run a full sample, validate results, review runtimes
+  - Max update https://github.com/SANDAG/ABM/wiki/Cross-Border-Model-Implementation-Plan as needed once the software is up and running
+  - Enrique running develop2 and experimenting with runtimes, settings, and data input issues
+  - Will try more processors, different chunksizes, and SET MKL_THREADS=1 to get better runtimes
+  - Enrique create issue for assertation issue
+  - Asim accessibility calculator is MTC TM1's aggregate zone calculator and runs slow for SANDAG because of TVPB and lack of caching
+  - We should build a better accessibility calculator - a disaggregate smart sampling approach like Joel suggested
+  - The accessibility calculator is not needed for the cross border model but for ABM3
+
+</details>
+
+<details>
 	<summary><strong>Meeting Notes 02/24/21</strong></summary>
 
   - Cross Border Wait Time updated in the Memo, this is up on box for review.
