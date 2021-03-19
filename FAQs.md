@@ -50,7 +50,7 @@ The disaggregate simulation models are implemented in Java. The aggregate models
 
 **13.	What is the approximate model runtime?**
 
-The model runtimes vary by model year, scenario, and the server used. Approximate model runtimes in ABM2 recent release 14.1.0 for years 2016 and 2035 are 35 and 40 hours respectively. The model runtime in ABM 2+ for years 2016 and 2035 are 34 and 37 hours respectively, which was approximate 2~3 hours shorter than previous ABM2 releases. These runtimes are based on a single machine deployment.
+The model runtimes vary by model year, scenario, and the server used. Approximate model runtimes in ABM2 recent release 14.1.0 for years 2016 and 2035 are 35 and 40 hours respectively. The model runtime in ABM 2+ release 14.2.1 for years 2016 and 2035 are 34 and 37 hours respectively, which was approximate 2~3 hours shorter than previous ABM2 releases. These runtimes are based on a single machine deployment.
 
 **14.	How many ABM servers does SANDAG have? What are the specs?**
 
