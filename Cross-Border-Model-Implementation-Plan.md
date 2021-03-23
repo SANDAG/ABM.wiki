@@ -3,11 +3,12 @@ The plan is to replicate the existing model ([code](https://github.com/SANDAG/AB
 ## Preprocessor Script
 The Cross Border model starts with a SANDAG specific pre-processor Python script that reads a yaml config file.  This script has two purposes:
   - Preprocess Mexican Colonias (tazs) and Ports of entry (POE) to create a POE Mexican population accessibility term at the MAZ level
-  - Generate a tour, household, and person table for input to ActivitySim based on the input number of tours
+  - Generate a tour, households, and persons table for input to ActivitySim based on the input number of tours
+  - Reformat auxiliary input files (e.g. probability lookup tables, configs, etc.) according to ActivitySim data schema
 
 ActivitySim operates on three types of zones - microzones, tazs, and taps.  The Cross Border model has two additional types of zones - Mexican Colonias (tazs) and Ports of entry (POE).  The Colonias are coded with population and distance and time to each POE.  Each POE is associated with a microzone via the microzone POE_ID field in the input file.  
 
-The first step in this script calculates the POE Mexican population accessibility term at the MAZ level.  The output file is an update microzone table with a new field: Colonia_pop_accessibilty.  The yaml config file contains:
+The first step in this script calculates the POE Mexican population accessibility term at the MAZ level.  The output file is an update microzone table with a new field: Colonia_pop_accessibilty. The yaml config file contains:
 
 ```
 maz_data_file: mazs.csv
@@ -53,17 +54,18 @@ The output of the script are input tables - mazs, households, persons, tours - f
 The cross border model ActivitySim model steps are:
 ```
 models:
-  - initial_landuse
+  - initialize_landuse
   - initialize_households
   - initialize_tours
+  - initialize_los
   - initialize_tvpb
-  - tour_origin_and_destination
-  - tour_scheduling
-  - tour_mode_choice
+  - tour_od_choice
+  - tour_scheduling_probabilistic
+  - tour_mode_choice_simulate
   - stop_frequency
   - trip_purpose
-  - trip_destination
   - trip_scheduling
+  - trip_destination
   - trip_mode_choice
   - write_trip_matrices
   - write_tables
@@ -75,10 +77,10 @@ The implementation plan for each submodel is described below.
 ### initialize_landuse
 This submodel reads the maz data file, which includes the POE_ID column and the Colonia_pop_accessibilty field.
 
-### initialize_tvpb
+### initialize_los/initialize_tvpb
 This submodel reads the MAZ, TAZ, and TAP network los data and pre-computes the TAP to TAP total utilities for downstream models.
 
-### tour_origin_and_destination
+### tour_od_choice
 This submodel calculates a tour origin (POE maz) and destination for each tour.  The choice set is (poe_maz to sandag_maz) pairs.  It uses the existing tour destination choice to first sample N alternatives with a more limited set of information and then evaluates the full utility (i.e. with mode logsums) for the sample set.  The model settings from the submodel yaml config file are:
 
 ```
