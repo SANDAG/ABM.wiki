@@ -1,4 +1,18 @@
 <details>
+	<summary><strong>Meeting Notes 03/24/21</strong></summary>
+
+  - draft re-implementation of CB model in ActivitySim is running from start to finish
+  - see https://github.com/SANDAG/ABM/tree/asim-cross-border/src/asim_cross_border
+  - now working on merging in latest updates to develop
+  - then work on validation against old model results
+  - need to clean up repo example a bit and also https://github.com/SANDAG/ABM/wiki/Cross-Border-Model-Implementation-Plan
+  - will then do full scale run and add in border wait time function, more tests, and estimation data bundle writing
+  - then do pull request to activitysim
+  - discussed sandag 3 zone experimentation work, including chunking settings, need for tapLines file
+
+</details>
+
+<details>
 	<summary><strong>Meeting Notes 03/10/21</strong></summary>
 
   - Cross Border Wait Time updated in the Memo, this is up on box for review.
