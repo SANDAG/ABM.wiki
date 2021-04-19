@@ -1,4 +1,23 @@
 <details>
+	<summary><strong>Meeting Notes 04/07/21</strong></summary>
+
+  - finishing merge of latest code into sandag cross border fork
+  - after that, setup on Windows server, run 100% sample, fix any issues, report runtimes, add presampling to tour od model, and then validation 
+  - will do validation submodel by submodel against old model results 
+  - need to program border wait time function 
+  - will need to format survey - it is just tours and trips - to match asim format for estimation 
+  - 45 minutes for existing CB model and hoping for around 20 minutes for new model
+  - we'll do a training on expression writing / tuning next Tuesday
+    - expressions overview, including annotations
+    - review ARC, SEMCOG, and Cross Border examples
+  - border wait time model will have performance implications since it will be iterative
+    - will iterate with tour OD model
+    - will need to average to converge, like shadow price / MSA
+    - will option to run or not and will usually be turned off
+  - start working on the estimation plan now
+</details>
+
+<details>
 	<summary><strong>Meeting Notes 03/24/21</strong></summary>
 
   - draft re-implementation of CB model in ActivitySim is running from start to finish
