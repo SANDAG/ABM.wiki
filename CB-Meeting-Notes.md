@@ -1,4 +1,28 @@
 <details>
+	<summary><strong>Meeting Notes 04/22/21</strong></summary>
+
+  - latest code merged into sandag cross border fork
+  - ran 100% sample and realized tour mode choice logsum was turned off which is also now fixed 
+  - Pre-sampling is implemented but needs debugging. As it currently exists for specific sub-models it takes a little more effort to port over to a new sub-model.
+  - Enrique improved the runtimes for tour OD choice by editing some of the expressions. He will touch base with Max.
+  - Model currently uses 40 time bins, need to move to using 48 half-hour bins and can reference SEMCOG for this where is is already implemented. 
+  - Border Wait time model will need inputs, Max to forward files to Hannah to format survey data.
+  - Need to check the properties used for path calculations and check UECs for bugs.
+    - max_paths_across_tap_sets is currently set to 3 but should be 4 and max_paths_per_tap_set is set to 1 but should be 2 in order to remain consistent with java code
+  - Estimation works backwards from last model to first:
+    - Start with trip mode choice estimation: requires creation of trip data tables from survey, will likely not give good results
+    - Stop location choice constrained by tour mode, OD
+    - Trip scheduling and purpose files to be prepared from survey
+    - Stop frequency gets estimated 
+    - Tour mode choice gets estimated (conditional on lane crossing type)
+    - Tour POE/destination choice gets estimated
+  - CB model will only predict wait time by border crossing type, there is not a lane choice model. Likely, will have SENTRI/Ready pass ownership as an attribute so they see the pass lane wait time. There will not be a component to model pass ownership in the future as it is a border operations decision. i.e. increase in pass ownership affects number of lanes/congestion and lanes are not optimized for speed from CBP.
+  - Project deadline current goal is end of Nov.
+
+</details>
+
+
+<details>
 	<summary><strong>Meeting Notes 04/07/21</strong></summary>
 
   - finishing merge of latest code into sandag cross border fork
