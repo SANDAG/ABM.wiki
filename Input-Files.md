@@ -918,7 +918,15 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
     </tr>
     <tr>
         <td>pseudomsa</td>
-        <td>Pseudo MSA</td>
+        <td>Pseudo MSA - <br>
+            1: Downtown <br>
+            2: Central <br>
+            3: North City <br>
+            4: South Suburban <br>
+            5: East Suburban <br>
+            6: North County West <br>
+            7: North County East <br>
+            8: East County</td>
     </tr>
     <tr>
         <td>parkarea</td>
