@@ -1824,6 +1824,7 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
             3 = Regional Arterial System (RAS)<br>
             4 = Regionally Significant Arterials (RSA)<br>
             5 = Local facilities
+            6 = Local road
         </td>
     </tr>
     <tr>
