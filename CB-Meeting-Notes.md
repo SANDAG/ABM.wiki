@@ -1,4 +1,16 @@
 <details>
+	<summary><strong>Meeting Notes 06/02/21</strong></summary>
+  - Latest model summaries here, https://nbviewer.jupyter.org/github/SANDAG/ABM/blob/f613bca58d8dd76708863d9ae4ef3197ef8b1c6b/src/asim_cross_border/cross_border_validation.ipynb
+  - Fixed several issues since we last talked: walk mode walk times, removed sample correction factor like previous model (but will add back later), corrected sentri shared by purpose, dropped the extra POE, corrected a couple incorrect coefficient labels
+  - Results are looking better, but we still have a tour OD distribution issue....way too many short trips
+  - Issue appears to be the piecewise distance terms in the destination choice models...they are not coded consistently
+  - Will fix and re-run summaries.  Also add backstopping of walk times if not in the MAZ to MAZ file.  Will share results with SANDAG.
+  - Need to add writing of estimation data bundle to tour OD model and move the trip destination sampling coefficients to a coefficient file.
+  - Will clean-up the summaries notebook and check-in.
+  - Then can get Hannah working on the estimation setup
+</details>
+
+<details>
 	<summary><strong>Meeting Notes 04/22/21</strong></summary>
 
   - latest code merged into sandag cross border fork
