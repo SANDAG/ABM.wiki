@@ -11,14 +11,14 @@ Follow the steps below to create a model scenario folder using SANDAG’s tool:
 1. Check for an open server using the DOS tool mascot-abm.
 2. Log into server
 3. Using the *show hidden icons* arrow on the task bar, click the *INRO Software Manager* to check if EMME license is operating. If it's not, log into license server on Mustang by typing in the Host box: `mustang.sandag.org:5170 (automatic)`
-4. Using the server’s Windows Explorer, navigate to `T:\ABM\release\ABM\version_14_0_1\dist`
+4. Using the server’s Windows Explorer, navigate to `T:\ABM\release\ABM\version_14_2_1\dist`
 5. Double click on `createStudyAndScenario.exe` and click *Run*.
-6. On pop-up, enter fields in *Create an ABM scenario*. Make sure to enter the correct version and year and know your *Scenario Folder* (where you will run model from; typically `study area/abm_runs`) and your *Network Folder* (input networks). Browse to an existing folder or copy (*ctrl + c*) and paste (*ctrl + v*) paths to minimize chance of typos. After fields are entered, click *Create*. 
+6. On pop-up, enter fields in *Create an ABM scenario*. Make sure to enter the correct ABM version, EMME version, year, and know your *Scenario Folder* (where you will run the model from; typically `study area/abm_runs`) and your *Network Folder* (input networks). Browse to an existing folder or copy (*ctrl + c*) and paste (*ctrl + v*) paths to minimize chance of typos. After fields are entered, click *Create*. 
 
-![](wiki_images/create_abm_scenario_gui.png) 
+![](wiki_images/create_abm_scenario_gui_updated.png) 
 
 7. A DOS window will open and necessary files will be copied. If you have a server with a valid license, it will pause for about 30-45 seconds on *init emme folder*. You will get a pop-up window that says you have successfully created the scenario. Click *Quit*. Exit the GUI by clicking on *Quit*.
-8. Go to your newly created **abm_run** folder and double check on input files/date stamps to verify they match expected date stamps. Make any modifications to input files (ie `parametersByYears.csv` for adjusting auto operating costs, or `mgra_based_inputXXX.csv` file for adjusting parking costs). Refer to [confluence page](confluence-page) to know how and where to make changes.
+8. Go to your newly created **abm_run** folder and double check on input files/date stamps to verify they match expected date stamps. Make any modifications to input files (ie `parametersByYears.csv` for adjusting auto operating costs, `filesByYears.csv` for specifying year-specific files, or `mgra_based_inputXXX.csv` file for adjusting parking costs). Refer to [confluence page](confluence-page) to know how and where to make changes.
 
 ### Create Networks (SANDAG Staff)
 
@@ -54,13 +54,13 @@ The [CTRampEnv.bat](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resou
 | set MATRIX_MANAGER_PORT = 1191 <br> set HH_MANAGER_PORT = 1129 | Ports for matrix manager and household manager. Usually the same across machines, so do not change. |
 | set SNODE = yes <br> set MAIN = localhost <br> set NODE1 = localhost <br> set NODE3 = ${node.2.name} <br> set NODE3 = ${node.3.name} | Single setup settings. Do not change unless multi node setup. |
 | set MAIN_IP = 127.0.0.1 <br> set HHMGR_IP = 127.0.0.1 | Main IP addresses. Usually the same on every machine for a single machine setup | 
-| set MEMORY_MTXMGR_MIN  =  60000m <br> set MEMORY_MTXMGR_MAX = 70000m <br> set MEMORY_HHMGR_MIN = 1000m <br> set MEMORY_HHMGR_MAX = 20000m <br> set MEMORY_CLIENT_MIN = 30000m <br> set MEMORY_CLIENT_MAX = 80000m <br> set MEMORY_SPMARKET_MIN = 30000m <br> set MEMORY_SPMARKET_MAX = 180000m <br> set MEMORY_BIKELOGSUM_MIN = 26000m <br> set MEMORY_BIKELOGSUM_MAX = 50000m <br> set MEMORY_WALKLOGSUM_MIN = 26000m <br> set MEMORY_WALKLOGSUM_MAX = 50000m <br> set MEMORY_BIKEROUTE_MIN = 26000m <br> set MEMORY_BIKEROUTE_MAX = 50000m <br> set MEMORY_DATAEXPORT_MIN = 30000m <br> set MEMORY_DATAEXPORT_MAX = 140000m <br> set MEMORY_EMFAC_MIN = 10000m <br> set MEMORY_EMFAC_MAX = 15000m <br> set MEMORY_VALIDATE_MIN = 10000m <br> set MEMORY_VALIDATE_MAX = 15000m | JVM allocations. Do not change. |
+| set MEMORY_MTXMGR_MIN  =  60000m <br> set MEMORY_MTXMGR_MAX = 70000m <br> set MEMORY_HHMGR_MIN = 1000m <br> set MEMORY_HHMGR_MAX = 30000m <br> set MEMORY_CLIENT_MIN = 30000m <br> set MEMORY_CLIENT_MAX = 90000m <br> set MEMORY_SPMARKET_MIN = 30000m <br> set MEMORY_SPMARKET_MAX = 150000m <br> set MEMORY_BIKELOGSUM_MIN = 20000m <br> set MEMORY_BIKELOGSUM_MAX = 30000m <br> set MEMORY_WALKLOGSUM_MIN = 20000m <br> set MEMORY_WALKLOGSUM_MAX = 30000m <br> set MEMORY_BIKEROUTE_MIN = 20000m <br> set MEMORY_BIKEROUTE_MAX = 30000m <br> set MEMORY_DATAEXPORT_MIN = 30000m <br> set MEMORY_DATAEXPORT_MAX = 140000m <br> set MEMORY_EMFAC_MIN = 10000m <br> set MEMORY_EMFAC_MAX = 15000m <br> set MEMORY_VALIDATE_MIN = 10000m <br> set MEMORY_VALIDATE_MAX = 15000m | JVM allocations. Do not change. |
 | set PROPERTIES_NAME = sandag_abm | Main property file name |
 | set MAPDRIVE = T: | all nodes need to map the scenario drive, currently mapped as T: |
 | set MAPDRIVEFOLDER = \\\\sandag<i></i>.org\transdata | MAPDRIVEFOLDER |
 | set USERNAME = XX <br> set PASSWORD = XX  | Account for remote access using psexec |
 | set MAPANDRUN = mapAndRun.bat | Location of mapAndRun.bat on remote machines |
-| set JAVA_64_PATH = C:\\Progra~1\\Java\\jre1.8.0_151 | 64-bit Java path. Make sure the machine has the path. |
+| set JAVA_64_PATH = C:\\Progra~1\\Java\\jre1.8.0_162 | 64-bit Java path. Make sure the machine has the path. |
 
 After preparing the computing environment by setting paths, [runDriver.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runDriver.cmd), [runHhMgr.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runHhMgr.cmd), and [runMtxMgr.cmd](https://github.com/SANDAG/ABM/blob/ABM2_TRUNK/src/main/resources/runMtxMgr.cmd) then start up three separate Java programs, which need to be initiated prior to the travel model being executed. These three programs are called using the following commands: 
 
