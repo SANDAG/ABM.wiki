@@ -1,4 +1,22 @@
 <details>
+	<summary><strong>Meeting Notes 06/16/21</strong></summary>
+
+  - Fixed issue with POEs being assigned to internal MAZs but external TAZs
+  - Fixed issue with distance skim lookup as a result
+  - External TAZs had centroid connectors with arbitrary? lengths that add trip distance to skims
+  - Re-ran summaries and tour OD results and tour mode choice results looking much better
+  - Need to add writing of estimation data bundle to tour OD model
+  - Already moved the trip destination sampling coefficients to a coefficient file
+  - Then can get Hannah working on the estimation setup
+  - Then implement border wait time function script
+  - Moving forward, POEs will be associated with internal MAZs and their internal TAZs for consistency purposes
+  - Need to make sure to build trip matrices to external TAZs those post-activitysim
+  - Enrique sped up TVPB through better multiprocessing settings and will share with Max
+
+</details>
+
+
+<details>
 	<summary><strong>Meeting Notes 06/02/21</strong></summary>
 
   - Latest model summaries here, https://nbviewer.jupyter.org/github/SANDAG/ABM/blob/f613bca58d8dd76708863d9ae4ef3197ef8b1c6b/src/asim_cross_border/cross_border_validation.ipynb
