@@ -3290,7 +3290,7 @@ Transit fares between TAP pairs
     </tr>
     <tr>
         <td>Rd20full</td>
-        <td>Road Name</td>
+        <td>Road/Street Name</td>
     </tr>
     <tr>
         <td>A</td>
@@ -3314,31 +3314,75 @@ Transit fares between TAP pairs
     </tr>
     <tr>
         <td>ABBikeClas</td>
-        <td>Type of Bike Facility in AB direction</td>
+        <td>
+            Type of Bike Classification in AB direction where:<br>
+            1 = Multi-Use Path<br>
+            2 = Bike Lane<br>
+            3 = Bike Route
+        </td>
     </tr>
     <tr>
         <td>BABikeClas</td>
-        <td>Type of Bike Facility in BA direction</td>
+        <td>
+            Type of Bike Classification in BA direction where:<br>
+            1 = Multi-Use Path<br>
+            2 = Bike Lane<br>
+            3 = Bike Route
+        </td>
     </tr>
     <tr>
         <td>AB_Lanes</td>
-        <td>Presence of vehicle Lanes in AB direction</td>
+        <td>Number of Lanes in AB direction</td>
     </tr>
     <tr>
         <td>BA_Lanes</td>
-        <td>Presence of vehicle Lanes in BA direction</td>
+        <td>Number of Lanes in BA direction</td>
     </tr>
     <tr>
         <td>Func_Class</td>
-        <td>Type of Road Facility</td>
+        <td>
+            Type of Road Functional Class where:<br>
+            1 = Freeway to Freeway Ramp<br>
+            2 = Light (2-lane) Collector Street<br>
+            3 = Rural Collector Road<br>
+            4 = Major Road/4-lane Major Road<br>
+            5 = Rural Light Collector/Local Road<br>
+            6 = Prime Arterial<br>
+            7 = Private Street<br>
+            8 = Recreational Parkway<br>
+            9 = Rural Mountain Road<br>
+            A = Alley<br>
+            B = Class I Bicycle Path<br>
+            C = Collector/4-lane Collector Street<br>
+            D = Two-lane Major Street<br>
+            E = Expressway<br>
+            F = Freeway<br>
+            L = Local Street/Cul-de-sac<br>
+            M = Military Street within Base<br>
+            P = Paper Street<br>
+            Q = Undocumented<br>
+            R = Freeway/Expressway On/Off Ramp<br>
+            S = Six-lane Major Street<br>
+            T = Transitway<br>
+            U = Unpaved Road<br>
+            W = Pedestrian Way/Bikeway<br>
+        </td>
     </tr>
     <tr>
         <td>Bike2Sep</td>
-        <td>Physically-separated on-street bike lane</td>
+        <td>
+            Separated Bike Lane Flag where:<br>
+            0 = No<br>
+            1 = Yes
+        </td>
     </tr>
     <tr>
         <td>Bike3Blvd</td>
-        <td>Bicycle boulevards</td>
+        <td>
+            Bike Boulevard Lane Flag where:<br>
+            0 = No<br>
+            1 = Yes
+        </td>
     </tr>
     <tr>
         <td>SPEED</td>
