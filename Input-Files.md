@@ -3285,11 +3285,11 @@ Transit fares between TAP pairs
         <th>Description</th>
     </tr>
     <tr>
-        <td>Roadsegid</td>
+        <td>ROADSEGID</td>
         <td>Road Segment ID</td>
     </tr>
     <tr>
-        <td>Rd20full</td>
+        <td>RD20FULL</td>
         <td>Road/Street Name</td>
     </tr>
     <tr>
@@ -3299,6 +3299,14 @@ Transit fares between TAP pairs
     <tr>
         <td>B</td>
         <td>Foreign key of second node</td>
+    </tr>
+    <tr>
+        <td>A_LEVEL</td>
+        <td>Level of first node</td>
+    </tr>
+    <tr>
+        <td>B_LEVEL</td>
+        <td>Level of second node</td>
     </tr>
     <tr>
         <td>Distance</td>
@@ -3386,7 +3394,23 @@ Transit fares between TAP pairs
     </tr>
     <tr>
         <td>SPEED</td>
-        <td>bike speeds in miles/hour</td>
+        <td>Road Speed</td>
+    </tr>
+    <tr>
+        <td>A_Elev</td>
+        <td>A Node Elevation</td>
+    </tr>
+    <tr>
+        <td>B_Elev</td>
+        <td>B Node Elevation</td>
+    </tr>
+    <tr>
+        <td>ProjectID</td>
+        <td>Project ID in the regional bike network</td>
+    </tr>
+    <tr>
+        <td>Year</td>
+        <td>Year built/opened to the public</td>
     </tr>
     <tr>
         <td>Scenicldx</td>
@@ -3443,7 +3467,11 @@ Transit fares between TAP pairs
     </tr>
     <tr>
         <td>Signal</td>
-        <td>Traffic Signal Presence:1: Presence; 0: Absence</td>
+        <td>
+            Traffic Signal Presence where:<br>
+            0 = Absence<br>
+            1 = Presence
+        </td>
     </tr>
 </table>
 
