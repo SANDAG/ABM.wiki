@@ -1,4 +1,22 @@
 <details>
+	<summary><strong>Meeting Notes 07/14/21</strong></summary>
+
+  - ActivitySim Software Updates:
+	- Alternative specific constants coded in the transit virtual path builder pre-processor weren't set correctly because of the way CT-Ramp calculates constants for different transit technologies taking the best of all possible constants and cascades through them from Commuter Rail to Express bus. Didn't want to implement this in ASIM for better debugging of constant values. Now this is fixed.
+	- TNC Costs were incorrect as a result of only part of the cost being converted from dollars to cents (fares were too low). After fixing this, there are fewer TNC trips and they have shorter distances. 
+	- Found a bug in the CT-Ramp code. The class that exposes the memory state of certain variables isn't being initialized for several of them and they aren't being set to the right tour purpose or SENTRI ownership. The constants only differentiate for mandatory v. non-mandatory and SENTRI. This means that changes in SENTRI shares from base to the future aren't reflected in the model in tour mode choice. Added this 'bug' into the ASIM code to replicate the results and did see a large improvement in tour mode choice comparison. RSG to forward results with/without this change in order to see the magnitude of difference when deciding if this will be fixed in the JAVA code.
+	- Still over predicting walk to transit trips relative to CT-Ramp. Also still seeing distribution of trips to PMSA 2, and 4 differing from CT-Ramp. Could have to do with parking costs. Still looking into this as the last hold-out!
+  - Model Estimation
+	- Hannah began working with the estimation data bundles created by Max. The uecs were originally setup with an old version of ASIM without estimation mode so some of the coefficients were in the variable expressions instead of the alternative columns. Hannah is re-coding the files. 
+	- Using Larch instead of ALOGIT for this estimation. 
+  - Notes on Transit Virtual Path Builder
+	- TVPB pre-computes costs from MAZ to TAPs and TAP to TAP for different skims. It converts utiliteis and best path UEC into a generalized cost for the access/egress and TAP-TAP so in Mode Choice you can quickly calc the costs of transit through all options of all nearby boarding and alighting taps for different transit routes.
+	- It does consider transit sub-mode. In the TAP-TAP spreadsheet there are constants and different components of skims to be aware of the share of IVT in bus/rail for example. IVT comes from the warm-up trip tables
+	- It does multiple transit assignments for different settings (stop to stop which are fed in to transit virutal path builder which takes that in combo with MAZ to TAP costs and enumerates possible paths to nearby taps from skims, through all combos of alighting taps. It outputs components of the accessibilities which get put back together in mode choice. There are too many MAZ to MAZ combos to keep track of so it calculates the MAZ-TAP costs for the best few paths and calculates the tap to tap generalized costs for the boarding and alighting sides. It stores this info to look up later and build the path.  
+	- Joel to send email with a slide deck about this process. 
+</details>
+
+<details>
 	<summary><strong>Meeting Notes 06/16/21</strong></summary>
 
   - Fixed issue with POEs being assigned to internal MAZs but external TAZs
