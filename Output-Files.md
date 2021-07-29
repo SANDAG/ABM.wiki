@@ -707,7 +707,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>WorkLocation</td>
 		<td>
 			Work location MGRA<br>
-			-1 = Non-Worker<br>
+			0 = Non-Worker<br>
 			99999 = Work-at-Home
 		</td>
 	</tr>
@@ -723,7 +723,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>SchoolLocation</td>
 		<td>
 			School Location MGRA:<br>
-			-1 = non-student<br>
+			0 = non-student<br>
 			88888 = home schooling
 		</td>
 	</tr>
