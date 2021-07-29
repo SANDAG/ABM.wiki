@@ -1,4 +1,29 @@
 <details>
+	<summary><strong>Meeting Notes 07/29/21</strong></summary>
+
+  - ActivitySim Software Updates:
+	- Border Wait time model is implemented but needs to be adjusted for hourly volumes and check implementation of standard lane (saw zero volumes).
+          - number of iterations is configurable by user, currently set to run 3 where each iteration uses a smaller and smaller fraction of the old wait times.
+        - Pre-processor now has three flags: -P to run pre-processor, -W to run the wait times and -A to run activitysim. Need to re-name this to indicate it can run the full model (xborder_model.py)
+        - the border wait times with a full sample and 3 iterations runs in about 15 mins but this will not need to be run for every Asim run as they are an input (generate once and use as input). 
+        - Can use generated border wait times as initial time instead of CT-Ramp outputs. Max to run 5-10 iterations and see how wait times stabilize
+        - Max to update wiki page with xborder instructions and info       
+    - Pending Software updates (half-day of Max time):
+      - Update time windows
+      - remove cargo purpose
+      - fix definition of mandatory tour types
+      - re-activate tour purpose and SENTRI flags in tour mode choice model
+      - clean up piece-wise distance functions in tour OD model and tour mode choice
+      - fix inconsistencies in in internal/external TAZ id usage.
+  - Model Estimation:
+	
+      - Hannah has been setting up estimation workbooks to work with sample estimation data bundle 
+      - Worked out a few bugs in this and think we have a working version but want to double check.
+      - Max to send finalized data bundles by end of the week
+
+	</details>
+
+<details>
 	<summary><strong>Meeting Notes 07/14/21</strong></summary>
 
   - ActivitySim Software Updates:
