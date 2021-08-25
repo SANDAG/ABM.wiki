@@ -1,4 +1,24 @@
 <details>
+	<summary><strong>Meeting Notes 08/25/21</strong></summary>
+
+  - Model Estimation
+	- Hannah is working with the estimation notebooks using the example estimation data bundles. Some changes are needed to the specifications and setup to get them to run for this example. Tour Mode choice and Stop Frequency seem to be in good shape and will move on to tour OD choice and trip mode choice.  
+	- Estimation is done with Larch.
+	-  Hannah to upload notebooks to gitthub
+  - Crossborder Software Updates
+	- Max has started a PR to discuss which changes for the crossborder model to ASIM should be merged back to the main repository or be an extension or PR for the crossborder implementation alone
+	- This will be part of a larger discussion internally and with the Consortium, but want to get this on peoples' minds now.
+	- Brand new modules and steps specific to the crossborder model are easy to keep in the PR/extensions folder. They can be included as one of the ASIM examples so that as ASIM evolves they are maintained.
+	- The more complicated question is how to handle modules/steps that have been significantly changed. Which changes are relevant to other agencies and which are crossborder specific. There is always the option to treat them like brand new modules with the caveat that there is a lot of overlap and redundancy with the existing module/step in ASIM
+  - Next Steps
+	- Max to run all asim tests for the crossborder model
+	- Hannah to finalize estimation notebooks and put on github
+  - A Note on Larch
+	- documentation on larch can be found here <https://larch.newman.me/>
+        - documentation on how ASIM does the estimation can be found here <https://activitysim.github.io/activitysim/estimation.html>
+	- ASIM reads survey data instead of households/persons files and runs these through all the model steps while joining all the data it needs throughout. It makes the choices at each steps but will override with the survey choice. This is how it created the data for estimation. The output of the estimation is then the new coefficients which will be replaced in the model and re-run. 
+</details>
+<details>
 	<summary><strong>Meeting Notes 07/29/21</strong></summary>
 
   - ActivitySim Software Updates:
@@ -23,23 +43,7 @@
 
 	</details>
 
-<details>
-	<summary><strong>Meeting Notes 07/14/21</strong></summary>
 
-  - ActivitySim Software Updates:
-	- Alternative specific constants coded in the transit virtual path builder pre-processor weren't set correctly because of the way CT-Ramp calculates constants for different transit technologies taking the best of all possible constants and cascades through them from Commuter Rail to Express bus. Didn't want to implement this in ASIM for better debugging of constant values. Now this is fixed.
-	- TNC Costs were incorrect as a result of only part of the cost being converted from dollars to cents (fares were too low). After fixing this, there are fewer TNC trips and they have shorter distances. 
-	- Found a bug in the CT-Ramp code. The class that exposes the memory state of certain variables isn't being initialized for several of them and they aren't being set to the right tour purpose or SENTRI ownership. The constants only differentiate for mandatory v. non-mandatory and SENTRI. This means that changes in SENTRI shares from base to the future aren't reflected in the model in tour mode choice. Added this 'bug' into the ASIM code to replicate the results and did see a large improvement in tour mode choice comparison. RSG to forward results with/without this change in order to see the magnitude of difference when deciding if this will be fixed in the JAVA code.
-	- Still over predicting walk to transit trips relative to CT-Ramp. Also still seeing distribution of trips to PMSA 2, and 4 differing from CT-Ramp. Could have to do with parking costs. Still looking into this as the last hold-out!
-  - Model Estimation
-	- Hannah began working with the estimation data bundles created by Max. The uecs were originally setup with an old version of ASIM without estimation mode so some of the coefficients were in the variable expressions instead of the alternative columns. Hannah is re-coding the files. 
-	- Using Larch instead of ALOGIT for this estimation. 
-  - Notes on Transit Virtual Path Builder
-	- TVPB pre-computes costs from MAZ to TAPs and TAP to TAP for different skims. It converts utiliteis and best path UEC into a generalized cost for the access/egress and TAP-TAP so in Mode Choice you can quickly calc the costs of transit through all options of all nearby boarding and alighting taps for different transit routes.
-	- It does consider transit sub-mode. In the TAP-TAP spreadsheet there are constants and different components of skims to be aware of the share of IVT in bus/rail for example. IVT comes from the warm-up trip tables
-	- It does multiple transit assignments for different settings (stop to stop which are fed in to transit virutal path builder which takes that in combo with MAZ to TAP costs and enumerates possible paths to nearby taps from skims, through all combos of alighting taps. It outputs components of the accessibilities which get put back together in mode choice. There are too many MAZ to MAZ combos to keep track of so it calculates the MAZ-TAP costs for the best few paths and calculates the tap to tap generalized costs for the boarding and alighting sides. It stores this info to look up later and build the path.  
-	- Joel to send email with a slide deck about this process. 
-</details>
 
 <details>
 	<summary><strong>Meeting Notes 06/16/21</strong></summary>
