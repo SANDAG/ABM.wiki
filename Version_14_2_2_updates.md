@@ -2,6 +2,6 @@ Among the version 14.2.2 improvements, the warm start trip table bug fix [ABM-13
 
 The following documents describe version 14.2.2 updates in detail:
 * [Version 14.2.2 PRP Memo](files/ABM2+_Version_14_2_2_Memo.pdf) - describes the adjustments, bug fixes, and test results.
-* [VDF Adjustment Memo by RSG](files/convergence_test_report.pdf) - describes the parameter adjustments of volume delay function (VDF).
+* [VDF Adjustment Memo by RSG](files/RSG_Memo_VDFUpdates.pdf) - describes the parameter adjustments of volume delay function (VDF).
 * [2016 Base Year Validation Results](files/convergence_test_report.pdf) - describes base year validation results in a StoryMap.
 * [Version 14.2.2 Release Report](files/convergence_test_report.pdf) - describes software improvements and bug fixes.
