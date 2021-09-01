@@ -707,7 +707,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>WorkLocation</td>
 		<td>
 			Work location MGRA<br>
-			-1 = Non-Worker<br>
+			0 = Non-Worker<br>
 			99999 = Work-at-Home
 		</td>
 	</tr>
@@ -723,7 +723,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>SchoolLocation</td>
 		<td>
 			School Location MGRA:<br>
-			-1 = non-student<br>
+			0 = non-student<br>
 			88888 = home schooling
 		</td>
 	</tr>
@@ -1619,12 +1619,12 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>Trip alighting Transit Access Point</td>
 	</tr>
 	<tr>
-		<td>Set</td>
+		<td>set</td>
 		<td>
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = local plus premium with a penalty
+			2 = local plus premium with a transfer
 		</td>
 	</tr>
 	<tr>
@@ -1949,7 +1949,7 @@ VOT = LOW, MED, HIGH*
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = local plus premium with a penalty
+			2 = local plus premium with a transfer
 		</td>
 	</tr>
 	<tr>
@@ -2324,7 +2324,7 @@ AIRPORT = SAN, CBX*
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = local plus premium with a penalty
+			2 = local plus premium with a transfer
 		</td>
 	</tr>
 	<tr>
@@ -2703,7 +2703,7 @@ VOT = LOW, MED, HIGH*
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = local plus premium with a penalty
+			2 = local plus premium with a transfer
 		</td>
 	</tr>
 	<tr>
@@ -2974,7 +2974,7 @@ VOT = LOW, MED, HIGH*
 			-1 = not transit trip<br>
 			0 = local bus<br>
 			1 = premium transit<br>
-			2 = local plus premium with a penalty
+			2 = local plus premium with a transfer
 		</td>
 	</tr>
 	<tr>
@@ -3686,8 +3686,8 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 		<td>Shared Ride 3 for &lt;&lt;time period&gt;&gt; and &lt;&lt;vot&gt;&gt;</td>
 	</tr>
 	<tr>
-		<td>&lt;&lt;time_period&gt;&gt;_TRK_&lt;&lt;vot&gt;&gt;</td>
-		<td>Truck for &lt;&lt;time_period&gt;&gt; and &lt;&lt;vot&gt;&gt;</td>
+		<td>&lt;&lt;time_period&gt;&gt;_TRK_&lt;&lt;class&gt;&gt;</td>
+		<td>Truck for &lt;&lt;time_period&gt;&gt; and &lt;&lt;class&gt;&gt;</td>
 	</tr>
 	<tr>
 		<td>&lt;&lt;time_period&gt;&gt;_SOV_NT_&lt;&lt;vot&gt;&gt;</td>
@@ -3704,7 +3704,7 @@ TIME_PERIOD = OE, AM, MD, PM, OL*
 	<tr>
 		<td colspan="2">
 			<i>
-				vot = L (Low), M (Medium), or H (High)<br>
+				vot/class = L (Low), M (Medium), or H (High)<br>
 				time_period = EA, AM, MD, PM, EV
 			</i>
 		</td>

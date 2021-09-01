@@ -190,12 +190,6 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td>Transportation Modelers</td>
     </tr>
     <tr>
-    	<td><a href="#transit-pass-cost">passes.csv</a></td>
-    	<td>Transit pass cost</td>
-    	<td>CSV</td>
-    	<td>Transportation Modelers</td>
-    </tr>
-    <tr>
         <td><a href="#transit-tap-ptype">tap.ptype</a></td>
         <td>TAP Parking type file</td>
         <td>Space Delimited Text File</td>
@@ -580,7 +574,13 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
     	<td><a href="#parameters-by-scenario-years">parametersByYears.csv</a></td>
     	<td>Parameters by scenario years. Includes AOC, aiport enplanements, cross-border tours, cross-border sentri share.</td>
     	<td>CSV</td>
-    	<td></td>
+    	<td>Transportation Modelers</td>
+    </tr>
+    <tr>
+        <td><a href="#files-by-scenario-years">filesByYears.csv</a></td>
+        <td>File names by scenario years.</td>
+        <td>CSV</td>
+        <td>Transportation Modelers</td>
     </tr>
     <tr>
     	<td><a href="#arrival-and-departure-distribution-by-non-mandatory-tour-purpose">Non_Mand_Tours_ArrDep_Distbn.csv</a></td>
@@ -613,7 +613,7 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td><a href="#transit-drive-access-taps-for-am-period">accessam.csv</a></td>
         <td>Specifies TAPs within drive distance from TAZS for AM period.</td>
         <td>Space Delimited Text File</td>
-        <td>Transportation Modelers</td>
+        <td>CT-RAMP Resident Model</td>
     </tr>
     <tr>
         <td><a href="#accessibilities">accessibilities.csv</a></td>
@@ -918,7 +918,15 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
     </tr>
     <tr>
         <td>pseudomsa</td>
-        <td>Pseudo MSA</td>
+        <td>Pseudo MSA - <br>
+            1: Downtown <br>
+            2: Central <br>
+            3: North City <br>
+            4: South Suburban <br>
+            5: East Suburban <br>
+            6: North County West <br>
+            7: North County East <br>
+            8: East County</td>
     </tr>
     <tr>
         <td>parkarea</td>
@@ -1290,13 +1298,8 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
             1 = Mobile home or trailer<br>
             2 = One-family house detached<br>
             3 = One-family house attached<br>
-            4 = 2 Apartments<br>
-            5 = 3-4 Apartments<br>
-            6 = 5-9 Apartments<br>
-            7 = 10-19 Apartments<br>
             8 = 20-49 Apartments<br>
             9 = 50 or more apartments<br>
-            10 = Boad, RV, van, etc.
         </td>
     </tr>
     <tr>
@@ -1361,9 +1364,6 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
             Military status of person:<br>
             0 = N/A Less than 17 Years Old<br>
             1 = Yes, Now on Active Duty<br>
-            2 = Yes, on Active Duty in Past, but Not Now<br>
-            3 = No, Training for Reserves/National Guard Only<br>
-            4 = No, Never Served in the Military
         </td>
     </tr>
     <tr>
@@ -1445,23 +1445,9 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td>educ</td>
         <td>
             Educational attainment:<br>
-            0 = N/A (Under 3 years)<br>
             1 = No schooling completed<br>
-            2 = Nursery school to 4th grade<br>
-            3 = 5th grade or 6th grade<br>
-            4 = 7th grade or 8th grade<br>
-            5 = 9th grade<br>
-            6 = 10th grade<br>
-            7 = 11th grade<br>
-            8 = 12th grade no diploma<br>
             9 = High school graduate<br>
-            10 = Some college but less than 1 year<br>
-            11 = One or more years of college no degree<br>
-            12 = Associate degree<br>
             13 = Bacehlor's degree<br>
-            14 = Master's degree<br>
-            15 = Professional degree<br>
-            16 = Doctorate degree
         </td>
     </tr>
     <tr>
@@ -1469,13 +1455,9 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td>
             School grade of person:<br>
             0 = N/A (not attending school)<br>
-            1 = Nursery school/preschool<br>
-            2 = Kindergarten<br>
-            3 = Grade 1 to grade 4<br>
-            4 = Grade 5 to grade 8<br>
+            2 = K to grade 8<br>
             5 = Grade 9 to grade 12<br>
             6 = College undergraduate<br>
-            7 = Graduate or professional school
         </td>
     </tr>
     <tr>
@@ -1498,13 +1480,8 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td>weeks</td>
         <td>
             Weeks worked in 2010:<br>
-            0 = N/A (less than 16 years old/did not work in past 12 months)<br>
             1 = 50 to 52 weeks<br>
-            2 = 48 to 49 weeks<br>
-            3 = 40 to 47 weeks<br>
-            4 = 27 to 39 weeks<br>
             5 = 14 to 26 weeks<br>
-            6 = 13 weeks or less
         </td>
     </tr>
     <tr>
@@ -1523,8 +1500,6 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
             Race of person:<br>
             1 = White Alone<br>
             2 = Black or African American Alone<br>
-            3 = American Indian Alone<br>
-            4 = Alaska Native Alone<br>
             5 = American Indian and Alaska Native Tribes specified; or American Indian or Alaska Native, not specified and no other races<br>
             6 = Asian Alone<br>
             7 = Native Hawaiian and Other Pacific Islander Alone<br>
@@ -1548,11 +1523,11 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
     </tr>
     <tr>
         <td>timeFactorWork</td>
-        <td>Mode chocie factor for the in-vehicle time coefficient; drawn from a lognormal distribution. If value does not exist, it is calculated in the CT-RAMP Java software and appended to the person CSV file.</td>
+        <td>Mode choice factor for the in-vehicle time coefficient; computed from a lognormal distribution. They are calculated in the CT-RAMP Java software and appended to the person CSV file at the top of ABM modeling chain in the first iteration. In the 2nd and 3rd iterations, they are read from the updated persons.csv rather than computed again.</td>
     </tr>
     <tr>
         <td>timeFactorNonWork</td>
-        <td>Mode choice factor for the in-vehicle time coefficient; drawn from a lognormal distribution. If value does not exist, it is calculated in the CT-RAMP Java software and appended to the person CSV file.</td>
+        <td>Mode choice factor for the in-vehicle time coefficient; computed from a lognormal distribution. They are calculated in the CT-RAMP Java software and appended to the person CSV file at the top of ABM modeling chain in the first iteration. In the 2nd and 3rd iterations, they are read from the updated persons.csv rather than computed again.</td>
     </tr>
 </table>
 
@@ -1635,7 +1610,7 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
         <td>
             Intersection control type where:<br>
             0 = No Control<br>
-            1 = Traffic Control<br>
+            1 = Traffic Signal Control<br>
             2 = All-Way Stop Sign<br>
             3 = Two-Way Stop Sign<br>
             4 = Ramp Meter<br>
@@ -1848,7 +1823,8 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
             2 = Congestion Management Plan (CMP)<br>
             3 = Regional Arterial System (RAS)<br>
             4 = Regionally Significant Arterials (RSA)<br>
-            5 = Local facilities
+            5 = Local facilities<br>
+            6 = Local road
         </td>
     </tr>
     <tr>
@@ -3309,12 +3285,12 @@ Transit fares between TAP pairs
         <th>Description</th>
     </tr>
     <tr>
-        <td>Roadsegid</td>
+        <td>ROADSEGID</td>
         <td>Road Segment ID</td>
     </tr>
     <tr>
-        <td>Rd20full</td>
-        <td>Road Name</td>
+        <td>RD20FULL</td>
+        <td>Road/Street Name</td>
     </tr>
     <tr>
         <td>A</td>
@@ -3323,6 +3299,14 @@ Transit fares between TAP pairs
     <tr>
         <td>B</td>
         <td>Foreign key of second node</td>
+    </tr>
+    <tr>
+        <td>A_LEVEL</td>
+        <td>Level of first node</td>
+    </tr>
+    <tr>
+        <td>B_LEVEL</td>
+        <td>Level of second node</td>
     </tr>
     <tr>
         <td>Distance</td>
@@ -3338,35 +3322,95 @@ Transit fares between TAP pairs
     </tr>
     <tr>
         <td>ABBikeClas</td>
-        <td>Type of Bike Facility in AB direction</td>
+        <td>
+            Type of Bike Classification in AB direction where:<br>
+            1 = Multi-Use Path<br>
+            2 = Bike Lane<br>
+            3 = Bike Route
+        </td>
     </tr>
     <tr>
         <td>BABikeClas</td>
-        <td>Type of Bike Facility in BA direction</td>
+        <td>
+            Type of Bike Classification in BA direction where:<br>
+            1 = Multi-Use Path<br>
+            2 = Bike Lane<br>
+            3 = Bike Route
+        </td>
     </tr>
     <tr>
         <td>AB_Lanes</td>
-        <td>Presence of vehicle Lanes in AB direction</td>
+        <td>Number of Lanes in AB direction</td>
     </tr>
     <tr>
         <td>BA_Lanes</td>
-        <td>Presence of vehicle Lanes in BA direction</td>
+        <td>Number of Lanes in BA direction</td>
     </tr>
     <tr>
         <td>Func_Class</td>
-        <td>Type of Road Facility</td>
+        <td>
+            Type of Road Functional Class where:<br>
+            1 = Freeway to Freeway Ramp<br>
+            2 = Light (2-lane) Collector Street<br>
+            3 = Rural Collector Road<br>
+            4 = Major Road/4-lane Major Road<br>
+            5 = Rural Light Collector/Local Road<br>
+            6 = Prime Arterial<br>
+            7 = Private Street<br>
+            8 = Recreational Parkway<br>
+            9 = Rural Mountain Road<br>
+            A = Alley<br>
+            B = Class I Bicycle Path<br>
+            C = Collector/4-lane Collector Street<br>
+            D = Two-lane Major Street<br>
+            E = Expressway<br>
+            F = Freeway<br>
+            L = Local Street/Cul-de-sac<br>
+            M = Military Street within Base<br>
+            P = Paper Street<br>
+            Q = Undocumented<br>
+            R = Freeway/Expressway On/Off Ramp<br>
+            S = Six-lane Major Street<br>
+            T = Transitway<br>
+            U = Unpaved Road<br>
+            W = Pedestrian Way/Bikeway<br>
+        </td>
     </tr>
     <tr>
         <td>Bike2Sep</td>
-        <td>Physically-separated on-street bike lane</td>
+        <td>
+            Separated Bike Lane Flag where:<br>
+            0 = No<br>
+            1 = Yes
+        </td>
     </tr>
     <tr>
         <td>Bike3Blvd</td>
-        <td>Bicycle boulevards</td>
+        <td>
+            Bike Boulevard Lane Flag where:<br>
+            0 = No<br>
+            1 = Yes
+        </td>
     </tr>
     <tr>
         <td>SPEED</td>
-        <td>bike speeds in miles/hour</td>
+        <td>Road Speed</td>
+    </tr>
+    <tr>
+        <td>A_Elev</td>
+        <td>A Node Elevation</td>
+    </tr>
+    <tr>
+        <td>B_Elev</td>
+        <td>B Node Elevation</td>
+    </tr>
+    <tr>
+        <td>ProjectID</td>
+        <td>Project ID in the regional bike network</td>
+    </tr>
+    <tr>
+        <td>Year</td>
+        <td>Year built/opened to the public</td>
     </tr>
     <tr>
         <td>Scenicldx</td>
@@ -3423,7 +3467,11 @@ Transit fares between TAP pairs
     </tr>
     <tr>
         <td>Signal</td>
-        <td>Traffic Signal Presence:1: Presence; 0: Absence</td>
+        <td>
+            Traffic Signal Presence where:<br>
+            0 = Absence<br>
+            1 = Presence
+        </td>
     </tr>
 </table>
 
@@ -5896,26 +5944,6 @@ regional_pass: 10.90
 
 <a href="#top">Go To Top</a>
 
-### Transit Pass Cost
-### `PASSES.CSV`
-
-<table>
-	<tr>
-		<th>Column Name</th>
-		<th>Description</th>
-	</tr>
-	<tr>
-		<td>pass_type</td>
-		<td>Pass category</td>
-	</tr>
-	<tr>
-		<td>cost</td>
-		<td>Cost of pass</td>
-	</tr>
-</table>
-
-<a href="#top">Go To Top</a>
-
 ### Cross Border Model Tour Purpose Distribution
 ### `CROSSBORDER_TOURPURPOSE_CONTROL.CSV`
 
@@ -6066,48 +6094,168 @@ regional_pass: 10.90
 	</tr>
 	<tr>
 		<td>year</td>
-		<td></td>
+		<td>Scenario build year</td>
 	</tr>
 	<tr>
 		<td>aoc.fuel</td>
-		<td></td>
+		<td>Auto operating fuel cost</td>
 	</tr>
 	<tr>
 		<td>aoc.maintenance</td>
-		<td></td>
+		<td>Auto operating maitenance cost</td>
 	</tr>
 	<tr>
 		<td>airport.SAN.enplanements</td>
-		<td></td>
+		<td>San Diego International Airport enplanements</td>
 	</tr>
 	<tr>
 		<td>airport.SAN.connecting</td>
-		<td></td>
+		<td>San Diego International Airport connecting passengers</td>
 	</tr>
 	<tr>
 		<td>airport.SAN.airportMgra</td>
-		<td></td>
+		<td>MGRA San Diego International Airport is located in</td>
 	</tr>
 	<tr>
 		<td>airport.CBX.enplanements</td>
-		<td></td>
+		<td>Cross Border Express Terminal (Tijuana International Airport) enplanements</td>
 	</tr>
 	<tr>
 		<td>airport.CBX.connecting</td>
-		<td></td>
+		<td>Cross Border Express Terminal (Tijuana International Airport) connecting passengers</td>
 	</tr>
 	<tr>
 		<td>airport.CBX.airportMgra</td>
-		<td></td>
+		<td>MGRA Cross Border Express Terminal is located in</td>
 	</tr>
 	<tr>
 		<td>crossBorder.tours</td>
-		<td></td>
+		<td>Number of cross border tours</td>
 	</tr>
 	<tr>
 		<td>crossBorders.sentriShare</td>
-		<td></td>
+		<td>Share of cross border tours that are SENTRI</td>
 	</tr>
+    <tr>
+        <td>taxi.baseFare</td>
+        <td>Initial taxi fare</td>
+    </tr>
+    <tr>
+        <td>taxi.costPerMile</td>
+        <td>Taxi cost per mile</td>
+    </tr>
+    <tr>
+        <td>taxi.cosPerMinute</td>
+        <td>Taxi cost per minute</td>
+    </tr>
+    <tr>
+        <td>TNC.single.baseFare</td>
+        <td>Initial TNC fare for single ride</td>
+    </tr>
+    <tr>
+        <td>TNC.single.costPerMile</td>
+        <td>TNC cost per mile for single ride</td>
+    </tr>
+    <tr>
+        <td>TNC.single.costPerMinute</td>
+        <td>TNC cost per minute for single ride</td>
+    </tr>
+    <tr>
+        <td>TNC.single.costMinimum</td>
+        <td>TNC minimum cost for single ride</td>
+    </tr>
+    <tr>
+        <td>TNC.shared.baseFare</td>
+        <td>Initial TNC fare for shared ride</td>
+    </tr>
+    <tr>
+        <td>TNC.shared.costPerMile</td>
+        <td>TNC cost per mile for shared ride</td>
+    </tr>
+    <tr>
+        <td>TNC.shared.costPerMinute</td>
+        <td>TNC cost per minute for shared ride</td>
+    </tr>
+    <tr>
+        <td>TNC.shared.costMinimum</td>
+        <td>TNC minimum cost for shared ride</td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.RemoteParkingCostPerHour</td>
+        <td>Remote parking cost per hour for autonomous vehicles</td>
+    </tr>
+    <tr>
+        <td>active.micromobility.variableCost</td>
+        <td>Variable cost for micromobility</td>
+    </tr>
+    <tr>
+        <td>active.micromobility.fixedCost</td>
+        <td>Fixed cost for micromobility</td>
+    </tr>
+    <tr>
+        <td>active.microtransit.fixedCost</td>
+        <td>Fixed cost for microtransit</td>
+    </tr>
+    <tr>
+        <td>Mobility.AV.Share</td>
+        <td>The share of vehicles assumed to be autonomous vehicles in the vehicle fleet</td>
+    </tr>
+    <tr>
+        <td>smartSignal.factor.LC</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>smartSignal.factor.MA</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>smartSignal.factor.PA</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>atdm.factor</td>
+        <td></td>
+    </tr>
+</table>
+
+<a href="#top">Go To Top</a>
+
+### Files by Scenario Years
+### `FILESBYYEARS.CSV`
+
+<table>
+    <tr>
+        <th>Column Name</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>year</td>
+        <td>Scenario build year</td>
+    </tr>
+    <tr>
+        <td>crossborder.dc.soa.alts.file</td>
+        <td>Crossborder model destination choice alternatives file</td>
+    </tr>
+    <tr>
+        <td>crossBorder.dc.uec.file</td>
+        <td>Crossborder model destination choice UEC file</td>
+    </tr>
+    <tr>
+        <td>uwsl.dc.uec.file</td>
+        <td>Tour destination choice UEC file</td>
+    </tr>
+    <tr>
+        <td>nmdc.uec.file</td>
+        <td>Non-mandatory tour destination choice UEC file</td>
+    </tr>
+    <tr>
+        <td>crossBorder.tour.mc.uec.file</td>
+        <td>Crossborder model tour mode choice UEC file</td>
+    </tr>
+    <tr>
+        <td>visualizer.reference.path</td>
+        <td>Path to reference scenario for SANDAG ABM visualizer</td>
+    </tr>
 </table>
 
 <a href="#top">Go To Top</a>

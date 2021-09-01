@@ -73,7 +73,7 @@ When creating a new scenario from the PythonGUI, it will contain the file:
 
 This file makes sure that:
  * The virtual environment selected at scenario creation will always be used
- * The Emme version selected at scenario creation will always bse used
+ * The Emme version selected at scenario creation will always be used
 
 Here is an example of the file content:
 

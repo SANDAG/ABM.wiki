@@ -21,6 +21,7 @@
 				<li><a href="report-files">Report Files</a></li>
 			</ul>
                 <li><a href="FAQs">20 FAQs</a></li>
+                <li><a href="../../ABM-Reporting/wiki/2021-Regional-Plan">2021 RP Performance Measures</a></li>
 	</ul>
 </details>
 
@@ -34,3 +35,4 @@
 ## Cross Border Model Update
 * [Project Page](CB-Project-Page)
 * [Meeting Notes](CB-Meeting-Notes)
+* [Model Implementation Plan](Cross-Border-Model-Implementation-Plan)

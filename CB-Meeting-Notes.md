@@ -1,5 +1,410 @@
 <details>
-	<summary><strong>Meeting Notes 090/23/20</strong></summary>
+	<summary><strong>Meeting Notes 08/25/21</strong></summary>
+
+  - Model Estimation
+	- Hannah is working with the estimation notebooks using the example estimation data bundles. Some changes are needed to the specifications and setup to get them to run for this example. Tour Mode choice and Stop Frequency seem to be in good shape and will move on to tour OD choice and trip mode choice.  
+	- Estimation is done with Larch.
+	-  Hannah to upload notebooks to gitthub
+  - Crossborder Software Updates
+	- Max has started a PR to discuss which changes for the crossborder model to ASIM should be merged back to the main repository or be an extension or PR for the crossborder implementation alone
+	- This will be part of a larger discussion internally and with the Consortium, but want to get this on peoples' minds now.
+	- Brand new modules and steps specific to the crossborder model are easy to keep in the PR/extensions folder. They can be included as one of the ASIM examples so that as ASIM evolves they are maintained.
+	- The more complicated question is how to handle modules/steps that have been significantly changed. Which changes are relevant to other agencies and which are crossborder specific. There is always the option to treat them like brand new modules with the caveat that there is a lot of overlap and redundancy with the existing module/step in ASIM
+  - Next Steps
+	- Max to run all asim tests for the crossborder model
+	- Hannah to finalize estimation notebooks and put on github
+  - A Note on Larch
+	- documentation on larch can be found here <https://larch.newman.me/>
+        - documentation on how ASIM does the estimation can be found here <https://activitysim.github.io/activitysim/estimation.html>
+	- ASIM reads survey data instead of households/persons files and runs these through all the model steps while joining all the data it needs throughout. It makes the choices at each steps but will override with the survey choice. This is how it created the data for estimation. The output of the estimation is then the new coefficients which will be replaced in the model and re-run. 
+</details>
+<details>
+	<summary><strong>Meeting Notes 07/29/21</strong></summary>
+
+  - ActivitySim Software Updates:
+	- Border Wait time model is implemented but needs to be adjusted for hourly volumes and check implementation of standard lane (saw zero volumes).
+          - number of iterations is configurable by user, currently set to run 3 where each iteration uses a smaller and smaller fraction of the old wait times.
+        - Pre-processor now has three flags: -P to run pre-processor, -W to run the wait times and -A to run activitysim. Need to re-name this to indicate it can run the full model (xborder_model.py)
+        - the border wait times with a full sample and 3 iterations runs in about 15 mins but this will not need to be run for every Asim run as they are an input (generate once and use as input). 
+        - Can use generated border wait times as initial time instead of CT-Ramp outputs. Max to run 5-10 iterations and see how wait times stabilize
+        - Max to update wiki page with xborder instructions and info       
+    - Pending Software updates (half-day of Max time):
+      - Update time windows
+      - remove cargo purpose
+      - fix definition of mandatory tour types
+      - re-activate tour purpose and SENTRI flags in tour mode choice model
+      - clean up piece-wise distance functions in tour OD model and tour mode choice
+      - fix inconsistencies in in internal/external TAZ id usage.
+  - Model Estimation:
+	
+      - Hannah has been setting up estimation workbooks to work with sample estimation data bundle 
+      - Worked out a few bugs in this and think we have a working version but want to double check.
+      - Max to send finalized data bundles by end of the week
+
+	</details>
+
+
+
+<details>
+	<summary><strong>Meeting Notes 06/16/21</strong></summary>
+
+  - Fixed issue with POEs being assigned to internal MAZs but external TAZs
+  - Fixed issue with distance skim lookup as a result
+  - External TAZs had centroid connectors with arbitrary? lengths that add trip distance to skims
+  - Re-ran summaries and tour OD results and tour mode choice results looking much better
+  - Need to add writing of estimation data bundle to tour OD model
+  - Already moved the trip destination sampling coefficients to a coefficient file
+  - Then can get Hannah working on the estimation setup
+  - Then implement border wait time function script
+  - Moving forward, POEs will be associated with internal MAZs and their internal TAZs for consistency purposes
+  - Need to make sure to build trip matrices to external TAZs those post-activitysim
+  - Enrique sped up TVPB through better multiprocessing settings and will share with Max
+
+</details>
+
+
+<details>
+	<summary><strong>Meeting Notes 06/02/21</strong></summary>
+
+  - Latest model summaries here, https://nbviewer.jupyter.org/github/SANDAG/ABM/blob/f613bca58d8dd76708863d9ae4ef3197ef8b1c6b/src/asim_cross_border/cross_border_validation.ipynb
+  - Fixed several issues since we last talked: walk mode walk times, removed sample correction factor like previous model (but will add back later), corrected sentri shared by purpose, dropped the extra POE, corrected a couple incorrect coefficient labels
+  - Results are looking better, but we still have a tour OD distribution issue....way too many short trips
+  - Issue appears to be the piecewise distance terms in the destination choice models...they are not coded consistently
+  - Will fix and re-run summaries.  Also add backstopping of walk times if not in the MAZ to MAZ file.  Will share results with SANDAG.
+  - Need to add writing of estimation data bundle to tour OD model and move the trip destination sampling coefficients to a coefficient file.
+  - Will clean-up the summaries notebook and check-in.
+  - Then can get Hannah working on the estimation setup
+
+</details>
+
+<details>
+	<summary><strong>Meeting Notes 04/22/21</strong></summary>
+
+  - latest code merged into sandag cross border fork
+  - ran 100% sample and realized tour mode choice logsum was turned off which is also now fixed 
+  - Pre-sampling is implemented but needs debugging. As it currently exists for specific sub-models it takes a little more effort to port over to a new sub-model.
+  - Enrique improved the runtimes for tour OD choice by editing some of the expressions. He will touch base with Max.
+  - Model currently uses 40 time bins, need to move to using 48 half-hour bins and can reference SEMCOG for this where is is already implemented. 
+  - Border Wait time model will need inputs, Max to forward files to Hannah to format survey data.
+  - Need to check the properties used for path calculations and check UECs for bugs.
+    - max_paths_across_tap_sets is currently set to 3 but should be 4 and max_paths_per_tap_set is set to 1 but should be 2 in order to remain consistent with java code
+  - Estimation works backwards from last model to first:
+    - Start with trip mode choice estimation: requires creation of trip data tables from survey, will likely not give good results
+    - Stop location choice constrained by tour mode, OD
+    - Trip scheduling and purpose files to be prepared from survey
+    - Stop frequency gets estimated 
+    - Tour mode choice gets estimated (conditional on lane crossing type)
+    - Tour POE/destination choice gets estimated
+  - CB model will only predict wait time by border crossing type, there is not a lane choice model. Likely, will have SENTRI/Ready pass ownership as an attribute so they see the pass lane wait time. There will not be a component to model pass ownership in the future as it is a border operations decision. i.e. increase in pass ownership affects number of lanes/congestion and lanes are not optimized for speed from CBP.
+  - Project deadline current goal is end of Nov.
+
+</details>
+
+
+<details>
+	<summary><strong>Meeting Notes 04/07/21</strong></summary>
+
+  - finishing merge of latest code into sandag cross border fork
+  - after that, setup on Windows server, run 100% sample, fix any issues, report runtimes, add presampling to tour od model, and then validation 
+  - will do validation submodel by submodel against old model results 
+  - need to program border wait time function 
+  - will need to format survey - it is just tours and trips - to match asim format for estimation 
+  - 45 minutes for existing CB model and hoping for around 20 minutes for new model
+  - we'll do a training on expression writing / tuning next Tuesday
+    - expressions overview, including annotations
+    - review ARC, SEMCOG, and Cross Border examples
+  - border wait time model will have performance implications since it will be iterative
+    - will iterate with tour OD model
+    - will need to average to converge, like shadow price / MSA
+    - will option to run or not and will usually be turned off
+  - start working on the estimation plan now
+</details>
+
+<details>
+	<summary><strong>Meeting Notes 03/24/21</strong></summary>
+
+  - draft re-implementation of CB model in ActivitySim is running from start to finish
+  - see https://github.com/SANDAG/ABM/tree/asim-cross-border/src/asim_cross_border
+  - now working on merging in latest updates to develop
+  - then work on validation against old model results
+  - need to clean up repo example a bit and also https://github.com/SANDAG/ABM/wiki/Cross-Border-Model-Implementation-Plan
+  - will then do full scale run and add in border wait time function, more tests, and estimation data bundle writing
+  - then do pull request to activitysim
+  - discussed sandag 3 zone experimentation work, including chunking settings, need for tapLines file
+
+</details>
+
+<details>
+	<summary><strong>Meeting Notes 03/10/21</strong></summary>
+
+  - Cross Border Wait Time updated in the Memo, this is up on box for review.
+  - Now working on implementing trip scheduling model, which is the last model remaining to be implemented
+  - Required a new submodel since the probability lookup table is by duration as opposed to the existing asim model which is by depart hour
+  - Max/Joel to talk through any remaining questions related to the implementation
+  - This is an improved version over the existing asim approach (but the DaySim approach is even better - it makes more sense and works better with DTA)
+  - Next steps - get running all the way through, pull in upstream code revisions (including revising trip models for named coefficients and adding presampling to the destination choice models), run a full sample, validate results, review runtimes
+  - Max update https://github.com/SANDAG/ABM/wiki/Cross-Border-Model-Implementation-Plan as needed once the software is up and running
+  - Enrique running develop2 and experimenting with runtimes, settings, and data input issues
+  - Will try more processors, different chunksizes, and SET MKL_THREADS=1 to get better runtimes
+  - Enrique create issue for assertation issue
+  - Asim accessibility calculator is MTC TM1's aggregate zone calculator and runs slow for SANDAG because of TVPB and lack of caching
+  - We should build a better accessibility calculator - a disaggregate smart sampling approach like Joel suggested
+  - The accessibility calculator is not needed for the cross border model but for ABM3
+
+</details>
+
+<details>
+	<summary><strong>Meeting Notes 02/24/21</strong></summary>
+
+  - Cross Border Wait Time updated in the Memo, this is up on box for review.
+  - Tour and trip mode choice model running.  Tour mode choice calls trip mode choice if optionally configured.  Trip mode choice calls TVPB.  Trip mode choice also gets all three VOT skims and then picks the right one for each trip chooser based trip chooser VOT.  Thus, no code changes required to support SANDAG's 4D skims.  
+  - Not sure yet about runtimes....just doing some basic testing for getting the code working.
+  - Tour mode choice has a tourPurpose UEC bug and trip mode choice has a totalStops/Trips bug for correction
+  - Next steps, work through remaining models with the hope to have the system running in a couple weeks
+  - Then we'll pull in the location choice presampling update and do a step-by-step validation exercise
+
+</details>
+<details>
+	<summary><strong>Meeting Notes 02/10/21</strong></summary>
+
+  - Cross Border Wait Time updated in the Memo, this is up on box for review.
+  - Max and Ben are working on the tour mode choice logsum issue inside the tour mode choice software improvement. Currently ActivitySim doesn't have the plumbing for communication between trip and tour mode choice. This is necessary for the crossborder model because the tour mode is really the 'border crossing' mode and has different implication for the trip mode choice. i.e. Someone walking across the border (tour mode = walk) may be picked up, take transit, or a taxi. Currently the resident model doesn't deal with this as the trip modes are constrained by the tour mode. However, it seems more theoretically attractive to implement this feature in the resident model as well, since travelers who start a tour by walking may also take other modes throughout the tour. Max will take a look to see how much effort this would be to implement and we will revisit the issue. The implications on the run time also need to be considered. This is also something to bring up to the ASIM consortium.
+  - There is still a memory issue while testing the 3 Zone Marin examply using SANDAG data. Enrique to forward some of the crash report/data and Ben and Max will take a look.
+
+
+</details>
+
+
+<details>
+	<summary><strong>Meeting Notes 01/28/21</strong></summary>
+
+  - Updated model design, including border wait time model, memo posted on box account for review
+  - The tour origin and destination choice model is now working and checked in to SANDAG's GitHub account
+  - We're running a 5k sample of HHs for development and testing
+  - Doyle is going to work on the taz/maz location sampling improvement and then Max will integrate it once it is ready
+  - This will help significantly with runtime
+  - The sample of alternatives correction factor is turned off in the Java UEC?
+  - The mode choice logsum term is commented out until we get tour mode choice working
+  - Next up is tour sampling, which is a probability lookup model.  We're going to copy the existing trip scheduling model and rename as a new submodel, something like tour_scheduling_probabilitic
+  - We may refactor the code so trip and tour can use the same underlying code
+  - After that we'll do tour mode choice, which seems straightforward
+  - Then we'll turn the logsum back on in OD choice and run a full sample
+  - We'll use all time periods and multiprocessing too (and hopefully Jeff's taz/maz sampling code too)
+  - And then we'll have a good idea about runtime performance 
+  - Then on to the trip based models
+
+</details>
+
+<details>
+	<summary><strong>Meeting Notes 12/30/20</strong></summary>
+
+1. Cross Border Wait Times
+	- Model for border crossing wait times evaluated using only terms with high significance
+	- Wait time (min) =  x1 * volume/total lanes (all stations) + x2 * volume/total lanes * OM(0,1) + x3 * volume/total lanes * TC(0,1,) + x4 + x5 * OM(0,1) + x6 * TC(0,1)
+	- fit looks reasonable with observed data. Ready Lane wait time at San Ysidro is set to a constant value to compensate for negatively correlated data
+	- Will do another estimation with a time of day factor.
+
+
+</details>
+<details>
+	<summary><strong>Meeting Notes 12/14/20</strong></summary>
+
+1. Cross Border Wait Times
+	- Started to estimate a model with the wait time data for each lane type
+	- Wait time =  x1 * volume/total lanes (all stations) + x2 * volume/total lanes * SY(0,1) + x3 * volume/total lanes * OM(0,1,) + x4 + x5 * SY(0,1) + x6 * OM(0,1)
+	- X1 is estimate that considers all stations, x4 considers all stations, x2/x5 is added effect at San Ysidro and x3/x6 added effect at OM
+	- Will swap San Ysidro for Tecate so San Ysdor is the base scenario 
+	- Underlying assumption is future POE will behave similarly to the base POE
+	- Next step is to plot estimated wait times and make sure things are reasonable before testing specifications. 
+	- Otay Mesa East may have a fixed wait time/toll
+	- The toll and coefficients can be coded in yaml file
+2. Survey Memo
+	- RSG to review comments on Memo
+	- RSG to add cross border wait time analysis to memo
+3. Implementation
+	- Wiki has been updated
+	- Max working to setup Activity Sim, getting familiar with inputs and correct columns
+	- Decided not to add additional MAZs for POEs/Colonias 
+	- Utilities are stored in efficient way so they are fast to use in all downstream model components
+</details>
+<details>
+	<summary><strong>Meeting Notes 12/02/20</strong></summary>
+
+1. Housekeeping
+	- Paperwork needed for Max Garder to work on project as part-time employee to RSG
+	- Max needs access to GitHub Repo
+2. Survey Memo
+	- Posted to Box under "03_Data_Processing\Deliverables\09.15.2020_CBM_v5.docx"
+	- Section 2/3/4 are mostly filled out and the rest of the memo is a placeholder. This is for survey only.
+	- Download Box Tools to edit in word, add comments
+3. Border Wait Time
+	- Received updated data to include Nov. 15th and Nov 11th. Nov 11th is Veterans Day and will not be included.
+	- Updated data did not significantly change previously seen relationships and will move ahead with the analysis, potentially removing some outliers for better behaving relationships
+	- Processing rates from model were looked at by POE/Hour/Lane Type. This seems to match what we are seeing in the data. The model number of open lanes is dynamic while the processing rates by lane type do not change over time.
+	- Stacked lanes are likely to be phased out of use.
+4. Software Implementation
+	- Tour generation is using working using some dummy variables for tour share by lane type.
+	- Year specific parameters should be called in a pre-processing script which writes a yaml file for Activity Sim to use
+	- Pre-processing script will also be used when initializing Land use to describe the special geographies (Colonia, or POE vs MGRA)
+	- When computing accessibility can use skim time instead of distance
+	- Tour Origin and Destination: Colonia to POE part of the tour is more or less deterministic based on the population/employment characteristics. This is ultimately another field on the POE which can be changed to reflect future pop/emp changes south of the border. 
+
+</details>
+<details>
+	<summary><strong>Meeting Notes 11/18/20</strong></summary>
+
+1. Survey Memo
+	- Should be ready to send out later today. 
+2. Border wait Time
+	- Analysis of observed border wait times by POE/Lane/Hr by Previous hour and previous 2 hour volumes shared.
+	- Missing Nov 11 and Nov 15, 2019 wait time data
+	- Negative Correlation in Ready Lane at San Ysidro needs an explanation:
+		- Real time adjustment of number of lanes?
+		- Incomplete data?
+		- Different traveler types in this lane?
+		- Time of Day factors?
+	- Note that different ports of entry have behaviorally different types of passengers and time of day may play a role.
+	- Generally have good understanding of observed data and will begin thinking about model plan
+		- Iterative demand simulation will add time to model runs
+		- Which toggles are needed to describe POE and future policy attributes?
+3. Model Implementation 
+	- Max has joined the team and will be working on the software implementation
+	- Changes that need to be made to deviate from ActivitySim
+		- POE choice 
+		- Border Wait time
+		- Space (Colonia/POE choice)
+Special zones can have a flag for POE/Colonia so they can be used for specific destination choice. It's better to use existing structure than to have to introduce new ones, but need to pay attention to how geographies are used.
+
+</details>
+
+<details>
+	<summary><strong>Meeting Notes 11/04/20</strong></summary>
+
+1. Survey Memo Update:
+	- Survey Memo will be updated shortly.
+
+2. Cross Border Wait Time Analysis:
+	- Want to know what variables we can use and what policy scenarios to test. The SR11 Model Runs were analyzed to look at border wait time as a 
+          function of operating hours/open lanes/volumes by hour and lane type. Pedestrian data is not included in the SR11 model runs
+	- Intuitively, wait times should be sensitive to demand. It's possible to use a dynamic wait time by running the border crossing choice and a 
+          simple delay model in a loop. Average the delay results to guarantee a convergence (similar to shadow pricing) this way demand and number of 
+          lanes are somewhat dynamic.
+	- This can be one model with interaction effects for Otay/Tecate to estimate average wait time across all modes and all ports with independent 
+          variables of number of passengers by mode, number of lanes, and time of day.  Then a data driven factor can be used to get wait times for each 
+          lane type. 
+	- The model should recognize feedback between pedestrian and vehicle crossings such that pedestrian mode becomes more favorable with increased 
+          vehicle volumes.
+	- For future scenarios, the minimum required input should be number of vehicle lanes. 
+	- We will investigate the observed data and see if some of these relationships of volumes and wait times are stable.
+	- A proposal will be put together to review.
+3. Software Implementation Plan:
+https://github.com/SANDAG/ABM/wiki/Cross-Border-Model-Implementation-Plan
+	- Space: Treat POEs and Colonias as additional MAZs, that way the data structures do not change. There will be a special connection or 
+          relationship for these zones with accessibilities that can be coded in the data file for them. Distance from POE to Colonia can be put in a 
+          MAZ file. Activity Sim takes multiple maz-maz cost files so we can include one for poe-maz and colonia-maz with costs.
+	- This model will use features from ActivitySim including TNCs with future mobility forms as new modes.
+	- Items to pay attention to:
+		- Having different representation of space where external stations have unique mgra instead of finding mgra in region closest to external 
+                 station (for walk access to transit). This would show up in the logsums used.
+		- POE demand based wait time,
+		- Computing accessibility by Colonia by POE, so we can code this in the data file
+		- Initialize households model will create records instead of read them in.
+	- Most model components use the existing functionality except tour origin/destination model. We will take the existing destination choice model 
+          and create new model from it. The alternative set will be generated using POE to SANDAG MAZ pairs, then it's basically the same code: sample 
+          without logsums, then use tour mode choice with logsums. The difference is the alternative set will be built with destination and origin pair 
+          combinations and will pick from combination set. The current code predicts border crossing mode. 
+           Tour scheduling happens first but if wait time is to affect people's border crossing, then a fixed arrival/departure should be used.
+</details>
+<details>
+	<summary><strong>Meeting Notes 10/21/20</strong></summary>
+
+1. Cross Border Survey:
+	- We were able to use the older 2017 cross-border survey to estimate the percent of border crossings by Mexican residents versus San Diego county 
+          residents versus non-SD county US residents by POE and lane type/mode. We then apply the share of Mexican residents who return versus who do 
+          not return to the POE in the departure day to calculate total targets by market. So now we can calculate, for each POE and lane type/mode, 
+          targets for cross-border tours, internal (SD resident) – external (POE) tours, and external (POE)-external (non-POE) trips. 
+	- Now the expansion factors will be recalculated and summaries will be re-run and the memo will be updated accordingly.
+
+2. Border Wait Times:
+	- Regression model will be estimated based on SR11 model runs
+	- To start, we need a table of SR11 runs so each row is a scenario and columns are number of lanes, volume etc. 
+	- Operational characteristics should be tied to potential future policies
+	- First we will describe what data is available. Border wait times used to be static but want to make this a function of some policy (how many 
+          booths are open, processing speed).  Border wait time peak demand should be consistent with 30min time slice.
+	- There should be an external property file to allow users to represent the future policy. This shouldn't get too specific as things like number of lanes by type can change throughout the day adjusted to demand. This would be something difficult to code to future scenarios.
+
+
+
+
+</details>
+<details>
+	<summary><strong>Meeting Notes 10/07/20</strong></summary>
+
+1. Survey Report Summary (Tim, True North)
+	- SANDAG has read the True North summary report and has sent back all comments and feedback
+	- True North will work on addressing all comments
+	- Is there a summary between the 2010 and 2019 summary reports?
+		- There isn't, but True North will incorporate it into the updated summary report
+	- Outstanding questions on report summary
+		- The main question is whether there is any data that can be used to expand key markets that were unaccounted for in survey?
+		- True North developed weights, however expansion factors are needed to create the universe of travelers across different key markets
+		- Key markets RSG is interested in
+			- Number of US residents crossing the border
+			- Number of MX residents crossing the border
+			- Everyone else
+				- US residents who are not SD County residents and who additionally do not make any stops within SD County
+				- MX residents who do not make any stops within SD County
+		- Per True North's e-mail response, it seems we are unable to obtain the above market distribution data
+			- The main issue that was realized early on was that the CBP data provides crossing volumes by citizenship, not residency. The CBP crossing data showed there is a large amount of US residents who reside in Mexico, therefore citizenship is not an accurate indicator or residency.
+			- The screening data from the 2019 cross border survey is also not a good indicator to reveal key market distributions
+				- However, after talking with all the surveyors, the general trend revealed that the distribution of US residents to MX residents was about 1 to 5 (i.e. 20% US residents)
+				- True North was planning on collecting actual distributions during the second round of data collection, but was unable to due to COVID-19
+			- This data was collected for 2010
+				- Tecate numbers seemed to have too many US residents
+					- This was partly due to the low number of data collection there
+					- Tecate crossers may be about 90% MX residents
+		- Would the US/MX resident distribution be different between vehicles and pedestrians?
+			- Could look at distributions of different lanes
+			- Could also look at 2017 border crossing data
+		- Negative trip duration record IDs were sent to True North
+			- Quick review showed that there were in fact errors in the way respondents reported times
+				- Should those be dropped or should True North make judgement calls on a case-by-case scenario?
+					- Judgement call on case-by-case scenario with the possibility of dropping indiscernible records
+		- Is bike percentage actually 12%?
+			- Yes, San Ysidro specifically had a large bike share
+				- True North will double check this though
+2. Data Processing Report (RSG)
+	- Report on hold due to the issues related to pending market distribution data and expansion factors
+	- Started creating tour length frequency distribution summaries by appending midday medium VOT distance skims to trip and tour files
+3. Model Estimation (Ben, RSG)
+	- What scenario year should be used to start processing and formatting for ActivitySim?
+		- 2016 seems like the best choice
+			- Everything is on the T Drive on SANDAG servers
+	- Will there be customization for the model? And if so, in what areas? Has the old cross border model been reviewed yet?
+		- Started going through it all and started building an ActivitySim "skeleton"
+		- Along the way making notes of what can stay, what will need to be updated and what will need to be added
+	- The cross border model is a tour based model, so it starts with tours. ActivitySim, on the other hand, starts with household and persons and then adds tours and trips. Thoughts on how to address this?
+		- Tours do have attributes, but they're not currenlty associated with households nor persons
+			- Could potentially extend model to consider households and persons
+		- Another option is that for every tour you create a household and assume everyone in that tour is part of said household and then persons can be created for each of those people in the tour
+	- Given 3-zone system is work in progress, we can't go through the entire model yet, right?
+		- We can, but it will be slow. The 3-zone system task works, it's just slow
+	- SANDAG is interested in learning more about ActivitySim and would therefore be interested in being more involved in the model design process
+4. Action Items
+	- @True North
+		- To address SANDAG feedback on survey summary report
+		- To incorporate 2010 and 2019 survey comparisons in updated report
+		- To go through negative stop duration records
+		- To double check high bike share at San Ysidro
+	- @RSG
+		- To work on finalizing data processing report
+		- To continue working on model estimation/design
+		- To include SANDAG in ActivitySim learning process
+
+</details>
+
+<details>
+	<summary><strong>Meeting Notes 09/23/20</strong></summary>
 
 1. Report, Summaries
 	- Expansion factors revised; resulting summaries are more reasonable now.
