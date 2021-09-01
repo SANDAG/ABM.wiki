@@ -29,6 +29,7 @@
 
 * [Build SANDAG Jar File](Build-SANDAG-Jar)
 * [SANDAG Server Specifications](sandag-server-specifications)
+* [Version 14.2.2 Updates](version_14_2_2_updates)
 * [Reports and Documents](Reports-and-Documents)
 * [Mode Choice Diagnostic Tool](mode-choice-diagnostic-tool)
 
