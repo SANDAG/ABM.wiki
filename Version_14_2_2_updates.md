@@ -3,5 +3,5 @@ Among the version 14.2.2 improvements, the warm start trip table bug fix [ABM-13
 The following documents describe version 14.2.2 updates in detail:
 * [Version 14.2.2 PRP Memo](files/ABM2P_Version_14_2_2_Memo.pdf) - describes the adjustments, bug fixes, and test results.
 * [VDF Adjustment Memo by RSG](files/RSG_Memo_VDFUpdates.pdf) - describes the parameter adjustments of volume delay function (VDF).
-* [2016 Base Year Validation Results](https://github.com/ActivitySim/activitysim/milestones) - describes base year validation results in a StoryMap.
+* [2016 Base Year Validation Results](https://storymaps.arcgis.com/stories/514f1f63879945999c6fe31c3fc7f666) - describes base year validation results in a StoryMap.
 * [Version 14.2.2 Release Report](files/FY22_SR14_ABM2P_Codes_Q1.pdf) - describes software improvements and bug fixes.
