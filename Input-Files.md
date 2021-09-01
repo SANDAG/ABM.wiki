@@ -29,7 +29,7 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
 	<td colspan="5"><a id="Land Use"><b>Land Use</b></a></td>
     </tr>
     <tr>
-        <td><a href="#master-geographic-reference-areas-inputs">mgra13_based_input&lt;&lt;SCENARIO_YEAR&gt;&gt;.csv</a></td>
+        <td><a href="#master-geographic-reference-areas-inputs">mgra_based_input&lt;&lt;SCENARIO_YEAR&gt;&gt;.csv</a></td>
         <td>Land use forecast of the size and structure of the region’s economy and corresponding demographic forecast</td>
         <td>CSV</td>
         <td>Land Use Modelers, Transportation Modelers, and GIS</td>
@@ -641,7 +641,7 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
 
 <a id="mgra_based_input"></a>
 ### Master Geographic Reference Areas Inputs
-### `MGRA13_BASED_INPUT<<SCENARIO_YEAR>>.CSV`
+### `MGRA_BASED_INPUT<<SCENARIO_YEAR>>.CSV`
 
 <table>
     <tr>
@@ -698,43 +698,43 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
     </tr>
     <tr>
         <td>i1</td>
-        <td>Number of households with income less than $15,000 ($2007)</td>
+        <td>Number of households with income less than $15,000 ($2010)</td>
     </tr>
     <tr>
         <td>i2</td>
-        <td>Number of households with income $15,000-$29,999 ($2007)</td>
+        <td>Number of households with income $15,000-$29,999 ($2010)</td>
     </tr>
     <tr>
         <td>i3</td>
-        <td>Number of households with income $30,000-$44,999 ($2007)</td>
+        <td>Number of households with income $30,000-$44,999 ($2010)</td>
     </tr>
     <tr>
         <td>i4</td>
-        <td>Number of households with income $45,000-$59,999 ($2007)</td>
+        <td>Number of households with income $45,000-$59,999 ($2010)</td>
     </tr>
     <tr>
         <td>i5</td>
-        <td>Number of households with income $60,000-$74,999 ($2007)</td>
+        <td>Number of households with income $60,000-$74,999 ($2010)</td>
     </tr>
     <tr>
         <td>i6</td>
-        <td>Number of households with income $75,000-$99,999 ($2007)</td>
+        <td>Number of households with income $75,000-$99,999 ($2010)</td>
     </tr>
     <tr>
         <td>i7</td>
-        <td>Number of households with income $100,000-$124,999 ($2007)</td>
+        <td>Number of households with income $100,000-$124,999 ($2010)</td>
     </tr>
     <tr>
         <td>i8</td>
-        <td>Number of households with income $125,000-$149,999 ($2007)</td>
+        <td>Number of households with income $125,000-$149,999 ($2010)</td>
     </tr>
     <tr>
         <td>i9</td>
-        <td>Number of households with income $150,000-$199,999 ($2007)</td>
+        <td>Number of households with income $150,000-$199,999 ($2010)</td>
     </tr>
     <tr>
         <td>i10</td>
-        <td>Number of households with income $200,000 or more ($2007)</td>
+        <td>Number of households with income $200,000 or more ($2010)</td>
     </tr>
     <tr>
         <td>hhs</td>
