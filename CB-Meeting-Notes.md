@@ -1,4 +1,16 @@
 <details>
+	<summary><strong>Meeting Notes 09/22/21</strong></summary>
+  - Pull request submitted to ActivitySim
+  - Consortium to review and discuss
+  - Joel to work on estimating stop destination choice and tour OD choice now
+  - Workflow, memory needs, use of larch needs improvements so we may run into some inefficiencies 
+  - We may switch to ALOGIT, just calibrate the destination choice models using the survey distributions instead of simulatenous estimation, and/or make some quick revisions to either the asim or larch integration code to make things more efficient 
+  - Joel to report back progress on Monday
+  - Two months left to get models estimated and running full model / tested with updated survey based expressions
+  - Joel share tour mode choice estimation results on next call
+</details>
+
+<details>
 	<summary><strong>Meeting Notes 08/25/21</strong></summary>
 
   - Model Estimation
@@ -18,6 +30,7 @@
         - documentation on how ASIM does the estimation can be found here <https://activitysim.github.io/activitysim/estimation.html>
 	- ASIM reads survey data instead of households/persons files and runs these through all the model steps while joining all the data it needs throughout. It makes the choices at each steps but will override with the survey choice. This is how it created the data for estimation. The output of the estimation is then the new coefficients which will be replaced in the model and re-run. 
 </details>
+
 <details>
 	<summary><strong>Meeting Notes 07/29/21</strong></summary>
 
