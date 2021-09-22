@@ -1,5 +1,6 @@
 <details>
 	<summary><strong>Meeting Notes 09/22/21</strong></summary>
+
   - Pull request submitted to ActivitySim
   - Consortium to review and discuss
   - Joel to work on estimating stop destination choice and tour OD choice now
