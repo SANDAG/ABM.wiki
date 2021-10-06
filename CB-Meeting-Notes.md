@@ -4,9 +4,12 @@
   - Working on two things
     - Generating updated EDBs based on fixes using synthesized model outputs
     - Generating updated EDBs with the actual survey file inputs which ran into some issues with cleaning up formatting, consistency, model constraints
+    - Planning to get this done by end of week and then just re-running estimation setups
   - Hannah working on trip mode choice and stop frequency
   - Joel working on trip destination and tour OD
   - Hannah add scripts to convert survey to asim format here - https://github.com/SANDAG/ABM/tree/asim-cross-border/scripts
+  - Joel to discuss differences from last survey to new survey
+  - Max can update the cross border expressions to reduce reuse of maz-maz lookups to speed it up, see https://github.com/ActivitySim/activitysim/pull/490
 
 </details>
 
