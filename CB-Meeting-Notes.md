@@ -1,4 +1,12 @@
 <details>
+	<summary><strong>Meeting Notes 10/06/21</strong></summary>
+
+  - Working on generating updated EDBs based on fixes
+  - Also working on generating updated EDBs with the actual survey file inputs
+</details>
+
+
+<details>
 	<summary><strong>Meeting Notes 09/22/21</strong></summary>
 
   - Pull request submitted to ActivitySim
