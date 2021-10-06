@@ -57,7 +57,7 @@ Set environment variable to python install - python 2.7.15
 - Open system properties --> Advanced System Settings --> Environment variables.. --> Select PATH under "System Variables" --> Click Edit and add your python installation path at the end of it, ex. C:\Program Files\Python27
 - under system variables
   - New --> PY_HOME = C:\Program Files\Python27
-  - Again, new --> PYTHON_PATH = %PY_HOME%\Lib;%PY_HOME%\DLLs;%PY_HOME%\Lib\lib-tk;C:\another-library
+  - Again, new --> PYTHONPATH = %PY_HOME%\Lib;%PY_HOME%\DLLs;%PY_HOME%\Lib\lib-tk;C:\another-library
   - click on "PATH" and then "Edit.."
   - Click on "New" and add "%PY_HOME%
   - Again, click on "New" and add "%PY_HOME%\Scripts\"
