@@ -2,8 +2,8 @@
 	<summary><strong>Meeting Notes 10/06/21</strong></summary>
 
   - Working on two things
-  - Generating updated EDBs based on fixes using synthesized model outputs
-  - Generating updated EDBs with the actual survey file inputs which ran into some issues with cleaning up formatting, consistency, model constraints
+    - Generating updated EDBs based on fixes using synthesized model outputs
+    - Generating updated EDBs with the actual survey file inputs which ran into some issues with cleaning up formatting, consistency, model constraints
   - Hannah working on trip mode choice and stop frequency
   - Joel working on trip destination and tour OD
   - Hannah add scripts to convert survey to asim format here - https://github.com/SANDAG/ABM/tree/asim-cross-border/scripts
