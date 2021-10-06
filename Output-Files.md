@@ -761,6 +761,17 @@ The table below contains brief descriptions of the output files from the SANDAG 
 		<td>Household income</td>
 	</tr>
 	<tr>
+		<td>autos</td>
+		<td>
+			Household vehicle ownership (includes human-driven and autonomous):<br>
+			0 = 0 vehicles<br>
+			1 = 1 vehicle<br>
+			2 = 2 vehicles<br>
+			3 = 3 vehicles<br>
+			4 = 4+ vehicles
+		</td>
+	</tr>
+	<tr>
 		<td>HVs</td>
 		<td>
 			Household human-driven vehicle (HV) ownership:<br>
