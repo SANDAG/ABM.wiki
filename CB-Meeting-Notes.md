@@ -1,4 +1,24 @@
 <details>
+	<summary><strong>Meeting Notes 10/20/21</strong></summary>
+
+  - Cross border model merged to ActivitySim!
+  - Working on survey data processing consistency with the model design issues
+     - max number of tours
+     - return POE must be entry POE
+     - etc
+  - We're using the existing CB model design
+  - We'll look into the 10% of tours that have a different return POE
+  - Did this happen in the old survey?  
+  - Can we add a new return POE model based on a probability table by origin POE, destination POE, mode for example?
+  - Probably reason for this is folks take a detour to cross into the US to save entry time (since they can be long)
+  - Return to Mexico time is much less so likely not the reason
+  - We're regenerating the EDBs and plan to re-estimate models after that
+  - Enrique to look into expression optimization once expressions settle
+  - Enrique post 1 zone model setup he used for testing so I can test runtime stability on my end
+
+</details>
+
+<details>
 	<summary><strong>Meeting Notes 10/06/21</strong></summary>
 
   - Working on two things
