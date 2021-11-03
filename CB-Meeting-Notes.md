@@ -7,6 +7,10 @@
   - Wrote an awk script to sample 100 tour OD alts
   - Will need to update the cross border model code in the asim PR
   - Joel commit ALOGIT and awk script too
+  - Joel to review updated stop freq model
+  - Max code expressions into asim setup
+  - Kate help with testing and validation against the survey documentation
+  - Reassign tour purpose code not needed moving forward since we'll add constants instead by purpose
 
 </details>
 
