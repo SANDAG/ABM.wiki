@@ -11,6 +11,7 @@
   - Max code expressions into asim setup
   - Kate help with testing and validation against the survey documentation
   - Reassign tour purpose code not needed moving forward since we'll add constants instead by purpose
+  - Can use the validation notebook Max created and switch from old model results to survey for the target data
 
 </details>
 
