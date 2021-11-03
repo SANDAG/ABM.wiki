@@ -6,6 +6,7 @@
   - Need to make a couple updates and re-estimate
   - Wrote an awk script to sample 100 tour OD alts
   - Will need to update the cross border model code in the asim PR
+  - Joel commit ALOGIT and awk script too
 
 </details>
 
