@@ -1,4 +1,13 @@
 <details>
+	<summary><strong>Meeting Notes 11/03/21</strong></summary>
+
+  - Updated code to include mode choice logsums for tour OD choice model
+  - An updated tour OD choice model has been estimated in ALOGIT
+
+</details>
+
+
+<details>
 	<summary><strong>Meeting Notes 10/20/21</strong></summary>
 
   - Cross border model merged to ActivitySim!
