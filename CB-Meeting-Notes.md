@@ -3,6 +3,7 @@
 
   - Updated code to include mode choice logsums for tour OD choice model
   - An updated tour OD choice model has been estimated in ALOGIT
+  - Wrote an awk script to sample 100 tour OD alts
 
 </details>
 
