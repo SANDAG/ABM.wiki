@@ -4,6 +4,7 @@
   - Updated code to include mode choice logsums for tour OD choice model
   - An updated tour OD choice model has been estimated in ALOGIT
   - Wrote an awk script to sample 100 tour OD alts
+  - Will need to update the cross border model code in the asim PR
 
 </details>
 
