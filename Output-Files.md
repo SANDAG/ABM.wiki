@@ -1462,7 +1462,8 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			Micro-mobility choice on walk mode:<br>
 			0 = Not walk or micro-mobility mode<br>
 			1 = Walk mode<br>
-			2 = Micro-mobility mode 
+			2 = Micro-mobility mode
+			3 = Micro-transit mode
 		</td>
 	</tr>
 	<tr>
@@ -1471,7 +1472,8 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			Micro-mobility choice on transit access mode:<br>
 			0 = Not walk or micro-mobility mode<br>
 			1 = Walk mode<br>
-			2 = Micro-mobility mode 
+			2 = Micro-mobility mode
+			3 = Micro-transit mode
 		</td>
 	</tr>
 	<tr>
@@ -1481,6 +1483,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			0 = Not walk or micro-mobility mode<br>
 			1 = Walk mode<br>
 			2 = Micro-mobility mode
+			3 = Micro-transit mode
 		</td>
 	</tr>
 </table>
@@ -1675,7 +1678,8 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			Micro-mobility choice on walk mode:<br>
 			0 = Not walk or micro-mobility mode<br>
 			1 = Walk mode<br>
-			2 = Micro-mobility mode 
+			2 = Micro-mobility mode
+			3 = Micro-transit mode
 		</td>
 	</tr>
 	<tr>
@@ -1685,6 +1689,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			0 = Not walk or micro-mobility mode<br>
 			1 = Walk mode<br>
 			2 = Micro-mobility mode
+			3 = Micro-transit mode
 		</td>
 	</tr>
 	<tr>
@@ -1694,6 +1699,7 @@ The table below contains brief descriptions of the output files from the SANDAG 
 			0 = Not walk or micro-mobility mode<br>
 			1 = Walk mode<br>
 			2 = Micro-mobility mode
+			3 = Micro-transit mode
 		</td>
 	</tr>
 </table>
@@ -2731,7 +2737,8 @@ VOT = LOW, MED, HIGH*
 			Micro-mobility choice on walk mode:<br>
 			0 = Not walk or micro-mobility mode<br>
 			1 = Walk mode<br>
-			2 = Micro-mobility mode 
+			2 = Micro-mobility mode
+			3 = Micro-transit mode
 		</td>
 	</tr>
 	<tr>
@@ -2741,6 +2748,7 @@ VOT = LOW, MED, HIGH*
 			0 = Not walk or micro-mobility mode<br>
 			1 = Walk mode<br>
 			2 = Micro-mobility mode
+			3 = Micro-transit mode
 		</td>
 	</tr>
 	<tr>
@@ -2750,6 +2758,7 @@ VOT = LOW, MED, HIGH*
 			0 = Not walk or micro-mobility mode<br>
 			1 = Walk mode<br>
 			2 = Micro-mobility mode
+			3 = Micro-transit mode
 		</td>
 	</tr>
 </table>
