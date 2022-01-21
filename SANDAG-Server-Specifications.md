@@ -9,6 +9,7 @@
         <th>RAM</th>
         <th>Hard Drive</th>
         <th>OS</th>
+        <th>Purchase Date</th>
     </tr>
     <tr>
         <td>Monty</td>
@@ -20,6 +21,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Jayhawk</td>
@@ -31,6 +33,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>   
     </tr>
     <tr>
         <td>Mustang</td>
@@ -42,6 +45,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Highlander</td>
@@ -53,6 +57,7 @@
         <td>256</td>
         <td>4 930GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>    
     </tr>
     <tr>
         <td>Sooner</td>
@@ -64,6 +69,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Tiger</td>
@@ -75,6 +81,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Bearcat</td>
@@ -86,6 +93,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Nittany</td>
@@ -97,6 +105,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Aggie</td>
@@ -108,6 +117,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Scarlett</td>
@@ -119,6 +129,7 @@
         <td>256</td>
         <td>4 930GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Lambirth</td>
@@ -130,6 +141,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>McFarlane</td>
@@ -141,6 +153,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Stinger</td>
@@ -152,6 +165,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Aztec</td>
@@ -163,6 +177,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>WampusCats</td>
@@ -174,6 +189,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Wildcat</td>
@@ -185,6 +201,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Triton</td>
@@ -196,6 +213,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Cornhusker</td>
@@ -207,6 +225,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Torero</td>
@@ -218,6 +237,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
     <tr>
         <td>Hawkeye</td>
@@ -229,6 +249,7 @@
         <td>256</td>
         <td>927GB</td>
         <td>Windows Server 2012 R2 Std</td>
+        <td>09/2017</td>
     </tr>
 </table>
 
