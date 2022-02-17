@@ -1912,7 +1912,7 @@ VOT = LOW, MED, HIGH*
 		<td>tripmode</td>
 		<td>
 			Trip Mode:<br>
-			-99 = Unknown<br>
+			0 = Unknown<br>
 			1 = Drive Alone<br>
 			2 = Shared Ride 2<br>
 			3 = Shared Ride 3<br>
