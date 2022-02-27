@@ -1,23 +1,54 @@
 <details>
+	<summary><strong>Meeting Notes 02/23/22</strong></summary>
+
+ 1)	The crash we were experiencing was due to a SENTRI tour getting the option to cross at Tecate where there are no SENTRI lanes. The assumption in the model is that pass holders will only use the pass lane to cross. The wait time is saved as 999 for those lanes which was causing the tour mode choice logsum to be -inf and crashing the model. The quick fix was to set the SENTRI(Ready) lane wait times equal to the standard lane wait times at Tecate. This situation could happen again if the choice set picks a Tecate crossing when the Tecate crossing is closed (before 5am and after 11pm). We will add opening hours parameters to the model which will adjust the choices allowed to be made so that there is not a choice to cross at a border crossing if it is closed. This will allow the variable to be exposed to the user to easily make adjustments.
+
+    a.      The other implication of pass holders only using their pass lane is that in the early morning the wait times could be shorter in the standard lane. For reasonableness, we will always set the pass lane wait time to the minimum of the pass lane and the standard lane wait times. 
+ 2)	Joel went over last round of model calibration. 
+
+    a.	Distances look better with newly estimated coefficients. Need to make distance by purpose ~10% less onerous.
+
+    b.	Tour Mode was behaving erratically as the model was heavily nested while the estimated model was not nested. Removing the nesting made this look much better. 
+ 3)	Trip destination still needs to be estimated. We had some trouble getting space on a server with enough RAM to run this but it is currently underway and expect to finish this up next week 
+
+
+</details>
+
+<details>
 	<summary><strong>Meeting Notes 01/26/22</strong></summary>
 
  1)	Joel went over last round of model calibration. 
-a.	Tour scheduling distributions look close to observed. @Hannah Carson: Why are the estimated tour scheduling plots quite lumpy compared to survey plots?
-b.	Calibration by internal PMSA: distribution by POE look good. @Hannah Carson: why doesn’t the overall distribution of tours by internal PMSA not match the POE distributions? For example, the overall distribution shows PMSA 8 is under-estimated, but doesn’t look that way from the POE distributions.
-c.	Tour distance by mode looks good for auto. Walk distribution looks off, activitysim is under-estimating distance for very short walk tours. @Hannah Carson can you please take a look at the tour lengths for very short walk tours? Are the same distance skims being used for estimated and observed tours? Also why do the plots show negative distances? Is this because of the smoothing used in the plot? If so is there a way to use a different smoothing method that doesn’t show negative distance?
-d.	Tecate distribution is off. Not enough tours to Borrego Springs. @Hannah Carson how many observations (unweighted tours) crossed at Tecate in the survey? How many go to Borrego Springs? What is the distribution of weights for those tours? In other words are the weights causing issues in the data quality?
-e.	Tour mode calibration coming along. @Hannah Carson why does the overall tour mode distribution plot show more estimated tours than observed tours (if you add up tours across all tour modes).
-f.	Out-direction distance looks good except for Tecate, Otay Mesa not great but ok.
-g.	Trip mode calibration coming along.
+
+    a.	Tour scheduling distributions look close to observed. @Hannah Carson: Why are the estimated tour scheduling plots quite lumpy compared to survey plots?
+
+    b.	Calibration by internal PMSA: distribution by POE look good. @Hannah Carson: why doesn’t the overall distribution of tours by internal PMSA not match the POE distributions? For example, the overall distribution shows PMSA 8 is under-estimated, but doesn’t look that way from the POE distributions.
+
+    c.	Tour distance by mode looks good for auto. Walk distribution looks off, activitysim is under-estimating distance for very short walk tours. @Hannah Carson can you please take a look at the tour lengths for very short walk tours? Are the same distance skims being used for estimated and observed tours? Also why do the plots show negative distances? Is this because of the smoothing used in the plot? If so is there a way to use a different smoothing method that doesn’t show negative distance?
+
+    d.	Tecate distribution is off. Not enough tours to Borrego Springs. @Hannah Carson how many observations (unweighted tours) crossed at Tecate in the survey? How many go to Borrego Springs? What is the distribution of weights for those tours? In other words are the weights causing issues in the data quality?
+
+    e.	Tour mode calibration coming along. @Hannah Carson why does the overall tour mode distribution plot show more estimated tours than observed tours (if you add up tours across all tour modes).
+
+    f.	Out-direction distance looks good except for Tecate, Otay Mesa not great but ok.
+
+    g.	Trip mode calibration coming along.
 2)	Sensitivity testing
-a.	RSG will perform the following tests
-i.	Increase capacity (number of lanes) at Otay Mesa (Should decrease wait times, switch tour mode from walk to auto)
-ii.	Decrease headways for transit service at San Ysidro (Should switch tour mode from auto to walk)
-iii.	Increase employment around Otay Mesa – SANDAG to provide MAZ numbers to change, percent change and employment categories
-iv.	Implement a toll for crossing at Otay Mesa (Should increase walk at Otay, possibly decrease Otay volumes)
-v.	Increase number of tours crossing (should affect wait times, push more tours to cross by walking)
+
+    a.	RSG will perform the following tests
+
+        i.	Increase capacity (number of lanes) at Otay Mesa (Should decrease wait times, switch tour mode from walk to auto)
+
+        ii.	Decrease headways for transit service at San Ysidro (Should switch tour mode from auto to walk)
+
+        iii.	Increase employment around Otay Mesa – SANDAG to provide MAZ numbers to change, percent change and employment categories
+
+        iv.	Implement a toll for crossing at Otay Mesa (Should increase walk at Otay, possibly decrease Otay volumes)
+
+        v.	Increase number of tours crossing (should affect wait times, push more tours to cross by walking)
+
 3)	On-call support
-a.	SANDAG will perform test adding Otay Mesa East. Joel will provide guidance on how to add a new station.
+
+    a.	SANDAG will perform test adding Otay Mesa East. Joel will provide guidance on how to add a new station.
 
 </details>
 
