@@ -1,7 +1,11 @@
-Among the version 14.2.2 improvements, the warm start trip table bug fix [ABM-1382], the speed calculation bug fix [ABM-1380], and the skimming procedure added after the final assignment [ABM-1379] affected model results.  Staff conducted a soft base year calibration and validation to align model estimated results with observed data.  Most base year calibration and validation metrics are comparable between versions 14.2.1 and  14.2.2, some metrics, such as VMT and highway AM and PM peak period volume, validation results improved for 14.2.2.   A SANDAG peer review panel (PRP) reviewed and approved the use of ABM2+ version 14.2.2 for final 2021 RP modeling. 
+Since the adoption of 2021 Regional Plan (RP) in December 2021, additional model improvements were made, including input changes, software bugs fixes, and new model features. These improvements triggered releasing of ABM version 14.3.0, and update from version 14.2.2 used in 2021RP. ABM version 14.3.0 is for post 2021RP Service Bureau and other project level studies. Improvements included in version 14.3.0 are:
+
+employment allocation corrections
+a cross-border model bug fix,
+airport model update
+airport enplanement forecast update
+land use customization procedures in ABM2+ version 14.3.0 for project level modeling.
 
 The following documents describe version 14.2.2 updates in detail:
 * [Version 14.2.2 PRP Memo](files/ABM2P_Version_14_2_2_Memo.pdf) - describes the adjustments, bug fixes, and test results.
-* [VDF Adjustment Memo by RSG](files/RSG_Memo_VDFUpdates.pdf) - describes the parameter adjustments of volume delay function (VDF).
-* [2016 Base Year Validation Results](https://storymaps.arcgis.com/stories/514f1f63879945999c6fe31c3fc7f666) - describes base year validation results in a StoryMap.
 * [Version 14.2.2 Release Report](files/FY22_SR14_ABM2P_Codes_Q1.pdf) - describes software improvements and bug fixes.
