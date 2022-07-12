@@ -2,7 +2,7 @@
 
 ![](wiki_images/intro_2.png)
 
-## News!! [Version 14.3.0 Updates]ABM version 14.3.0 is now released.
+## News!! ABM version 14.3.0 is now released.
 
 This wiki is intended to serve as a user guide to describe the overall structure of the modeling system, the model set up and running procedures, and the model system inputs and outputs. Additionally, this wiki discusses the reporting system developed for the model.
 
