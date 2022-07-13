@@ -1,4 +1,4 @@
-Since the adoption of 2021 Regional Plan (RP) in December 2021, additional model improvements were made, including input changes, software bugs fixes, and new model features. These improvements triggered releasing of ABM version 14.3.0, and update from version 14.2.2 used in 2021RP. ABM version 14.3.0 is for post 2021RP Service Bureau and other project level studies. Improvements included in version 14.3.0 are:
+Since the adoption of 2021 Regional Plan (RP) in December 2021, additional model improvements were made, including input changes, software bugs fixes, an new model features. These improvements triggered releasing of ABM version 14.3.0, and update from version 14.2.2 used in 2021RP. ABM version 14.3.0 is for post 2021RP Service Bureau and other project level studies. Improvements included in version 14.3.0 are:
 
 1. Employment allocation corrections
 2. A cross-border model bug fix,
