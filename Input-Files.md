@@ -2899,6 +2899,8 @@ See note re: network link matching under <a href="#hwy_link_vehicle_class_toll_f
             Line Haul Mode of route:<br>
             4 = coaster<br>
             5 = sprinter/trolley<br>
+            6 = rapid bus<br>
+            7 = rapid bus<br>
             8 = prem express<br>
             9 = regular express<br>
             10 = local bus
