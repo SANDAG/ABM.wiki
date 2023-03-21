@@ -47,13 +47,13 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
     	<td>Lande Use Modelers</td>
     </tr>
     <tr>
-        <td><a href="mohub_mgra">mobilityHubMGRA.csv</a></td>
+        <td><a href="#mgras-at-mobility-hubs">mobilityHubMGRA.csv</a></td>
         <td></td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
     </tr>
     <tr>
-        <td><a href="mohub_tap">mobilityHubTAP.csv</a></td>
+        <td><a href="#taps-at-mobility-hubs">mobilityHubTAP.csv</a></td>
         <td></td>
         <td>CSV</td>
         <td>Transportation Modelers</td>
@@ -6714,7 +6714,6 @@ regional_pass: 10.90
 
 <a href="#top">Go To Top</a>
 
-<a href="#mohub_tap"></a>
 ### TAPs at Mobility Hubs
 ### `MOBILITYHUBTAPS.CSV`
 
@@ -6766,7 +6765,6 @@ regional_pass: 10.90
 
 <a href="#top">Go To Top</a>
 
-<a href="#mohub_mgra"></a>
 ### MGRAs at Mobility Hubs
 ### `MOBILITYHUBMGRA.CSV`
 
