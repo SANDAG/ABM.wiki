@@ -1796,7 +1796,8 @@ When creating scenarios for different years, refer to the [Year Specifc Inputs](
             1 = Northbound<br>
             2 = Westbound<br>
             3 = Southbound<br>
-            4 = Eastbound
+            4 = Eastbound<br><i>
+            Note: This is programmatically populated and based on from-to node orientation. For general link direction, please refer to NM field.</i>
         </td>
     </tr>
     <tr>
