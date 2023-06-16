@@ -1712,11 +1712,11 @@ The table below contains descriptions of report files (under the **report** dire
 	</tr>
 	<tr>
 		<td>AB_V_Dist_T</td>
-		<td>AB directional vehicle miles of travel</td>
+		<td>AB directional length</td>
 	</tr>
 	<tr>
 		<td>BA_V_Dist_T</td>
-		<td>BA directional vehicle miles of travel</td>
+		<td>BA directional length</td>
 	</tr>
 	<tr>
 		<td>AB_VHT</td>
