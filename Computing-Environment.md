@@ -9,7 +9,7 @@ It is important to note that both the software and model structure are highly co
 * Processors: Two Intel Xeon processors with 8-16 cores (i.e., two processors with hyper-threading capability); 
 * Memory (RAM): 256 GB recommended (160 GB is minimum required memory)
 
-Refer to [Specifications and Configurations of Clusters](specifications-and-configurations-of-clusters) for detailed information on all clusters.
+Refer to [Specifications and Configurations of Clusters](sandag-server-specifications) for detailed information on all clusters.
 
 ## Software
 
