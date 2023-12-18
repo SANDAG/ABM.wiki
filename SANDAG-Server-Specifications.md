@@ -15,25 +15,25 @@
         <td>Monty</td>
         <td>ABM</td>
         <td>Dell</td>
-        <td>Server PER430</td>
-        <td>2 Intel® Xeon® Processor E5-2690 v3 @2.60GHz</td>
-        <td>48</td>
-        <td>256</td>
-        <td>927GB</td>
-        <td>Windows Server 2012 R2 Std</td>
-        <td>09/2017</td>
+        <td>PowerEdge R750</td>
+        <td>2 Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz @ 2.80 GHz</td>
+        <td>96</td>
+        <td>1 TB</td>
+        <td>1 TB</td>
+        <td>Windows Server 2022 Datacenter</td>
+        <td>12/2023</td>
     </tr>
     <tr>
         <td>Jayhawk</td>
         <td>ABM</td>
         <td>Dell</td>
-        <td>Server PER430</td>
-        <td>2 Intel® Xeon® Processor E5-2690 v3 @2.60GHz</td>
-        <td>48</td>
-        <td>256</td>
-        <td>927GB</td>
-        <td>Windows Server 2012 R2 Std</td>
-        <td>09/2017</td>   
+        <td>PowerEdge R750</td>
+        <td>2 Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz @ 2.80 GHz</td>
+        <td>96</td>
+        <td>1 TB</td>
+        <td>1 TB</td>
+        <td>Windows Server 2022 Datacenter</td>
+        <td>12/2023</td>
     </tr>
     <tr>
         <td>Nittany</td>
@@ -51,13 +51,13 @@
         <td>Triton</td>
         <td>ABM</td>
         <td>Dell</td>
-        <td>R430</td>
-        <td>2 Intel® Xeon® CPU E5-2690 v4 @ 2.60GHz</td>
-        <td>56</td>
-        <td>256</td>
-        <td>927GB</td>
-        <td>Windows Server 2012 R2 Std</td>
-        <td>09/2017</td>
+        <td>PowerEdge R750</td>
+        <td>2 Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz @ 2.80 GHz</td>
+        <td>96</td>
+        <td>1 TB</td>
+        <td>1 TB</td>
+        <td>Windows Server 2022 Datacenter</td>
+        <td>12/2023</td>
     </tr>
     <tr>
         <td>Aztec</td>
@@ -99,13 +99,13 @@
         <td>Hawkeye</td>
         <td>ABM</td>
         <td>Dell</td>
-        <td>R430</td>
-        <td>2 Intel® Xeon® CPU E5-2690 v4 @ 2.60GHz</td>
-        <td>56</td>
-        <td>256</td>
-        <td>927GB</td>
-        <td>Windows Server 2012 R2 Std</td>
-        <td>09/2017</td>
+        <td>PowerEdge R750</td>
+        <td>2 Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz @ 2.80 GHz</td>
+        <td>96</td>
+        <td>1 TB</td>
+        <td>1 TB</td>
+        <td>Windows Server 2022 Datacenter</td>
+        <td>12/2023</td>
     </tr>
     <tr>
         <td>Wildcat</td>
@@ -135,13 +135,13 @@
         <td>Mustang</td>
         <td>ABM</td>
         <td>Dell</td>
-        <td>Server PER430</td>
-        <td>2 Intel® Xeon® Processor E5-2690 v3 @2.60GHz</td>
-        <td>48</td>
-        <td>256</td>
-        <td>927GB</td>
-        <td>Windows Server 2012 R2 Std</td>
-        <td>09/2017</td>
+        <td>PowerEdge R750</td>
+        <td>2 Intel(R) Xeon(R) Gold 6342 CPU @ 2.80GHz @ 2.80 GHz</td>
+        <td>96</td>
+        <td>1 TB</td>
+        <td>1 TB</td>
+        <td>Windows Server 2022 Datacenter</td>
+        <td>12/2023</td>
     </tr>
     <tr>
         <td>Stinger</td>
