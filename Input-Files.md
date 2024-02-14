@@ -2257,11 +2257,11 @@ Note that if a link does not match to a record in this file, the default factors
         <td>Time_of_Day</td>
         <td>
             Time of day period:<br>
-            EA = Early morning<br>
-            AM = AM peak<br>
-            MD = Mid-day<br>
-            PM = PM peak<br>
-            EV = Evening<br>
+            EA = Early morning (3am - 5:59am)<br>
+            AM = AM peak (6am to 8:59am)<br>
+            MD = Mid-day (9am to 3:29pm)<br>
+            PM = PM peak (3:30pm to 6:59pm)<br>
+            EV = Evening (7pm to 2:59am)<br>
             ALL = All time of day periods
         </td>
     </tr>
