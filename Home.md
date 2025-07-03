@@ -1,10 +1,8 @@
-# SAN DIEGO ASSOCIATION OF GOVERNMENTS (SANDAG) ACTIVITY-BASED TRAVEL DEMAND MODEL
+# LATEST SANDAG-ABM DOCUMENTATION IS [HERE](https://sandag.github.io/ABM)
+
+## THIS WIKI IS ONLY VALID FOR ABM2+
 
 ![](wiki_images/intro_2.png)
-
-### News!! ABM version 14.3.0 is now released.
-
-This wiki is intended to serve as a user guide to describe the overall structure of the modeling system, the model set up and running procedures, and the model system inputs and outputs. Additionally, this wiki discusses the reporting system developed for the model.
 
 ## Overview
 SANDAG maintains multiple ABM software versions, including ABM1 for <a href="https://www.sdforward.com/2019-federal-rtp/2015-regional-plan">San Diego Forward: The Regional Plan</a> adopted by SANDAG Board of Directors in 10/2015, ABM2 for <a href="https://www.sdforward.com/2019-federal-rtp">the SANDAG 2019 Federal Regional Transportation Plan</a> adopted in 10/2019, and ABM2+ for applications in <a href="https://www.sdforward.com/about-san-diego-forward/developing-the-2021-regional-plan">the San Diego Forward:  The 2021 Regional Plan (2021 Regional Plan).</a>   All the above ABM versions are <a href="https://trid.trb.org/view/1097121">CT-RAMP</a> models. SANDAG is currently working on developing ABM3, a <a href="https://github.com/ActivitySim/activitysim/wiki">ActivitySim</a> based modeling platform, for the 2025 Regional Plan.  Three ActivitySim prototypes <a href="https://github.com/ActivitySim/activitysim/tree/master/activitysim/examples/example_sandag">(1-zone, 2-zone, and 3-zone</a>) have been developed using SANDAG's data.    Additionally, the <a href="https://github.com/SANDAG/ABM/wiki/CB-Project-Page">Crossborder Model (CBM) software</a> has been converted from <a href="https://trid.trb.org/view/1097121">CT-RAMP</a> to <a href="https://github.com/ActivitySim/activitysim/wiki">ActivitySim</a>. These are the first two steps of SANDAG's transitioning from <a href="https://trid.trb.org/view/1097121">CT-RAMP</a> to <a href="https://github.com/ActivitySim/activitysim/wiki">ActivitySim</a>. 
