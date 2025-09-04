@@ -19,6 +19,16 @@ The travel model currently uses Version 4.3.7 64-bit Emme software. The Emme sof
 ### Java and CT-RAMP
 SANDAG’s travel model operates on the Coordinated Travel - Regional Activity-based Modeling Platform (or CT-RAMP) developed by Parsons Brinckerhoff. The software is written in the [Java](https://www.oracle.com/java/ "Oracle's Homepage") programming language and therefore requires the 64-bit Java Development Kit (version 8 or higher) to be installed on each computer running the CT-RAMP software. The Java Development Kit includes the Java Runtime Environment. The 64-bit version of the software allows CT-RAMP to take advantage of larger memory addresses. 
 
+How to Build the Sandag ABM Java Programs
+  - Download Eclipse
+  - Install Maven (m2e) if needed (check if it is already installed via Windows + Preferences)
+  - File + Import + Maven + Existing Maven Projects and select pom.xml
+  - Eclipse will import the SANDAG ABM maven project, which includes downloading the dependencies from SANDAG's svn server
+  - Right click pom.xml and select Run As + Maven with the goal `clean package` and check "skip tests"
+  - The outputs are here: target\SANDAG CT-RAMP Activity Based Model
+
+Dependencies are download to Windows + Preferences + Maven + User Settings + Local Repository.  Make sure you have access to SANDAG's SVN and Nexus servers (via VPN with the Nexus port open).
+
 ### Microsoft SQL Server Enterprise 2014
 The output of the travel model is handled by [Microsoft SQL Server 2014](https://docs.microsoft.com/en-us/sql/getting-started/getting-started-sql-server-2014?view=sql-server-2014 "SQL Server 2014 Documentation") Enterprise products. ABM output data is loaded via SQL Server Integration Services into a SQL database for management, manipulation, storage, and reporting. It is planned to further leverage these products, along with SQL Server Analysis Services and Reporting Services, to create a full reporting suite accessible internally at SANDAG via report flat files or Microsoft Power Pivot and externally via the web.
 
